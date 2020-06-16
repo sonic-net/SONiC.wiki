@@ -70,22 +70,23 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |              |              |             | [PMon Refactoring](https://github.com/Azure/SONiC/tree/master/doc/pmon)|
 |              |              |             | BGP-EVPN support(type 5), (related HLD [Fpmsyncd](https://github.com/Azure/SONiC/pull/375),[Vxlanmgr](https://github.com/Azure/SONiC/pull/369),[template](https://github.com/Azure/sonic-buildimage/pull/2838/files))  |
 |              |              |             | [Transceiver parameter tuning](https://github.com/Azure/SONiC/pull/328/files) PR pending on CR sign off|
-| SONiC.201911 | 10/30/2019 |   1.5       |  [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-201911)                            |
-|              |              |  | [ZTP - design review in progress](https://github.com/Azure/SONiC/blob/master/doc/ztp/ztp.md)      |
-|              |              |  | [Mgmt VRF](https://github.com/Azure/sonic-utilities/pull/463/commits/d6d14929ef1f1d27f92e4bb5db30fba8b39dcfd4)      |
-|              |              |  | [sFlow](https://github.com/Azure/SONiC/pull/389)      |
+| SONiC.201911 | 10/30/2019   |   1.5       |  [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-201911)                            |
+|              |              |             | [ZTP - design review in progress](https://github.com/Azure/SONiC/blob/master/doc/ztp/ztp.md)      |
+|              |              |             | [Mgmt VRF](https://github.com/Azure/sonic-utilities/pull/463/commits/d6d14929ef1f1d27f92e4bb5db30fba8b39dcfd4)      |
+|              |              |             | [sFlow](https://github.com/Azure/SONiC/pull/389)      |
 |              |              |             | [L3 perf enhancement](https://github.com/Azure/SONiC/pull/399) |
 |              |              |             | [VRF](https://github.com/Azure/SONiC/blob/master/doc/vrf/sonic-vrf-hld.md) |
 |              |              |             | Platform test                                                |
 |              |              |             | [SSD diagnostic<br/>tolling](https://github.com/Azure/SONiC/pull/378) |
 |              |              |             | [Management<br/>Framework](https://github.com/Azure/SONiC/pull/436) |
 |              |              |             | [Multi-DB optimization-Part 1](https://github.com/Azure/SONiC/blob/master/doc/database/multi_database_instances.md) |
-|              |              |  | [Sub-port support](https://github.com/Azure/SONiC/pull/420)  |
+|              |              |             | [Sub-port support](https://github.com/Azure/SONiC/pull/420)  |
 |              |              |             | [Build time<br/>improvements](https://github.com/Azure/SONiC/pull/419) |
-|              |              |  | [Egress mirroring and<br/>ACL action support check via SAI](https://github.com/Azure/SONiC/pull/411) |
+|              |              |             | [Egress mirroring and<br/>ACL action support check via SAI](https://github.com/Azure/SONiC/pull/411) |
 |              |              |             | [Configurable<br/>drop counters](https://github.com/Azure/SONiC/pull/434) |
 |              |              |             | [Log analyzer to pytest](https://github.com/Azure/SONiC/pull/421) |
 |              |              |             | [HW resource monitor](https://github.com/Azure/SONiC/pull/439) |
+|              |              |             | [NAT](https://github.com/Azure/SONiC/pull/390) |
 |              |              |             | ONIE FW tools - bios & cpld|
 | SONiC.202006 | 06/30/2020   | TBD         | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202006) |
 |            |              |             | [AAA improvement ](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) |
@@ -111,7 +112,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |             | Kernel programming performance enhancement |
 |            |              |             | Kubernetes (docker to be controlled by Kubernetes) |
 |            |              |             | L2 Dot1Q tunneling support |
-|            |              |             | L2 functional and performance enhancements|
+|            |              |             | [L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379)|
 |            |              |             | Management Framework (Phase 2) |
 |            |              |             | Management Framework RBAC (Dell) |
 |            |              |             | MC-LAG (L2) |
@@ -165,6 +166,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | | | | Port Mirroring |
 | | | | Storm Control (BUM) |
 | | | | UDLD |
+| | | | [STP/PVST](https://github.com/Azure/SONiC/pull/386) |
 | | | |  |
 | | | | **QoS** |
 | | | | ACL-based packet remark (DSCP) |
@@ -173,7 +175,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | | | |  |
 | | | | Instrumentation and Telemetry |
 | | | | Packet timestamping |
-| | | | Thresholds (statistics)|
+| | | | [Thresholds (statistics)](https://github.com/Azure/SONiC/pull/429)|
 | | | | Watermark snapshots |
 | | | |  |
 | | | | **Port Mgmt** |
@@ -181,8 +183,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | | | | External PHY/<br/>Gearbox manager |
 | | | |  |
 | | | | **Servicability** |
-| | | | Debug Framework |
-| | | | Error handling enhancements|
+| | | | [Debug Framework](https://github.com/Azure/SONiC/pull/398) |
+| | | | [Error handling enhancements](https://github.com/Azure/SONiC/pull/391)|
 | | | | kdump |
 | | | | Memory tracking |
 | | | |  |
