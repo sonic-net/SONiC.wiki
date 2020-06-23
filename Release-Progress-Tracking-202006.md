@@ -23,13 +23,13 @@ We track the progress of 202006 release in detail here.
 | IP Helper      |     |  Broadcom  |  |   |   |  |
 | IPv6 Link Local and BGP Unnumbered      |     |  Broadcom  |  |   |   |  || Dynamic port break      |     |  Broadcom  |  |   |   |  |
 | Kernel programming performance enhancement      | 04/27/20    |  Broadcom  |  |   |   |  |
-| Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  Microsoft  |  |   |   |  |
-| L2 Dot1Q tunneling support       |     |  Microsoft  |  |   |   |  |
+| Kubernetes (docker to be controlled by Kubernetes)       | Best Effort    |  Microsoft  |  |   | Moved Out  |  |
+| L2 Dot1Q tunneling support       | ETA:July    |  Microsoft  |  | ETA: August  |   |  |
 | Management Framework (Phase 2)      | 04/14/20    |  Broadcom  |  |   |   |  |
 | Management Framework RBAC (Dell)      | 04/21/20    |  Broadcom/Dell  |  |   |   |  |
 | MC-LAG (L2)      | 05/05/20    |  Broadcom  |  |   |   |  |
-| Multi-ASIC 202006       |     |  Microsoft  |  |   |   |  |
-| Multi-DB enhancement-Part 2     |     |  Alibaba  |  |   |   |  |
+| Multi-ASIC 202006       | ETA: July    |  Microsoft  |  |  ETA:Sept |   |  |
+| Multi-DB enhancement-Part 2     |     |  Alibaba  |  |   | Moved out  |  |
 | ONIE FW tools     |     |  Mellanox  |  |   |   |  |
 | PDDF advance to SONiC Platform 2.0, BMC      | 04/07/20    |  Broadcom  |  |   |   |  |
 | PDK - Platform Development Environment      | Merged    |  Broadcom  |  |   |   |  |
