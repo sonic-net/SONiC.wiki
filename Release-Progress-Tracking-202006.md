@@ -10,7 +10,7 @@ We track the progress of 202006 release in detail here.
 | Config Replace  | 04/07/20     | BRCM|  |   | Moved Out | |
 | Consistent ECMP support  | 04/28/20     | MSFT|  | ETA:TBD |   |TBD: PR Links  |
 | Container warm restart (BGP/TeamD/SWSS/SyncD) | ETA: 6/30 | MSFT|  |ETA: 6/30|   |TBD: PR Links  |
-| [CoPP Config/Management](https://github.com/Azure/SONiC/blob/fdc7cff16b7f42f1a1b01dd506279e3e9f9269cb/doc/copp/CoPP%20Config%20and%20Management.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/606) - MergePending |  | MSFT<br>Dell|  | |   |Dell is targeting PR to be raised by 06/30|
+| [CoPP Config/Management](https://github.com/Azure/SONiC/blob/fdc7cff16b7f42f1a1b01dd506279e3e9f9269cb/doc/copp/CoPP%20Config%20and%20Management.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/606) - MergePending |  | MSFT<br>Dell|  | 6/26 |   |[358](https://github.com/Azure/sonic-swss-common/pull/358)_merged<br>[1333](https://github.com/Azure/sonic-swss/pull/1333)-ReviewPending<br>[4861](https://github.com/Azure/sonic-buildimage/pull/4861)-ReviewPending|
 | [D-Bus to Host Communications](https://github.com/Azure/SONiC/blob/master/doc/mgmt/Docker%20to%20Host%20communication.md)| 04/14/20     | Dell|  |ETA 06/25 | Yes | [4840](https://github.com/Azure/sonic-buildimage/pull/4840)-ReviewPending|
 | Debian 10 upgrade, base image,driver     |      | MSFT<br>MLNX<br>BRCM |Dell|  | Yes |[145](https://github.com/Azure/sonic-linux-kernel/pull/145) - Merged<br> [4711](https://github.com/Azure/sonic-buildimage/pull/4711) - Merged |
 | [Dynamic headroom calculation](https://github.com/Azure/SONiC/blob/415f19931bccd900ac528b100aafffa6000e82e9/doc/qos/dynamically-headroom-calculation.md)<br>[HLDPR](MergePending)|   Ready for review   |    |  | ETA:6/24  | |  |
