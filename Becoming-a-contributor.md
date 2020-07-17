@@ -1,11 +1,11 @@
 This document provides general information about the ways of contribution, to the SONiC Community.
 ## Joining the SONiC Community
  A member can contribute the community by signing in Github and can access the SONiC contribution. A member can join the various SONiC groups
- and can start attending actively over the weekly discussion on the ongoing activities. Following are the way of contributions and its process for the community
+ and can start attending actively over the weekly discussion on the ongoing activities. You can find SONiC mailing list [here](https://azure.github.io/SONiC/contact.html).
 
-1)Please get familiar with our governance: https://github.com/Azure/SONiC/blob/master/governance.md;
+1)Please get familiar with our [governance document](https://github.com/Azure/SONiC/blob/master/governance.md);
 
-2)Please get familiar with code of conduct: https://github.com/Azure/SONiC/blob/master/CODE_OF_CONDUCT.md;
+2)Please get familiar with [code of conduct](https://github.com/Azure/SONiC/blob/master/CODE_OF_CONDUCT.md);
 
 # Legal
 We welcome everyone to contribute to SONiC project. A [Contribution License Agreement](https://www.1eswiki.com/wiki/Automating_Contribution_License_Agreements) is required before you making a contribution to the open source project. 
@@ -14,6 +14,7 @@ Please follow the process and sign the CLA [here](https://cla.microsoft.com). Th
 
 
 # How to Contribute
+Following are the way of contributions and its process for the community.
 ## Technical Contribution
  Community members or the SONiC partners are welcome to contribute in all of the following development process. The ways in which the members can contribute are explained in detail in the following sub sections.
  1. Development
