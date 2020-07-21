@@ -21,7 +21,8 @@ Following are the way of contributions and its process for the community.
  2. Reviews
  3. Testing 
  4. Bug Fixing 
- 5. Documentation
+ 5. Presentation and demos
+ 6. Documentation
   
 ### Development                    
 Members can contribute by owning and develop a feature for SONiC or enhance an existing feature/sub-features. Members have to inform the community about ownership of feature development/enhancement and ensure that the feature is added to the roadmap. Members should also provide a rough plan about the design document availability date and code availability date in advance and also identify reviewer(s). Members shall do the design, coding & testing by following the process explained in this document and ensure that the feature is merged before the release. 
@@ -34,6 +35,10 @@ Members are requested to test SONiC in their own platforms and raise issues in t
 
 ### Bug Fixing
 Members are requested to fix the bugs present in SONiC. They are requested to join the issue triage sub group and contribute for root cause analysis as well as in review. 
+
+### Presentation and demos
+Regular workshops and OCP meetings are happening for SONiC. Members are requested to participate and contribute for technical presentation and demos that can be used during the workshop. 
+Partners are welcome to set up booths at the OCP summits with their platforms running SONiC. 
 
 ### Documentation
 Members are requested to review the existing documents in SONiC and also help in enhancing the existing technical documents like Config guide, CLI  guide, Wiki pages, etc., 
@@ -67,6 +72,7 @@ Members should pull a separate private branch from the master branch in an appro
 4. The release tracking sheet should be updated periodically to ensure the status of the ongoing release. 
 5. Release notes will be issued upon successful release for the completed features.
 6. Any feature that is not completed before the branching will be considered for next release.
+7. For further details about the SONiC release train click [here](https://github.com/Azure/SONiC/blob/master/doc/release_train.md)
 
 ## Pull Request Process
 Find below the steps to raise a Pull Request for the HLD document as well as for the development Code.
