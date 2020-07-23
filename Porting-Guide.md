@@ -39,6 +39,33 @@ Device-specific platform drivers added to SONiC must abide by the following rule
 1. Drivers must support both initialization **and** deinitialization (required to allow for updating drivers on a running system in the future)
 
 
+## SONiC Platform API Package
+
+SONiC needs a way to interface with the unique configuration of peripheral hardware present in each platform (fans, LEDs, power supply units, SFP transceivers, thermal sensors, etc.). This is handled by the SONiC Platform API. SONiC contains a number of daemons and other applications which collect data from the peripheral devices and also write to the devices (e.g., read temperature data from thermal sensors and write new fan speeds to fans). This interaction is abstracted by the SONiC Platform API.
+
+The SONiC Platform API is an object-oriented API which is designed to reflect the physical composition of a network device. At the root level of the API is the Platform object. The Platform contains a Chassis object. The Chassis object, in turn, can contain an array of other hardware devices (fans, LEDs, power supply units, SFP transceivers, thermal sensors, etc.). If the platform's chassis is modular, the Chassis can also contain objects which represent the various modules (line cards, fabric cards, etc.).
+
+When porting SONiC to a new platform, one must create a concrete implementation of a `sonic-platform` Python [wheel](https://pythonwheels.com/) package. The The classes in this package must inherit from the abstract base classes defined in the [`sonic-platform-base`](https://github.com/Azure/sonic-platform-common/tree/master/sonic_platform_base) Python package. The `sonic-platform` Python package is expected to be generated at time time of building the platform device drivers. The package should be named `sonic_platform-1.0-py2-none-any.whl` and should contain a file hierarchy similar to the following:
+
+```
+sonic_platform/
+|-- __init__.py
+|-- chassis.py
+|-- component.py
+|-- eeprom.py
+|-- fan.py
+|-- fan_drawer.py
+|-- led.py
+|-- platform.py
+|-- psu.py
+|-- sfp.py
+|-- thermal.py
+|-- watchdog.py
+```
+
+After the `sonic-platform` package is built, it should be installed in the host OS by calling `pip install sonic_platform-1.0-py2-none-any.whl`, and then the `sonic_platform-1.0-py2-none-any.whl` file should be copied to the appropriate `device/<VENDOR_NAME>/<ONIE_PLATFORM_STRING>/` directory. When the PMon (platform monitor) container starts up, it will look for the wheel file in that location and install it if it is not yet installed.
+
+
 ## Device-Specific Files
 
 All files that contain configuration or diagnostic information that are specific to a particular platform or hardware SKU reside under the `device/` subdirectory [here](https://github.com/Azure/sonic-buildimage/tree/master/device). The hierarchy of which is described in the following section.
@@ -384,94 +411,3 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     - `sfputil show lpmode` : Verify all transceivers' low-power mode status is displayed properly
     - `sfputil reset ...` : Attempt to reset every transceiver, verify all transceivers reset properly
     - `sfputil lpmode ...` : Enable low-power mode on all transceivers, verify all transceivers have low-power mode enabled. Disable low-power mode on all transceivers, verify all transceivers have low-power mode disabled.
-
-## SONiC Platform API Package
-
-SONiC needs a way to interface with the unique configuration of peripheral hardware present in each platform (fans, LEDs, power supply units, SFP transceivers, thermal sensors, etc.). This is handled by the SONiC Platform API. SONiC contains a number of daemons and other applications which collect data from the peripheral devices and also write to the devices (e.g., read temperature data from thermal sensors and write new fan speeds to fans). This interaction is abstracted by the SONiC Platform API.
-
-The SONiC Platform API is an object-oriented API which is designed to reflect the physical composition of a network device. At the root level of the API is the Platform object. The Platform contains a Chassis object. The Chassis object, in turn, can contain an array of other hardware devices (fans, LEDs, power supply units, SFP transceivers, thermal sensors, etc.). If the platform's chassis is modular, the Chassis can also contain objects which represent the various modules (line cards, fabric cards, etc.).
-
-When porting SONiC to a new platform, one must create a concrete implementation of a `sonic-platform` Python [wheel](https://pythonwheels.com/) package. The The classes in this package must inherit from the abstract base classes defined in the [`sonic-platform-base`](https://github.com/Azure/sonic-platform-common/tree/master/sonic_platform_base) Python package. The `sonic_platform` Python package is expected to be generated at time time of building the platform device drivers. The package should be named `sonic_platform-1.0-py2-none-any.whl`
-
-
-
-    ```
-    sonic_platform/
-    |-- default_sku
-    |-- 
-    |-- 
-    |-- 
-    |-- 
-    |-- 
-    |-- 
-    |-- 
-    |-- 
-    |-- 
-    |-- 
- |   |   |-- fancontrol
- |   |   |-- installer.conf
- |   |   |-- platform_env.conf
- |   |   |-- led_proc_init.soc
- |   |   |-- platform_reboot
- |   |   |-- pmon_daemon_control.json
- |   |   |-- sensors.conf
- ```
-
-
-__init__.py
-Add thermal control support for SONiC (#3949)
-5 months ago
-chassis.py
-[Mellanox] Add support for set/get system led status (#4829)
-9 days ago
-component.py
-[Mellanox] Add ONIE and SSD platform components. (#4758)
-last month
-device_data.py
-[Mellanox] Enhancement for fan led management (#4437)
-2 months ago
-eeprom.py
-[Mellanox]New platform api -- chassis part (#3082)
-13 months ago
-fan.py
-Modified SKU based utils to Platform based utils (#4786)
-last month
-fan_drawer.py
-[Mellanox] Enhancement for fan led management (#4437)
-2 months ago
-led.py
-[Mellanox] Add support for set/get system led status (#4829)
-9 days ago
-platform.py
-[Mellanox] Add support for set/get system led status (#4829)
-9 days ago
-psu.py
-Modified SKU based utils to Platform based utils (#4786)
-last month
-sfp.py
-[devices] Update SFP keys to align with new standard (#4975)
-6 days ago
-sfp_event.py
-[Mellanox] Change port index in port_config.ini to 1-based (#4781)
-29 days ago
-thermal.py
-[Mellanox] add ASIC temperature support to platform API (#4828)
-24 days ago
-thermal_actions.py
-[Mellanox] Never disable kernel thermal algorithm at real-time (#4638)
-2 months ago
-thermal_conditions.py
-[Mellanox] Adjust dynamic minimum fan speed algorithm (#4476)
-3 months ago
-thermal_infos.py
-[Mellanox] thermal control enhancement for dynamic minimum fan speed …
-3 months ago
-thermal_manager.py
-[Mellanox] thermal control enhancement for dynamic minimum fan speed …
-3 months ago
-watchdog.py
-
-
-
-* Files that are specific to a unique platform as recognized by ONIE but are shared among all hardware SKU variations of said platform should be placed directly under the appropriate `<ONIE_PLATFORM_STRING>/` directory.
-* Files that are specific to a unique hardware SKU (port_config.ini, etc.) should be placed under the appropriate `<HARDWARE_SKU>/` directory within the appropriate `<ONIE_PLATFORM_STRING>/` directory. The hardware SKU is determined at boot time in the `default_sku` file.
