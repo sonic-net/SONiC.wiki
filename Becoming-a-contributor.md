@@ -3,7 +3,7 @@
 
  SONiC community welcomes new members to join this open source community project and contribute for SONiC development.
  
- 1)Please get familiar with our [governance document](https://github.com/Azure/SONiC/blob/master/governance.md)
+ 1) Please get familiar with our [governance document](https://github.com/Azure/SONiC/blob/master/governance.md)
  
  2) Members are expected to follow the [code of conduct](https://github.com/Azure/SONiC/blob/master/CODE_OF_CONDUCT.md) and agree.
  
@@ -105,11 +105,11 @@ git push origin mvrf_ip_rule_priority_change_to_32765	 	 
 ## How to file an Issue ?
 1. Issues should be filed under https://github.com/Azure/sonic-buildimage/issues;
 2. Please fill the template as 
-- Description
-- Steps to reproduce the issue:
-- Describe the results you received:
-- Describe the results you expected:
-- Attach debug file
+    - Description
+    - Steps to reproduce the issue:
+    - Describe the results you received:
+    - Describe the results you expected:
+    - Attach debug file
 3. Submit
 4. Members shall join the Biweekly [Issue Traige meeting](https://teams.microsoft.com/dl/launcher/launcher.html?type=meetup-join&deeplinkId=e9f53774-5339-4d6b-aaee-f5c9b1f40f3e&directDl=true&msLaunch=true&enableMobilePage=true&url=%2F_%23%2Fl%2Fmeetup-join%2F19%253ameeting_YmRjMTRiYmMtMTRmOC00Njk4LWJhZmEtMTg4NDQ4NTVmY2Q4%2540thread.v2%2F0%3Fcontext%3D%257b%2522Tid%2522%253a%252272f988bf-86f1-41af-91ab-2d7cd011db47%2522%252c%2522Oid%2522%253a%2522ce6b8852-7e4e-4884-b18a-0afa1017d956%2522%257d%26anon%3Dtrue&suppressPrompt=true) and contribute towards raising and resolving the issues. 
 
