@@ -136,7 +136,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Management Framework RBAC](https://github.com/Azure/SONiC/blob/48fab9db4f090c5beaea5f7a8fdcb9474d23a4e9/doc/aaa/SONiC%20RBAC.md) |
 |            |              |               | MC-LAG (L2) |
 |            |              |               | [Media Enhancements (Media Information & Settings)](https://github.com/Azure/SONiC/blob/a6e9636552149829e39a82705d1ad2b48a17b3f0/doc/media-info-enhancements/media-info.md) |
-|            |              |               | [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
+|            |              |               | Merge common lib for C++ and python (SWSS common lib)  |
+|            |              |               | Move from Python2->python3 |
 |            |              |               | Multi-DB enhancement-Part 2 |
 |            |              |               | ONIE FW tools |
 |            |              |               | [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
@@ -156,43 +157,31 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | Backlog    |              |               |                          |
 |            |              |               | CLI framework|
 |            |              |               | L3 MLAG (Taken)          |
-|            |              |               | EVPN                     |
 |            |              |               | RDMA CLI enhancement     |
 |            |              |               | Virtual path for streaming telemetry (pushed off) |
-|            |              |               | Management VRF (pushed off)|
 | 			 | 				|		    	| Port and Vlan configuration and validation (TBD) |
 | 			 | 				| 		  	    |  |
 |            |              |               | **Routing** |
 | 			 | 			    |   			  | VRF support: BFD                                             |
 |            |              |               | VRF support: SSH                                             |
 |            |              |               | IPv4 Unnumbered interfaces                                   |
-|            |              |               | IPv6 Link Local                                              |
-|            |              |               | BGP Unnumbered (RFC 5549)                                    |
 |            |              |               | VRRP (incl. IPv6, active-active)                             |
 |            |              |               | OSPFv2                                                       |
-|            |              |               | EVPN/VXLAN                                                   |
-|            |              |               | -  L2 VPN                                                    |
-|            |              |               | -  L3 Overlay |
 | 			 | 				| 	         	| DHCP Relay enhancements |
-| 			 | 			    | 	  	 	    | IP Helper |
 | 			 | 			    | 	            |  |
 | 			 | 			    | 	  		    | **Switching** |
 | 			 | 				| 			    | NAT - rework  SAI next-hop tracking|
-| 			 | 				| 			    | MC-LAG (L2) |
 | 			 | 				|			    | Static LAG |
 | 			 | 				|			    | LAG scaling (netlink) |
 | 			 | 				| 			    | RPVST+ |
 | 			 |				|			    | PVST IS-CLI |
 | 			 | 				|		        | IGMP Snooping |
-| 			 |				|			    | Port Mirroring |
 | 			 | 				|			    | Storm Control (BUM) |
 |  			 |				|			    |UDLD |
 | 			 | 				|		 	    | [STP/PVST](https://github.com/Azure/SONiC/pull/386) |
 | 			 | 				|			    |  |
 | 			 | 				|			    | **QoS** |
 | 			 | 				|	     		| ACL-based packet remark (DSCP) |
-| 			 | 				|		        | ACL-based rate limiting, Mirroring |
-| 			 | 				|			    | Egress shaping (port, queue) |
 |  			 | 				|			    |  |
 | 			 |				|			    | Instrumentation and Telemetry |
 |  			 | 				|			    | Packet timestamping |
@@ -200,7 +189,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |  			 | 				|			    | Watermark snapshots |
 | 			 |				|			    |  |
 |  			 |				|			    | **Port Mgmt** |
-| 			 | 				|		        | Dynamic Port Breakout<br/>(Sub-WG effort) |
 |  			 | 				|			    | External PHY/<br/>Gearbox manager |
 |  			 | 				|			    |  |
 |  			 |				|			    | **Servicability** |
@@ -210,9 +198,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |  			 |				|			    | Memory tracking |
 | 			 | 				|			    |  |
 | 			 |				|			    | **Management** |
-|  			 |				|			    | RADIUS AAA |
 |  			 |				|			    | Management Framework<br/>enhancements |
-| 			 | 				|			    | - RBAC |
 |  			 | 				|			    | - Infra optimizations |
 |  			 | 		  		|			    | -Extended feature support<br> (IS-CLI, REST, gNMI) |
 |  			 |			    |			    | SNMP Traps |
@@ -225,7 +211,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 | 				|			    | LinuxPTP |
 |  			 |				|			    |  |
 | 			 |				|			    | **Platform** |
-|  			 | 				|			    | PDDF advance to SONiC<br/>Platform 2.0, BMC |
+|            |              |               | [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
 |  			 |				|			    | PDE enhancements<br/>(Platform 2.0, more tests) |
 |  			 |				| 		        |  |
 | 			 |				|			    | **Infrastructure** |
