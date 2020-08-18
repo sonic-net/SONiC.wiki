@@ -88,7 +88,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |   |-- xxx.config.bcm
  |   |   |-- plugins/ [DEPRECATED]
  |   |   |   |-- eeprom.py [DEPRECATED]
- |   |   |   |-- led_control.py [DEPRECATED]
+ |   |   |   |-- led_control.py
  |   |   |   |-- psuutil.py [DEPRECATED]
  |   |   |   |-- sfputil.py [DEPRECATED]
  |   |   |-- default_sku
@@ -372,10 +372,9 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 
 --------------------------------------------------------------------------------
 
-- **~~led_control.py~~ - Deprecated. Replaced by the [SONiC Platform API Package](#sonic-platform-api-package)**
+- **led_control.py - Note: Will be deprecated and replaced by the [SONiC Platform API Package](#sonic-platform-api-package)**
   - Python module providing a unified API for updating front-panel LED state. It is used by the SONiC LED control daemon.
     - NOTE: This file is optional. If your device uses an an entirely hardware-based LED control solution you can omit this file for your device.
-    - NOTE: This module is currently a work-in-progress.
   - Format: Python module that must implement the class `LedControl` which must inherit from `sonic_led.led_control_base.LedControlBase`. This class receives notifications when changes in link state occur and must update front panel LED state according to your platform-specific implementation.
   - Example:
     - https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7050_qx32/plugins/led_control.py
