@@ -107,7 +107,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md) |
 |SONiC.202012| 12/31/2020   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012) |
 |            |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
-|            |              |               | ACL-based rate limiting, Mirroring, L2 |
+|            |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
 |            |              |               | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8) |
 |            |              |               | Config Replace |
 |            |              |               | Consistent ECMP support (fine grain ECMP) |
@@ -138,6 +138,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Media Enhancements (Media Information & Settings)](https://github.com/Azure/SONiC/blob/a6e9636552149829e39a82705d1ad2b48a17b3f0/doc/media-info-enhancements/media-info.md) |
 |            |              |               | Merge common lib for C++ and python (SWSS common lib)  |
 |            |              |               | Move from Python2->python3 |
+|            |              |               | [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
 |            |              |               | Multi-DB enhancement-Part 2 |
 |            |              |               | ONIE FW tools |
 |            |              |               | [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
@@ -211,7 +212,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 | 				|			    | LinuxPTP |
 |  			 |				|			    |  |
 | 			 |				|			    | **Platform** |
-|            |              |               | [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
 |  			 |				|			    | PDE enhancements<br/>(Platform 2.0, more tests) |
 |  			 |				| 		        |  |
 | 			 |				|			    | **Infrastructure** |
