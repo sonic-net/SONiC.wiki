@@ -625,6 +625,7 @@ instance is supported in SONiC.
 "DEVICE_METADATA": {
         "localhost": {
         "hwsku": "Force10-S6100",
+        "synchronous_mode": "disable",
         "default_bgp_status": "up",
         "docker_routing_config_mode": "unified",
         "hostname": "sonic-s6100-01",
