@@ -16,7 +16,6 @@
 | Enable synchronous SAI APIs for error handling | September-end | MSFT | BRCM | October-end  |Need PR  |
 | [EVPN/VXLAN](https://github.com/Azure/SONiC/blob/7fbda34ee3315960c164a0c202f39c2ec515cfc3/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/437) - MergePending| 05/12/20    |  BRCM|Dell/<br>Alibaba/<br>Intel| |[339](https://github.com/Azure/sonic-swss-common/pull/339) - Merged<br>[350](https://github.com/Azure/sonic-swss-common/pull/350) - ReviewPending<br>[1264](https://github.com/Azure/sonic-swss/pull/1264) - FinalReviewAndApprovalPending<br>[1266](https://github.com/Azure/sonic-swss/pull/1266) - FinalReviewAndApprovalPending<br>[1318](https://github.com/Azure/sonic-swss/pull/1318) - ReviewPending<br>[1267](https://github.com/Azure/sonic-swss/pull/1267) - ReviewPending<br>[870](https://github.com/Azure/sonic-utilities/pull/870) - ReviewPending  |
 | Extending Entphysicaltable MIB table |  ETA : 8/30   | MLNX |  |   |  | 
-| Extend FW debug info in sysdump | Best Effort    | MLNX  |  |   |  |
 | [FRR BGP NBI](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/544) - ChangeRequested| 05/01/20    |  Dell/<br>BRCM  | MLNX/<br>MSFT |Need ETA | |
 | [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md)| 02/25/20    |  BRCM|  |  | [347](https://github.com/Azure/sonic-swss-common/pull/347) - Merged <br>[931](https://github.com/Azure/sonic-utilities/pull/931) - Merged<br>[1321](https://github.com/Azure/sonic-swss/pull/1321) - Merged<br>[624](https://github.com/Azure/sonic-sairedis/pull/624) - Merged<br>[4851](https://github.com/Azure/sonic-buildimage/pull/4851)-MergePending |
 | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/blob/3d2e5e66e05bcce0a64f5ad077b96ae2006527fd/doc/ipv6/ipv6_link_local.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/625) |  6/2/2020   |  BRCM|MSFT<br>/Dell<br>/MLNX<br>/Aviz/<br>Alibaba| | |
@@ -39,10 +38,9 @@
 | [RADIUS AAA](https://github.com/Azure/SONiC/blob/3edad287edc79ea7e227648cba566a6ce347bf49/doc/aaa/radius_authentication.md)<br>[HLDPR](https://github.com/Azure/SONiC/pull/500) - ReviewPending| 10/29/19    |BRCM|  |  |[4220](https://github.com/Azure/sonic-buildimage/pull/4220) - ReviewPending <br>[830](https://github.com/Azure/sonic-utilities/pull/830) - ReviewPending|
 | SONiC new polling counters for which has extend CPU req| Need a doc to explain   |  MLNX | Intel | ETA : Aug  |  |
 | SONiC shared headroom - enhanced configuration | ETA 9/15 |  MLNX | MSFT  | Need ETA  |  |
-| SONiC app extension(w/o orchagent) |   ETA : 8/30  | MLNX | BRCM |  ETA : Oct |  |
+| SONiC app extension(w/o orchagent) |   9/15  | MLNX | BRCM |  ETA : Oct |  |
 | Support hardware reboot/reload reason (Streaming Telemetry) | August-end | MSFT | LNKD/<br>Intel  | October  | Need PR |
 | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |  6/2   |  MLNX|  |   | [4835](https://github.com/Azure/sonic-buildimage/pull/4835)-MergePending<br>[4829](https://github.com/Azure/sonic-buildimage/pull/4829)- Merged |
 | Telemetry support for Multi-ASIC | Week of 8/10 to get ETA | MSFT  | LNKD/<br>Intel | | Need PR  | 
 | VoQ Chassis support in SONiC |  Aug   | Nokia |  |   |  |
-| VXLAN diff tool  |  Spec in Mid Aug   | MLNX | MSFT/<br>Intel  |   |  |
-| VXLAN ping tool |  Best Effort   | MLNX | MSFT<br>MLNX |   |  |
+
