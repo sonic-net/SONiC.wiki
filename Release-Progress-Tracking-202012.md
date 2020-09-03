@@ -37,7 +37,7 @@
 | SONiC new polling counters for which has extend CPU req| Need a doc to explain   |  MLNX | Intel | ETA : Aug  |  |
 | SONiC shared headroom - enhanced configuration | ETA 9/15 |  MLNX | MSFT  | Need ETA  |  |
 | SONiC app extension(w/o orchagent) |   9/15  | MLNX | BRCM |  ETA : Oct |  |
-| [Support hardware reboot/reload reason (Streaming Telemetry)] (https://github.com/Azure/SONiC/pull/669) | August-end | MSFT | LNKD/<br>Intel  | October  | Need PR |
+| [Support hardware reboot/reload reason (Streaming Telemetry)](https://github.com/Azure/SONiC/pull/669) | August-end | MSFT | LNKD/<br>Intel  | October  | Need PR |
 | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |  6/2   |  MLNX|  |   | [4835](https://github.com/Azure/sonic-buildimage/pull/4835)-MergePending<br>[4829](https://github.com/Azure/sonic-buildimage/pull/4829)- Merged |
 | Telemetry support for Multi-ASIC | October | MSFT  | LNKD/<br>Intel | November| Need PR  | 
 | [VoQ Chassis support in SONiC](https://github.com/Azure/SONiC/blob/b562401372e216f6144ec3eb82584404b185d4b4/doc/voq/voq_hld.md) |  8/18/2020   | Nokia<br>Arista | Nokia<br>Arista<br>MSFT | October  |  |
