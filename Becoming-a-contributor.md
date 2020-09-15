@@ -83,24 +83,24 @@ Members should pull a separate private branch from the master branch in an appro
 
 ## Pull Request Process
 Find below the steps to raise a Pull Request for the HLD document as well as for the development Code.
-1. Fork the corresponding repository for the owned feature
-2. Clone your repository 
-3. Create a private branch for updating the HLD and code development.
-4. Do necessary changes upon review comments if any
-5. Push the HLD document code development 
-6. Raise a new pull request.
-
-```
-Find the below example on raising a pull request
-
-git clone https://github.com/kannankvs/sonic-buildimage.git	 	 
-git clone https://github.com/kannankvs/sonic-utilities.git	 	 
-git clone https://github.com/vharish02/sonic-utilities.git	 	 
-git checkout -b mvrf_ip_rule_priority_change_to_32765	
-git checkout mvrf_ip_rule_priority_change_to_32765	 
-git push origin mvrf_ip_rule_priority_change_to_32765	 	 
-
-```
+1. Fork the repository in which you want to make the changes. For example, if you want to make changes in sonic-buildimage, go to https://github.com/Azure/sonic-buildimage and click "Fork". If you have already forked that repository, you can either rebase your forked repository (to sync it to the latest repo), or, you can delete your forked repository and fork afresh.
+2. Clone your forked repository and go to the base directory
+   Example: https://github.com/Your_Username/sonic-buildimage.git
+            cd sonic-buildimage
+3. Create a private branch in your forked repository. Use simple meaningful branchnames.
+   Example: git checkout -b your_branchname
+4. Do "push origin". 
+   Example: git push origin your_branchname
+5. Do necessary changes in the files. You can add new files, or delete old files or modify existing files. Ensure that the code/doc is reviewed (and tested if required) before pushing the changes to repository.
+6. Do "git status" to check the list of files that are added/modified/deleted. Ensure that no other unwanted files are shown in the diff.
+7. Do "git add ." to add all the changes for commit.
+8. Do git commit -m  "your explanation about the change".
+   Example: git commit -m "Added code for CLI commands for management VRF feature"
+9. Push the changes to your forked repository. This will push all your changes to your branch inside your forked repository.
+   Example: git push --set-upstream origin your_branchname
+10. Go to your repository in the webpage (example: https://github.com/Your_Username/sonic-buildimage) where you will see the option for creating the pull request. It will show the recent push that you had done and it will have an option for "Compare And Pull Request". Click the same and create the pull request.
+11. Provide all details in the pull request and raise it.
+12. Follow-up with community for review. Address review comments and follow-up with repository owners for merging the pull request.
 
 ## How to file an Issue ?
 1. Issues should be filed under https://github.com/Azure/sonic-buildimage/issues;
