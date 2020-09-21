@@ -96,6 +96,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |-- installer.conf
  |   |   |-- platform_env.conf
  |   |   |-- led_proc_init.soc
+ |   |   |-- platform.json
  |   |   |-- platform_reboot
  |   |   |-- pmon_daemon_control.json
  |   |   |-- sensors.conf
@@ -172,6 +173,13 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
   - Example:
     - https://github.com/Azure/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6000_s1220-r0/led_proc_init.soc
   - Testing: Upon system restart, ensure LED microprocessors are initialized properly
+
+--------------------------------------------------------------------------------
+
+- **platform.json**
+  - A data file which defines static facts about the platform
+  - Should contain a `chassis` element which in turn contains a hierarchy of platform hardware as is represented by the platform API. This section of the file will be utilized by the sonic-mgmt repository when performing regression tests on the platform API to ensure the data returned aligns with these facts
+  - Should contain an `interfaces` element which in turn contains information about the breakout modes available for each interface
 
 --------------------------------------------------------------------------------
 
