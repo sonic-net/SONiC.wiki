@@ -45,7 +45,7 @@ SONiC needs a way to interface with the unique configuration of peripheral hardw
 
 The SONiC Platform API is an object-oriented API which is designed to reflect the physical composition of a network device. At the root level of the API is the Platform object. The Platform contains a Chassis object. The Chassis object, in turn, can contain an array of other hardware devices (fans, LEDs, power supply units, SFP transceivers, thermal sensors, etc.). If the platform's chassis is modular, the Chassis can also contain objects which represent the various modules (line cards, fabric cards, etc.).
 
-When porting SONiC to a new platform, one must create a concrete implementation of a `sonic-platform` Python [wheel](https://pythonwheels.com/) package. The The classes in this package must inherit from the abstract base classes defined in the [`sonic-platform-base`](https://github.com/Azure/sonic-platform-common/tree/master/sonic_platform_base) Python package. The `sonic-platform` Python package is expected to be generated at the time of building the platform device drivers. The package file should be named `sonic_platform-1.0-py2-none-any.whl` and should contain a file hierarchy similar to the following (note that additional files may be added as necessary to hold any shared code and avoid code duplication):
+When porting SONiC to a new platform, one must create a concrete implementation of a `sonic-platform` Python 3 [wheel](https://pythonwheels.com/) package. The The classes in this package must inherit from the abstract base classes defined in the [`sonic-platform-base`](https://github.com/Azure/sonic-platform-common/tree/master/sonic_platform_base) Python package. The `sonic-platform` Python package is expected to be generated at the time of building the platform device drivers. The package file should be named `sonic_platform-1.0-py3-none-any.whl` and should contain a file hierarchy similar to the following (note that additional files may be added as necessary to hold any shared code and avoid code duplication):
 
 ```
 sonic_platform/
@@ -63,7 +63,7 @@ sonic_platform/
 |-- watchdog.py
 ```
 
-After the `sonic-platform` package is built, it should be installed in the host OS by calling `pip install sonic_platform-1.0-py2-none-any.whl`, and then the `sonic_platform-1.0-py2-none-any.whl` file should be copied to the appropriate `device/<VENDOR_NAME>/<ONIE_PLATFORM_STRING>/` directory. When the PMon (platform monitor) container starts up, it will look for the wheel file in that location and install it if it is not yet installed.
+After the `sonic-platform` package is built, it should be installed in the host OS by calling `pip install sonic_platform-1.0-py3-none-any.whl`, and then the `sonic_platform-1.0-py3-none-any.whl` file should be copied to the appropriate `device/<VENDOR_NAME>/<ONIE_PLATFORM_STRING>/` directory. When the PMon (platform monitor) container starts up, it will look for the wheel file in that location and install it if it is not yet installed.
 
 
 ## Device-Specific Files
