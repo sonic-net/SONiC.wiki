@@ -180,8 +180,11 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 
 - **platform.json**
   - A data file which defines static facts about the platform
-  - Should contain a `chassis` element which in turn contains a hierarchy of platform hardware as is represented by the platform API. This section of the file will be utilized by the sonic-mgmt repository when performing regression tests on the platform API to ensure the data returned aligns with these facts
+  - Should contain a `chassis` element which in turn contains a hierarchy of platform hardware as is represented by the platform API. This section of the file will be utilized by the sonic-mgmt repository when performing regression tests on the platform API to ensure the data returned aligns with these facts.
   - Should contain an `interfaces` element which in turn contains information about the breakout modes available for each interface
+  - Examples (both are currently works-in-progress, and thus are incomplete):
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/platform.json
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/celestica/x86_64-cel_seastone-r0/platform.json
 
 --------------------------------------------------------------------------------
 
