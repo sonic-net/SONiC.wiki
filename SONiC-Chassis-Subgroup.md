@@ -18,9 +18,13 @@
   - [Fabric port support for Chassis](https://github.com/Azure/SONiC/pull/678)
   - Telemetry support for VoQ system - TBD
  
-- **Operational and Manageability**
+- **Operations and Manageability**
   - [Serial console management](https://github.com/Azure/SONiC/blob/126a4f7af8cadd8451b22bd80227c07c11452a63/doc/console/SONiC-Console-Switch-High-Level-Design.md)
   - Internal Management Network design
+
+- **Failure Handling**
+  -  FSI failure detection and System Objects convergence
+
 
 - **Testing**
   - Chassis testing infrastructure
@@ -31,7 +35,7 @@
 | ----------------------------------- | --------------------- | -----------|-----------| ------------------------ | ------------------------------------------------------------ | 
 | [Distributed forwarding in a VOQ architecture HLD](https://github.com/Azure/SONiC/blob/e607a9f3e8e0cc77687acf7913b559210804cc65/doc/chassis/system-ports.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/622)- MergePending  | Reviewed    | Arista  | MSFT, Nokia | 9/09/2020| [5283](https://github.com/Azure/sonic-buildimage/pull/5283) - MergePending  |
 | [Distributed VOQ architecture HLD](https://github.com/Azure/SONiC/blob/a9b221e3252e5ef3a45d18f615c23d3794f39a5b/doc/voq/voq_hld.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/639)-MergePending | Reviewed | Nokia   | MSFT, Arista| 9/23/2020| [380](https://github.com/Azure/sonic-swss-common/pull/380) - MergePending<br>[657](https://github.com/Azure/sonic-sairedis/pull/657) - MergePending<br>[1431](https://github.com/Azure/sonic-swss/pull/1431) - MergePending |
-| [Multi-ASIC support](https://github.com/Azure/SONiC/pull/644)<br>[HLDPR](https://github.com/Azure/SONiC/pull/644)-MergePending  | Reviewed    | MSFT   | Nokia, Arista| 10/15/2020|  |
+| [Multi-ASIC support](https://github.com/Azure/SONiC/pull/644)<br>[HLD PR](https://github.com/Azure/SONiC/pull/644)-MergePending  | Reviewed    | MSFT   | Nokia, Arista| 10/15/2020|  |
 | [Platform Monitoring for Chassis systems](https://github.com/Azure/SONiC/blob/4206c5420c4b63f1d2ec40b10d54adb27fc9d42a/doc/pmon/pmon-chassis-design.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/646)-MergePending  | Reviewed<br>Updates pending    | Nokia  | MSFT, Arista| 10/15/2020|  |
 | [Routing/BGP for Chassis](https://github.com/Azure/SONiC/blob/35d6f8d1a88a8f8b08237d6ec9f719e9c06a6758/doc/voq/bgp_voq_chassis.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/674)-MergePending  | Reviewed<br>Updates pending | Arista   | Nokia, MSFT | 10/30/2020|  |
 | [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/668)-MergePending  | Reviewed    | Nokia   | MSFT, Arista| 10/30/2020|  |
@@ -39,3 +43,4 @@
 | Chassis test framework  |  | Nokia/MSFT  | Cisco, Arista | TBD |  |
 | Re-cycle port support for Chassis  |  TBD | Nokia  | MSFT, Arista | TBD |  |
 | Telemetry support for Chassis  | | | | | |
+| FSI failure detection and System Objects convergence | | Nokia | | | |
