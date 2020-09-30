@@ -1,4 +1,3 @@
-Topics
 
 - **Architecture**
   - [Multi-ASIC support](https://github.com/Azure/SONiC/pull/644)
