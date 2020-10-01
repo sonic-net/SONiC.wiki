@@ -38,7 +38,7 @@
 | [Multi-ASIC support](https://github.com/Azure/SONiC/pull/644)<br>[HLD PR](https://github.com/Azure/SONiC/pull/644)-MergePending  | Reviewed    | MSFT   | Nokia, Arista| 10/15/2020|  |
 | [Platform Monitoring for Chassis systems](https://github.com/Azure/SONiC/blob/4206c5420c4b63f1d2ec40b10d54adb27fc9d42a/doc/pmon/pmon-chassis-design.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/646)-MergePending  | Reviewed<br>Updates pending    | Nokia  | MSFT, Arista| 10/15/2020|  |
 | [Routing/BGP for Chassis](https://github.com/Azure/SONiC/blob/35d6f8d1a88a8f8b08237d6ec9f719e9c06a6758/doc/voq/bgp_voq_chassis.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/674)-MergePending  | Reviewed<br>Updates pending | Arista   | Nokia, MSFT | 10/30/2020|  |
-| [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/668)-MergePending  | Reviewed    | Nokia   | MSFT, Arista| 10/30/2020|  |
+| [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/668)-MergePending  | Reviewed    | Arista   | MSFT, Nokia| 10/30/2020|  |
 | LAG support for Chassis | Mid-Oct | Nokia   | MSFT, Arista | TBD |  |
 | Chassis test framework  |  | Nokia/MSFT  | Cisco, Arista | TBD |  |
 | Re-cycle port support for Chassis  |  TBD | Nokia  | MSFT, Arista | TBD |  |
