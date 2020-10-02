@@ -24,18 +24,24 @@ EOF
 sudo sonic-cfggen -H --write-to-db
 ```
 
-#### 3. Generate a configuration for L2 switch mode
-Below is a sample command line. User should provide a SKU parameter. The output file is stdout for validation purpose. 
+#### 3. View the configuration for L2 switch mode on stdout (optional)
+Below is a sample command line. User should provide a SKU parameter. The output file is on stdout for validation purpose. 
 
 ```
 sonic-cfggen -t /usr/local/lib/python2.7/dist-packages/usr/share/sonic/templates/l2switch.j2 -p -k Mellanox-SN2700-D48C8
 ```
 
 #### 4. Load the configuration into ConfigDB
-Existing ConfigDB will be overwritten.
+Below is a sample command line. User should provide a SKU parameter. Existing ConfigDB content not relating ports and VLAN will be kept.
 ```
 sonic-cfggen -t /usr/local/lib/python2.7/dist-packages/usr/share/sonic/templates/l2switch.j2 -p -k Mellanox-SN2700-D48C8 | sudo config load /dev/stdin -y
 ```
+
+Alternative command line (recommended for 201911 and later branches)
+```
+sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 | sudo config load /dev/stdin -y
+```
+
 
 #### 5. Save ConfigDB for persistence
 ```
