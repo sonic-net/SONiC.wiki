@@ -156,6 +156,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |		     |			    | 				| BGP Add Path: https://tools.ietf.org/rfc/rfc7911.txt |
 |		     |			    | 				| BGP ExtComm: https://tools.ietf.org/rfc/rfc4360.txt |
 |		     |			    | 				| BGP Link bandwidth ExtComm: https://tools.ietf.org/pdf/draft-ietf-idr-link-bandwidth-07.pdf |
+|            |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md) |
+|            |              |               | SONiC shared headroom - enhanced configuration | 
 
 
 **NOTE**
