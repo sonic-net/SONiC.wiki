@@ -42,4 +42,5 @@
 | LAG support for Chassis | early-Nov | Nokia   | MSFT, Arista | TBD |  |
 | Chassis Test Cases (Chassis test framework will be discussed in Test subgroup)  | TBD | Nokia/MSFT  | Cisco, Arista | TBD |  |
 | Re-cycle port support for Chassis  |  TBD | Nokia  | MSFT, Arista | TBD |  |
+| Everflow Support | 10/30/2020 | Arista | MSFT, Nokia | | |
 | FSI failure detection and System Objects convergence | TBD | Nokia | | | |
