@@ -42,5 +42,4 @@
 | LAG support for Chassis | early-Nov | Nokia   | MSFT, Arista | TBD |  |
 | Chassis Test Cases (Chassis test framework will be discussed in Test subgroup)  | TBD | Nokia/MSFT  | Cisco, Arista | TBD |  |
 | Re-cycle port support for Chassis  |  TBD | Nokia  | MSFT, Arista | TBD |  |
-| Telemetry support for Chassis  | | | | | |
-| FSI failure detection and System Objects convergence | | Nokia | | | |
+| FSI failure detection and System Objects convergence | TBD | Nokia | | | |
