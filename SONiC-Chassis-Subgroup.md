@@ -40,7 +40,8 @@
 | [Routing/BGP for Chassis](https://github.com/Azure/SONiC/blob/35d6f8d1a88a8f8b08237d6ec9f719e9c06a6758/doc/voq/bgp_voq_chassis.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/674)-MergePending  | Reviewed<br>Updates pending | Arista   | Nokia, MSFT | Reviewed | [5622](https://github.com/Azure/sonic-buildimage/pull/5622) - Open<br>[5629](https://github.com/Azure/sonic-buildimage/pull/5629) - Open<br>|
 | [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/668)-MergePending  | Reviewed    | Arista   | MSFT, Nokia| 10/30/2020| [1459](https://github.com/Azure/sonic-swss/pull/1459) - Open  |
 | LAG support for Chassis | early-Nov | Nokia   | MSFT, Arista | TBD |  |
-| Chassis Test Cases (Chassis test framework will be discussed in Test subgroup)  | TBD | Nokia/MSFT  | Cisco, Arista | TBD |  |
+| Chassis infrastructure, T2 topologies and sample Testcases converted <br>[HLD PR](https://github.com/Azure/sonic-mgmt/blob/master/ansible/library/multi-asic_aware_module_requirements.md)<br>[HLD PR](https://github.com/Azure/sonic-mgmt/pull/2347)| 11/15 | Nokia/MSFT  | Cisco, Arista | 10/30/2020 |  |
+| Chassis testcase conversion  | TBD | Nokia  | Cisco, Arista | TBD |  |
 | Re-cycle port support for Chassis  |  TBD | Nokia  | MSFT, Arista | TBD |  |
 | Everflow Support | 10/30/2020 | Arista | MSFT, Nokia | | |
 | FSI failure detection and System Objects convergence | TBD | Nokia | MSFT, Arista | | |
