@@ -158,6 +158,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md) |
 |            |              |               | SONiC shared headroom - enhanced configuration | 
 |            |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 | 
+|            |              |               | [SONiC TPID Configuration](https://github.com/Azure/SONiC/pull/681) | 
+  
 
 
 **NOTE**
