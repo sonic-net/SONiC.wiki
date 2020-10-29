@@ -106,7 +106,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md) |
 |SONiC.202012| 12/31/2020   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012) |
 |            |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
-|            |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
 |            |              |               | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8) |
 |            |              |               | Consistent ECMP support (fine grain ECMP) |
 |            |              |               | Console Support for SONiC (Hardware)|
@@ -158,6 +157,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |		     |			    | 				| BGP Link bandwidth ExtComm: https://tools.ietf.org/pdf/draft-ietf-idr-link-bandwidth-07.pdf |
 |            |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md) |
 |            |              |               | SONiC shared headroom - enhanced configuration | 
+|            |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 | 
 
 
 **NOTE**
