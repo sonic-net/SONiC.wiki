@@ -9,7 +9,7 @@
  
 - **Data plane Fabric**
   - [Distributed forwarding in a VOQ architecture HLD](https://github.com/Azure/SONiC/blob/e607a9f3e8e0cc77687acf7913b559210804cc65/doc/chassis/system-ports.md)
-  - Link aggregation
+  - [Link aggregation](https://github.com/Azure/SONiC/blob/332ca53d938e0df24c78d76bcf1117d896ed2683/doc/voq/lag_hld.md)
   - Re-cycle port support for VoQ chassis
 
 
@@ -39,7 +39,7 @@
 | [Platform Monitoring for Chassis systems](https://github.com/Azure/SONiC/blob/4206c5420c4b63f1d2ec40b10d54adb27fc9d42a/doc/pmon/pmon-chassis-design.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/646)-MergePending  | Reviewed<br>Updates pending    | Nokia  | MSFT, Arista| Reviewed | [388](https://github.com/Azure/sonic-swss-common/pull/388) - Open<br>[1145](https://github.com/Azure/sonic-utilities/pull/1145) - Open<br>[124](https://github.com/Azure/sonic-platform-common/pull/124) - Open<br>[97](https://github.com/Azure/sonic-platform-daemons/pull/97) - Open<br>[5523](https://github.com/Azure/sonic-buildimage/pull/5523) - Open<br>**Thermal Section 3.3.2**<br>[395](https://github.com/Azure/sonic-swss-common/pull/395)- Open<br>[131](https://github.com/Azure/sonic-platform-common/pull/131) - Open<br>[101](https://github.com/Azure/sonic-platform-daemons/pull/101)- Open<br>[5624](https://github.com/Azure/sonic-buildimage/pull/5624)-Open<br>**PSUD Section 3.3.1**<br>[104](https://github.com/Azure/sonic-platform-daemons/pull/104)- Open<br>[136](https://github.com/Azure/sonic-platform-common/pull/136)- Open<br>|
 | [Routing/BGP for Chassis](https://github.com/Azure/SONiC/blob/35d6f8d1a88a8f8b08237d6ec9f719e9c06a6758/doc/voq/bgp_voq_chassis.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/674)-MergePending  | Reviewed<br>Updates pending | Arista   | Nokia, MSFT | Reviewed | [5622](https://github.com/Azure/sonic-buildimage/pull/5622) - Open<br>[5629](https://github.com/Azure/sonic-buildimage/pull/5629) - Open<br>|
 | [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md)<br>[HLD PR](https://github.com/Azure/SONiC/pull/668)-MergePending  | Reviewed    | Arista   | MSFT, Nokia| 10/30/2020| [1459](https://github.com/Azure/sonic-swss/pull/1459) - Open  |
-| LAG support for Chassis | early-Nov | Nokia   | MSFT, Arista | TBD |  |
+| [LAG Support for Chassis](https://github.com/Azure/SONiC/blob/332ca53d938e0df24c78d76bcf1117d896ed2683/doc/voq/lag_hld.md)<br> [HLD PR](https://github.com/Azure/SONiC/pull/697) - Open | early-Nov | Nokia   | MSFT, Arista | TBD |  |
 | Chassis infrastructure, T2 topologies and sample Testcases converted <br>[HLD PR](https://github.com/Azure/sonic-mgmt/blob/master/ansible/library/multi-asic_aware_module_requirements.md)<br>[HLD PR](https://github.com/Azure/sonic-mgmt/pull/2347)| 11/15 | Nokia/MSFT  | Cisco, Arista | 10/30/2020 |  |
 | Chassis testcase conversion  | TBD | Nokia  | Cisco, Arista | TBD |  |
 | Re-cycle port support for Chassis  |  TBD | Nokia  | MSFT, Arista | TBD |  |
