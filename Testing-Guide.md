@@ -1,32 +1,43 @@
-## Testlab/Testbed
+Most testing resources live in the [sonic-mgmt repo](https://github.com/Azure/sonic-mgmt).
 
-Please find testlab setup instructions [here](https://github.com/Azure/sonic-mgmt/blob/master/ansible/README.testbed.md)
-      
+Different repos/packages/submodules may also have unit tests of their own that live in that repo (e.g. the Docker Virtual Switch tests in the sonic-swss repo).
+
+## SONiC Testbed
+Instructions for setting up the physical SONiC testbed can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/ansible/README.testbed.md).
+
+## SONiC Virtual Testbed
+We also support a virtualized SONiC testbed that can simulate a running SONiC device and accompanying network topology using KVM and Docker. This test setup does not require any physical switching hardware or any vendor SAI. This testbed should be used to validate the control plane behavior of SONiC features during development and to prevent regressions in the master SONiC image.
+
+Instructions for setting up this testbed can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/ansible/doc/README.testbed.VsSetup.md).
+
 ## Minigraph
-  Minigraph is the only resource/starting point for configuring a SONiC device.
+The minigraph file (i.e. `minigraph.xml`) is the starting point for configuring a SONiC device.
 
-  Minigraph is a XML format file. Each SONiC device must have a matching Minigraph file for device configuration and test.
+The minigraph is an XML format file that describes the device configuration in a version-neutral and platform-neutral way. Each SONiC device must have a matching minigraph file for device configuration and test.
 
-  SONiC devices Minigraph files could be saved locally or centralized saved in a remote location. 
+SONiC minigraph files can be saved locally or in a centralized remote location. 
 
-  All local Minigraph files are saved under ansible/minigraph folder. The file name must match your SONiC device name specified in 'lab' inventory file under ansible/ folder
+All local minigraph files are saved under ansible/minigraph folder. The file name must match your SONiC device name specified in 'lab' inventory file under the `ansible` folder in `sonic-mgmt`.
 
-  [[ Configuration and Minigraph ]]
-
-  [[ Generate Minigraph File Based On Testbed Type ]]
+#### Further configuration info:
+- [[ Configuration ]]
+- [[ Configuration with Minigraph (~Sep 2017) ]]
+- [[ Generate Minigraph File Based On Testbed Type ]]
  
-## **Run Tests**
+## How to run tests
+All tests (physical or virtual) are run from inside the `sonic-mgmt` docker container. Detailed instruction for setting up the `sonic-mgmt` container can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/ansible/doc/README.testbed.Setup.md) with the other testbed setup instructions.
 
-### How to Run Test
-   * Run all tests from in *sonic-mgmt* docker. 
+### Pytest (for testing SONiC master branch, 201911< qualification)
+- [How to run pytests](https://github.com/Azure/sonic-mgmt/blob/master/tests/README.md)
+- [Style guidelines for writing pytests](https://github.com/Azure/sonic-mgmt/blob/master/tests/styleguide.md)
+- [Test Cases](https://github.com/Azure/sonic-mgmt/tree/master/tests)
 
-     [Detailed instruction of sonic-mgmt docker](https://github.com/Azure/sonic-mgmt/blob/master/ansible/doc/README.testbed.Setup.md)
+### Ansible Tests (<201811 qualification)
+- [How to run ansible tests](https://github.com/Azure/sonic-mgmt/blob/master/ansible/README.test.md)
+- [Test Case List](https://github.com/Azure/sonic-mgmt/blob/master/ansible/roles/test/vars/testcases.yml)
 
-  ### Tests that you may run to validate SONiC switch features of your platform 
-   * [Test List](https://github.com/Azure/sonic-mgmt/blob/master/ansible/roles/test/vars/testcases.yml)
-   * [How to run tests](https://github.com/Azure/sonic-mgmt/blob/master/ansible/README.test.md)
-
-Here are some test design docs
+## SONiC Test Plans
+Here are some test design docs:
   * [[ ACL Test Plan ]] [deprecated]
   * [ACL Ingress & Egress Test Plan](https://github.com/Azure/SONiC/blob/master/doc/acl/ACL-Ingress-Egress-test-plan.md)
   * [[ DHCP Relay Agent Test Plan ]]
