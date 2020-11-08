@@ -102,6 +102,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |-- platform_reboot
  |   |   |-- pmon_daemon_control.json
  |   |   |-- sensors.conf
+ |   |   |-- pcie.yaml
  ```
 
 * Files that are specific to a unique platform as recognized by ONIE but are shared among all hardware SKU variations of said platform should be placed directly under the appropriate `<ONIE_PLATFORM_STRING>/` directory.
@@ -300,6 +301,24 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
         set curr2_crit 37
     ```
   - Testing: Testing is device-specific. You will need to adjust your thresholds and confirm that alarms are generated accordingly.
+
+--------------------------------------------------------------------------------
+
+- **pcie.yaml**
+  - yaml file which contains the platform device information.
+  - Should contain the pcie `bus`, `dev`, `fn`, `id` and `name` information of all PCIe devices in the platform that need to be monitored.
+  - The file will be utilized by the pcied in sonic-platform-daemons repository when monitoring the PCIe devices' status periodically and pcie-check.service which is checking the initial PCIe device status.
+    ```
+    - bus: '00'
+      dev: '14'
+      fn: '2'
+      id: 1f41
+      name: 'Ethernet controller: Intel Corporation Ethernet Connection I354'
+    ```
+  - Examples (both are currently works-in-progress, and thus are incomplete):
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6100_c2538-r0/plugins/pcie.yaml
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7060_cx32s/plugins/pcie.yaml
+* This file can be generated using `pcieutil pcie_generate`.
 
 --------------------------------------------------------------------------------
 
