@@ -93,6 +93,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |   |-- led_control.py
  |   |   |   |-- psuutil.py [DEPRECATED]
  |   |   |   |-- sfputil.py [DEPRECATED]
+ |   |   |   |-- pcie.yaml
  |   |   |-- default_sku
  |   |   |-- fancontrol
  |   |   |-- installer.conf
@@ -102,7 +103,6 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |-- platform_reboot
  |   |   |-- pmon_daemon_control.json
  |   |   |-- sensors.conf
- |   |   |-- pcie.yaml
  ```
 
 * Files that are specific to a unique platform as recognized by ONIE but are shared among all hardware SKU variations of said platform should be placed directly under the appropriate `<ONIE_PLATFORM_STRING>/` directory.
