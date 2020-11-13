@@ -1,3 +1,5 @@
+Missed any meeting? Find Chassis working group [Meeting Recordings](https://www.opencompute.org/wiki/Networking/SONiC) here. 
+
 ### Design docs for SONiC on Chassis: 
 
 - **Architecture**
