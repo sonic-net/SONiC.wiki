@@ -88,7 +88,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |              |              |             | [HW resource monitor](https://github.com/Azure/SONiC/pull/439) |
 |              |              |             | [NAT](https://github.com/Azure/SONiC/pull/390) |
 |              |              |             | ONIE FW tools - bios & cpld|
-| SONiC.202006 | 06/30/2020   | SAI1.6.3    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202006) |
+| SONiC.202006 | 06/30/2020   | SAI1.6.3    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202006), [Release Note](https://github.com/Azure/SONiC/blob/9da3e719a613512963b075f2bd151c6d56d6b902/doc/SONiC_202006_Release_Notes.md) |
 |            |              |               | Build Improvements |
 |            |              |               | Bulk API for route |
 |            |              |               | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) |
