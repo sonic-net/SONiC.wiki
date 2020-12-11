@@ -3,12 +3,12 @@ Most testing resources live in the [sonic-mgmt repo](https://github.com/Azure/so
 Different repos/packages/submodules may also have unit tests of their own that live in that repo (e.g. the Docker Virtual Switch tests in the sonic-swss repo).
 
 ## SONiC Testbed
-Instructions for setting up the physical SONiC testbed can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/ansible/README.testbed.md).
+Instructions for setting up the physical SONiC testbed can be found [here](https://github.com/Azure/sonic-mgmt/tree/master/docs/testbed).
 
 ## SONiC Virtual Testbed
 We also support a virtualized SONiC testbed that can simulate a running SONiC device and accompanying network topology using KVM and Docker. This test setup does not require any physical switching hardware or any vendor SAI. This testbed should be used to validate the control plane behavior of SONiC features during development and to prevent regressions in the master SONiC image.
 
-Instructions for setting up this testbed can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/ansible/doc/README.testbed.VsSetup.md).
+Instructions for setting up this testbed can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/README.testbed.VsSetup.md).
 
 ## Minigraph
 The minigraph file (i.e. `minigraph.xml`) is the starting point for configuring a SONiC device.
