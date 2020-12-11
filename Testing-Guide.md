@@ -28,12 +28,12 @@ All local minigraph files are saved under ansible/minigraph folder. The file nam
 All tests (physical or virtual) are run from inside the `sonic-mgmt` docker container. Detailed instruction for setting up the `sonic-mgmt` container can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/ansible/doc/README.testbed.Setup.md) with the other testbed setup instructions.
 
 ### Pytest (for testing SONiC master branch, 201911< qualification)
-- [How to run pytests](https://github.com/Azure/sonic-mgmt/blob/master/tests/README.md)
-- [Style guidelines for writing pytests](https://github.com/Azure/sonic-mgmt/blob/master/tests/styleguide.md)
+- [How to run pytests](https://github.com/Azure/sonic-mgmt/tree/master/docs/tests)
+- [Style guidelines for writing pytests](https://github.com/Azure/sonic-mgmt/blob/master/docs/tests/styleguide.md)
 - [Test Cases](https://github.com/Azure/sonic-mgmt/tree/master/tests)
 
 ### Ansible Tests (<201811 qualification)
-- [How to run ansible tests](https://github.com/Azure/sonic-mgmt/blob/master/ansible/README.test.md)
+- [How to run ansible tests](https://github.com/Azure/sonic-mgmt/blob/master/docs/ansible/README.test.md)
 - [Test Case List](https://github.com/Azure/sonic-mgmt/blob/master/ansible/roles/test/vars/testcases.yml)
 
 ## SONiC Test Plans
