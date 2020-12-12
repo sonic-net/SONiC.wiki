@@ -25,7 +25,7 @@ All local minigraph files are saved under ansible/minigraph folder. The file nam
 - [[ Generate Minigraph File Based On Testbed Type ]]
  
 ## How to run tests
-All tests (physical or virtual) are run from inside the `sonic-mgmt` docker container. Detailed instruction for setting up the `sonic-mgmt` container can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/ansible/doc/README.testbed.Setup.md) with the other testbed setup instructions.
+All tests (physical or virtual) are run from inside the `sonic-mgmt` docker container. Detailed instruction for setting up the `sonic-mgmt` container can be found [here](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/README.testbed.Setup.md) with the other testbed setup instructions.
 
 ### Pytest (for testing SONiC master branch, 201911< qualification)
 - [How to run pytests](https://github.com/Azure/sonic-mgmt/tree/master/docs/tests)
@@ -52,4 +52,5 @@ Here are some test design docs:
   * [[ IPv4 Decapsulation test ]]
   * [[ PFC Watchdog Test Plan ]]
   * [ pfc, Vlan and many other test plan and design documents (click upper right corner 'Pages') ](https://github.com/Azure/sonic/wiki)
-  * [Other Tests](https://github.com/Azure/sonic-mgmt/blob/master/ansible/README.test.md)
+  * [Other Tests](https://github.com/Azure/sonic-mgmt/blob/master/docs/ansible/README.test.md)
+  * [Other Test Plans](https://github.com/Azure/sonic-mgmt/tree/master/docs/testplan)
