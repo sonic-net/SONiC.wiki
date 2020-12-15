@@ -106,7 +106,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md) |
 |SONiC.202012| 12/31/2020   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012) |
 |            |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
-|            |              |               | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/pull/383/files#diff-93861062eace24add663831081adefc8) |
 |            |              |               | Consistent ECMP support (fine grain ECMP) |
 |            |              |               | Console Support for SONiC (Hardware)|
 |            |              |               | Console Support for SONiC (SSH forwarding)|
@@ -122,16 +121,15 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | Flow-based Services (incl. packet DSCP remark) |
 |            |              |               | [FRR BGP NBI](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md) |
 |            |              |               | [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md) |
-|            |              |               | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/blob/3d2e5e66e05bcce0a64f5ad077b96ae2006527fd/doc/ipv6/ipv6_link_local.md) |
 |            |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/blob/f39c72147209aab8fec5deebb965bf4c91a1f876/doc/platform/nlapi/netlink_api_kernel_programming.md) |
 |            |              |               | Kubernetes (docker to be controlled by Kubernetes) |
 |            |              |               | L2 Dot1Q tunneling support |
 |            |              |               | [L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379)|
 |            |              |               | MACSec support in Chassis |
 |            |              |               | Management Framework (Phase 2) |
-|            |              |               | [Management Framework RBAC](https://github.com/Azure/SONiC/blob/48fab9db4f090c5beaea5f7a8fdcb9474d23a4e9/doc/aaa/SONiC%20RBAC.md) |
+(https://github.com/Azure/SONiC/blob/48fab9db4f090c5beaea5f7a8fdcb9474d23a4e9/doc/aaa/SONiC%20RBAC.md) |
 |            |              |               | MC-LAG (L2) |
-|            |              |               | [Media Enhancements (Media Information & Settings)](https://github.com/Azure/SONiC/blob/a6e9636552149829e39a82705d1ad2b48a17b3f0/doc/media-info-enhancements/media-info.md) |
+(https://github.com/Azure/SONiC/blob/a6e9636552149829e39a82705d1ad2b48a17b3f0/doc/media-info-enhancements/media-info.md) |
 |            |              |               | Merge common lib for C++ and python (SWSS common lib)  |
 |            |              |               | Move from Python2->python3 |
 |            |              |               | [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
@@ -146,10 +144,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | SONiC shared headroom - enhanced configuration |
 |            |              |               | Support hardware reboot/reload reason (Streaming Telemetry)|
 |            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
-|            |              |               | Telemetry support for Multi-ASIC |
 |            |              |               | VoQ Chassis Support in SONiC |
-|            |              |               | VXLAN diff tool |
-|            |              |               | VXLAN ping tool |
 |            |              |               |                 |
 | Backlog    |              |               |                 |
 |		     |			    | 				| BGP Add Path: https://tools.ietf.org/rfc/rfc7911.txt |
