@@ -159,6 +159,11 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | SONiC shared headroom - enhanced configuration | 
 |            |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 | 
 |            |              |               | [SONiC TPID Configuration](https://github.com/Azure/SONiC/pull/681) | 
+|            |              |               | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)| 
+|            |              |               | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/blob/3d2e5e66e05bcce0a64f5ad077b96ae2006527fd/doc/ipv6/ipv6_link_local.md)| 
+|            |              |               | [Management Framework RBAC](https://github.com/Azure/SONiC/blob/48fab9db4f090c5beaea5f7a8fdcb9474d23a4e9/doc/aaa/SONiC%20RBAC.md) | 
+|            |              |               | [Media Enhancements<br>(Media Information & Settings)](https://github.com/Azure/SONiC/blob/a6e9636552149829e39a82705d1ad2b48a17b3f0/doc/media-info-enhancements/media-info.md) | 
+
   
 
 
