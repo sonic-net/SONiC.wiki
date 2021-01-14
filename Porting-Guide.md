@@ -65,9 +65,6 @@ sonic_platform/
 
 After the `sonic-platform` package is built, it should be installed in the host OS by calling `pip3 install sonic_platform-1.0-py3-none-any.whl`, and then the `sonic_platform-1.0-py3-none-any.whl` file should be copied to the appropriate `device/<VENDOR_NAME>/<ONIE_PLATFORM_STRING>/` directory. When the PMon (platform monitor) container starts up, it will look for the wheel file in that location and install it if it is not yet installed.
 
-NOTE: At the moment, we are transitioning to Python 3. So until further notice, all platforms should build both Python 3 and Python 2 verisons of their `sonic-platform` package (the Python 2 version should be named `sonic_platform-1.0-py2-none-any.whl` and should be installed by calling `pip install sonic_platform-1.0-py2-none-any.whl`. Python 2 support will be removed in the near future.
-
-
 ## Device-Specific Files
 
 All files that contain configuration or diagnostic information that are specific to a particular platform or hardware SKU reside under the `device/` subdirectory [here](https://github.com/Azure/sonic-buildimage/tree/master/device). The hierarchy of which is described in the following section.
