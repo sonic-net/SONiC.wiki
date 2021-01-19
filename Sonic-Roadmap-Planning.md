@@ -144,6 +144,47 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
 |            |              |               | VoQ Chassis Support in SONiC |
 |            |              |               |                 |
+|SONiC.202106| 06/30/2021   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106) |
+|			 |				|				| Telemetry for Multi-ASIC |
+| 			 |              |               | Telemetry for Chassis |
+| 			 |              |               | IPv6 Link Local/ BGP Unnumbered |
+| 			 |              |               | Radius AAA |
+| 			 |              |               | ACL enhancements | 
+| 			 |              |               | QoS enhancements |
+| 			 |              |               | DHCP relay enhancements |
+| 			 |              |               | IP Helper |
+| 			 |              |               | BUM storm control | 
+| 			 |              |               | IGMP Snooping | 
+| 			 |              |               | PVST/RPVST+  |  
+| 			 |              |               | Port Channel enhancements | 
+| 			 |              |               | MC-LAG enhancements |
+| 			 |              |               | UDLD | 
+| 			 |              |               | DHCP relay IPv6 support | 
+| 			 |              |               | App extension with Orchagent/SWSS | 
+| 			 |              |               | App extension CLI generation tool | 
+| 			 |              |               | VNET ping tool to debug VNET configuration |
+| 			 |              |               | Dynamic Policy Based Hashing | 
+| 			 |              |               | Add FRR running configuration to techsupport |	
+| 			 |              |               | TPID config suppor | 
+| 			 |              |               | Kubernetes enhancements | 
+| 			 |              |               | (Test) Deprecating Python2 platform daemons |
+| 			 |              |               | MACSEC enhancement: primary & fallback case |
+| 			 |              |               | Error handling (swss)	| 
+| 			 |              |               | 100% SONiC YANG model	 |  
+| 			 |              |               | Testcase/Testbed Infrastructure |
+| 			 |              |               | New branch creation for Debian11 | 
+| 			 |              |               | SONiC fanout support |
+| 			 |              |               | Dynamic hash policy |
+| 			 |              |               | Telemetry for BGP | 
+| 			 |              |               | Inband mgmt VRF |
+| 			 |              |               | Sample Rate on mirror	|
+| 			 |              |               | Sflow with remote collector |	
+| 			 |              |               | V4/V6 L3 ACL optimization | 
+| 			 |              |               | SONiC for MPLS | 
+| 			 |              |               | 6to4 NAT | 
+| 			 |              |               | MPLS SRv6 |  
+| 			 |              |               | Segment Routing support in SONiC | 
+|			 |				|				|				  | 
 | Backlog    |              |               |                 |
 |		     |			    | 				| BGP Add Path: https://tools.ietf.org/rfc/rfc7911.txt |
 |		     |			    | 				| BGP ExtComm: https://tools.ietf.org/rfc/rfc4360.txt |
