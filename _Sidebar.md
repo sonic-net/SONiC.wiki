@@ -7,6 +7,9 @@
   * [Configuration](https://github.com/Azure/sonic-swss/blob/master/doc/Configuration.md)
   * [Command Reference](https://github.com/Azure/sonic-utilities/blob/master/doc/Command-Reference.md)
   * [[Troubleshooting Guide]]
+  * [[SONiC Roadmap Planning]]
+  * [SONiC on virtual machine for Windows](https://github.com/Azure/SONiC/wiki/SONiC-on-virtual-machine-for-Windows)
+
 * For Developers
   * [[Becoming a Contributor]]
   * [[Architecture]]
