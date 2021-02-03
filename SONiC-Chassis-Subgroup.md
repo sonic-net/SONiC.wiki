@@ -80,11 +80,12 @@ Missed any meeting? Find Chassis working group [Meeting Recordings](https://www.
 |**BGP on Chassis Test plan** |LAG on Chassis Test case| | Arista| | |
 |**Fabric Test plan** |LAG on Chassis Test case| | Arista| | |
 |**Everflow support Test plan** |LAG on Chassis Test case| | Arista| | |
-|**T1 test case conversion** |test_interfaces.py, test_nbr_health.py, iface_namingmode and new DUT selection mechanism| [2813](https://github.com/Azure/sonic-mgmt/pull/2813)| Nokia| Yes| Review in progress |
-| |LLDP, ARP, Route| | Nokia | | |
-| |FIB, Syslog| |  | | |
-| |PortStat, IpFwd, DropPkts| | | | |
-| |SystemHealth, Monit| | | | |
-| |SNMP, TechSupport, TACACS| | Nokia | | |
-| |Read_Mac, Auto_restart, CRM| | Nokia | | |
+|**T1 test case conversion** |test_interfaces.py, test_nbr_health.py, iface_namingmode and new DUT selection mechanism, ARP, Route, Syslog, Monit, read_mac, TechSupport, PortStat| [2813](https://github.com/Azure/sonic-mgmt/pull/2813)| Nokia| Yes| Review in progress |
+| |LLDP| | Nokia | | |
+| |FIB| [2860](https://github.com/Azure/sonic-mgmt/pull/2860)| Nokia  | | |
+| | IpFwd| [2891](https://github.com/Azure/sonic-mgmt/pull/2891)| Nokia| | |
+| | Drop Packets| [2868](https://github.com/Azure/sonic-mgmt/pull/2868)| MSFT | | |
+| |System Health, Syslog | | | | |
+| |SNMP, TACACS| | Nokia | | |
+| | Auto_restart, CRM| | Nokia | | |
 | |Platform tests - Legacy CLI and API| | Nokia | | |
