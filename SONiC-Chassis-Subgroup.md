@@ -30,7 +30,7 @@ Missed any meeting? Find Chassis working group [Meeting Recordings](https://www.
 
 
 - **Testing**
-  - Chassis testing infrastructure
+  - Chassis testing infrastructure - Refer table below
 
 ### Project Status:
 
@@ -49,3 +49,42 @@ Missed any meeting? Find Chassis working group [Meeting Recordings](https://www.
 | Recycle Port support<br>[HLD PR](https://github.com/Azure/SONiC/pull/742) - Open | 1/27/2021 | Arista | MSFT, Nokia | | **Inband Vlan**<br>[1555](ttps://github.com/Azure/sonic-swss/pull/1555) - **Open(New)**|
 | Mini-graph support | 2/2/2021 | Arista | MSFT, Nokia | | [5991](https://github.com/Azure/sonic-buildimage/pull/5991) - **Open (New)**<br>**Default Config**<br>[1228](https://github.com/Azure/sonic-utilities/pull/1228) - **Open (New)**|
 | FSI failure detection and System Objects convergence | (Best-effort) 12/15/2020 | Nokia | MSFT, Arista | | |
+
+### Chassis Testing Effort:
+
+| Functional area  | Description | PR# | Owner  | Reviewed | PR Status     |                                             
+| ------------------ | -------------- | -----------|-----------| ----------------- | --------------------- | 
+| **Adapt testcases for SONiC Chassis**| Chassis Test Infrastructure | [2511](https://github.com/Azure/sonic-mgmt/pull/2511) |  Nokia| Yes|  Merged|
+| | Implementation of multi-DUT and multi-ASIC as per PR 2347 | [2417](https://github.com/Azure/sonic-mgmt/pull/2417) |  Nokia| Yes|  Merged|
+| | [multi-dut] - Sanity checks for multi-duts | [2478](https://github.com/Azure/sonic-mgmt/pull/2478) |  Nokia| Yes|  Merged|
+| | Config_facts enhancements for multi-asic and support in SonicAsic | [2435](https://github.com/Azure/sonic-mgmt/pull/2435) |  Nokia| Yes|  Merged|
+| | Test bgp facts - skip for supervisor card in a SONiC chassis | [2509](https://github.com/Azure/sonic-mgmt/pull/2509) |  Nokia| Yes|  Merged|
+| | Adding module_utils to allow for common utilites that can be shared among ansible| [2623](https://github.com/Azure/sonic-mgmt/pull/2623) |  Nokia| Yes|  Merged|
+| | Support for not all DUT ports connected to a fanout switch | [2517](https://github.com/Azure/sonic-mgmt/pull/2517) |  Nokia| Yes|  Merged|
+| | Creategraph - Support comments and empty lines in the lab_devices and lab links csv files | [2547](https://github.com/Azure/sonic-mgmt/pull/2547) |  Nokia| Yes|  Merged|
+| |Introduce basic T2 topology | [2638](https://github.com/Azure/sonic-mgmt/pull/2638) |  Nokia| Yes|  Merged|
+| | Additional fixtures to filter DUTs as per specific test case needs | [2693](https://github.com/Azure/sonic-mgmt/pull/2693) |  Nokia| Yes|  Merged|
+| | Support for gen-mg to work with multi-dut where VMs connect to only a single host and supervisor card| [2700](https://github.com/Azure/sonic-mgmt/pull/2700) |  Nokia| Yes|  Review in progress|
+| |Optimizing dut selection fixtures in pytest_generate_tests | [2811](https://github.com/Azure/sonic-mgmt/pull/2811) |  Nokia| Yes|  Review in progress|
+| |Making log analyzer fixture work with multiple DUTs in multi-dut testbed| [2809](https://github.com/Azure/sonic-mgmt/pull/2809) |  Nokia| No|  |
+| **VOQ test plan** |VOQ test plan | [2659](https://github.com/Azure/sonic-mgmt/pull/2659) |  Nokia| Yes|  Review in progress|
+| |System Initialization & Neighbor Lifecycle functional| [2826](https://github.com/Azure/sonic-mgmt/pull/2826) |  Nokia| No|  Need reviewers |
+| |Neighbor & Router Interface lifecycle events | | Nokia | | |
+| |Host IP Forwarding| | Nokia | | |
+|**PMON Test plan**|PMON Test plan | [2695](https://github.com/Azure/sonic-mgmt/pull/2695) |  Nokia| Yes|  Review in progress |
+||Framework for selecting pluggable components for sonic modular chassis, and CLI Tests | [2794](https://github.com/Azure/sonic-mgmt/pull/2794) |  Nokia| Yes|  Review in progress (Need Arista reviewers) |
+| |PMON API test cases| | Nokia | | |
+| |Thermal CLI test case| | Nokia | | Need json file for sonic buildimage |
+|**LAG Test plan** |LAG on Chassis Test case| | Nokia | | |
+| |4 Test cases for LAG| | Nokia | | |
+|**BGP on Chassis Test plan** |LAG on Chassis Test case| | Arista| | |
+|**Fabric Test plan** |LAG on Chassis Test case| | Arista| | |
+|**Everflow support Test plan** |LAG on Chassis Test case| | Arista| | |
+|**T1 test case conversion** |test_interfaces.py, test_nbr_health.py, iface_namingmode and new DUT selection mechanism| [2813](https://github.com/Azure/sonic-mgmt/pull/2813)| Nokia| Yes| Review in progress |
+| |LLDP, ARP, Route| | Nokia | | |
+| |FIB, Syslog| |  | | |
+| |PortStat, IpFwd, DropPkts| | | | |
+| |SystemHealth, Monit| | | | |
+| |SNMP, TechSupport, TACACS| | Nokia | | |
+| |Read_Mac, Auto_restart, CRM| | Nokia | | |
+| |Platform tests - Legacy CLI and API| | Nokia | | |
