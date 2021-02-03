@@ -90,12 +90,12 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |   |-- led_control.py
  |   |   |   |-- psuutil.py [DEPRECATED]
  |   |   |   |-- sfputil.py [DEPRECATED]
- |   |   |   |-- pcie.yaml
  |   |   |-- default_sku
  |   |   |-- fancontrol
  |   |   |-- installer.conf
- |   |   |-- platform_env.conf
  |   |   |-- led_proc_init.soc
+ |   |   |-- pcie.yaml
+ |   |   |-- platform_env.conf
  |   |   |-- platform.json
  |   |   |-- platform_reboot
  |   |   |-- pmon_daemon_control.json
@@ -313,9 +313,9 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
       name: 'Ethernet controller: Intel Corporation Ethernet Connection I354'
     ```
   - Examples (both are currently works-in-progress, and thus are incomplete):
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6100_c2538-r0/plugins/pcie.yaml
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7060_cx32s/plugins/pcie.yaml
-* This file can be generated using `pcieutil pcie_generate`.
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6100_c2538-r0/pcie.yaml
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7060_cx32s/pcie.yaml
+* This file can be generated using `pcieutil generate`.
 
 --------------------------------------------------------------------------------
 
