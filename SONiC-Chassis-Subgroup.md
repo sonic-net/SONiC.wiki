@@ -71,15 +71,15 @@ Missed any meeting? Find Chassis working group [Meeting Recordings](https://www.
 | |System Initialization & Neighbor Lifecycle functional| [2826](https://github.com/Azure/sonic-mgmt/pull/2826) |  Nokia| No|  Need reviewers |
 | |Neighbor & Router Interface lifecycle events | | Nokia | | |
 | |Host IP Forwarding| | Nokia | | |
-|**PMON Test plan**|PMON Test plan | [2695](https://github.com/Azure/sonic-mgmt/pull/2695) |  Nokia| Yes|  Review in progress |
-||Framework for selecting pluggable components for sonic modular chassis, and CLI Tests | [2794](https://github.com/Azure/sonic-mgmt/pull/2794) |  Nokia| Yes|  Review in progress (Need Arista reviewers) |
+|**PMON Test plan**|PMON Test plan | [2695](https://github.com/Azure/sonic-mgmt/pull/2695) |  Nokia| Yes|  Merged |
+||Framework for selecting pluggable components for sonic modular chassis, and CLI Tests | [2794](https://github.com/Azure/sonic-mgmt/pull/2794) |  Nokia| Yes|  Review in progress |
 | |PMON API test cases| | Nokia | | |
 | |Thermal CLI test case| | Nokia | | Need json file for sonic buildimage |
 |**LAG Test plan** |LAG on Chassis Test case| | Nokia | | |
 | |4 Test cases for LAG| | Nokia | | |
-|**BGP on Chassis Test plan** |LAG on Chassis Test case| | Arista| | |
-|**Fabric Test plan** |LAG on Chassis Test case| | Arista| | |
-|**Everflow support Test plan** |LAG on Chassis Test case| | Arista| | |
+|**BGP on Chassis Test plan** || | Arista| | |
+|**Fabric Test plan** || | Arista| | |
+|**Everflow support Test plan** || | Arista| | |
 |**T1 test case conversion** |test_interfaces.py, test_nbr_health.py, iface_namingmode and new DUT selection mechanism, ARP, Route, Syslog, Monit, read_mac, TechSupport, PortStat| [2813](https://github.com/Azure/sonic-mgmt/pull/2813)| Nokia| Yes| Review in progress |
 | |LLDP| | Nokia | | |
 | |FIB| [2860](https://github.com/Azure/sonic-mgmt/pull/2860)| Nokia  | | |
