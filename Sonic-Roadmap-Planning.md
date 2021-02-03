@@ -132,7 +132,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               |    |
 |SONiC.202106| 06/30/2021   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106) |
 |			 |				|				| Telemetry for Multi-ASIC |
-| 			 |              |               | Telemetry for Chassis |
 | 			 |              |               | [IPv6 Link Local/ BGP Unnumbered](https://github.com/Azure/SONiC/blob/3d2e5e66e05bcce0a64f5ad077b96ae2006527fd/doc/ipv6/ipv6_link_local.md) |
 | 			 |              |               | Radius AAA |
 | 			 |              |               | ACL enhancements | 
@@ -162,8 +161,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | Testcase/Testbed Infrastructure |
 | 			 |              |               | New branch creation for Debian11 | 
 | 			 |              |               | SONiC fanout support |
-| 			 |              |               | Dynamic hash policy |
-| 			 |              |               | Telemetry for BGP | 
 | 			 |              |               | Inband mgmt VRF |
 | 			 |              |               | Sample Rate on mirror	|
 | 			 |              |               | Sflow with remote collector |	
@@ -209,7 +206,9 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | L2 Dot1Q tunneling support |
 |            |              |               | [L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379)|
 |            |              |               | [PDK - Platform Driver Development Framework](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
-
+| 			 |              |               | Telemetry for Chassis |
+| 			 |              |               | Dynamic hash policy |
+| 			 |              |               | Telemetry for BGP | 
   
 
 

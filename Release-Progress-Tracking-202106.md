@@ -4,7 +4,6 @@
 | ------ | ------- | -----|---------| ------------ | ------- | 
 | | | |  | | |
 | Telemetry for Multi-ASIC | |	MSFT  |  | | |
-| Telemetry for Chassis | |	TBD | |  |To be discussed in Chassis workgroup | 
 | IPv6 Link Local/ BGP Unnumbered | |	BRCM | |  |Deferred from 202012 release  | 
 | Radius AAA	| | BRCM | |  |Deferred from 202012 release  | 
 | ACL enhancements	| | BRCM | |  | | 
@@ -34,8 +33,6 @@
 | Testcase/Testbed Infrastructure|	 | MSFT | |  | | 
 | New branch creation for Debian11	| | MSFT | |  | | 
 | SONiC fanout support	| | MSFT | |  | | 
-| Dynamic hash policy|	 | MSFT | |  | | 
-| Telemetry for BGP	| | MSFT | |  | | 
 | Inband mgmt VRF |	 | DELL | |  |  HLD pending for review (#638) | 
 | Sample Rate on mirror	| | Innovium | |  | Ability to sample on a mirror. i.e, instead of mirroring all the packets, just send 1 out of n packets. This involves adding SONiC support  for Mirror session attribute SAI_MIRROR_SESSION_ATTR_SAMPLE_RATE. | 
 | Sflow with remote collector |	 | Innovium | |  |  Currently, SONiC supports sending sFlow samples to local CPU. Add support to send the samples to a remote collector  using a mirror session of type (SAI_SAMPLEPACKET_TYPE_MIRROR_SESSION).| 
