@@ -65,6 +65,18 @@ sonic_platform/
 
 After the `sonic-platform` package is built, it should be installed in the host OS by calling `pip3 install sonic_platform-1.0-py3-none-any.whl`, and then the `sonic_platform-1.0-py3-none-any.whl` file should be copied to the appropriate `device/<VENDOR_NAME>/<ONIE_PLATFORM_STRING>/` directory. When the PMon (platform monitor) container starts up, it will look for the wheel file in that location and install it if it is not yet installed.
 
+### Testing/Validation
+#### NOTE: This section is a work-in-progress
+- Ensure all platform daemons function properly
+    - TODO
+- Ensure the `sfputil` utility can properly communicate with transceivers
+    - Call the `sfputil` application and confirm the following functionality is as expected
+        - `sfputil show eeprom` / `sfputil show eeprom --dom`: Verify all transceivers' EEPROM data is displayed properly
+        - `sfputil show presence`: Verify all transceivers' presence status is displayed properly
+        - `sfputil show lpmode`: Verify all transceivers' low-power mode status is displayed properly
+        - `sfputil reset ...`: Attempt to reset every transceiver, verify all transceivers reset properly
+        - `sfputil lpmode ...`: Enable low-power mode on all transceivers, verify all transceivers have low-power mode enabled. Disable low-power mode on all transceivers, verify all transceivers have low-power mode disabled.
+
 ## Device-Specific Files
 
 All files that contain configuration or diagnostic information that are specific to a particular platform or hardware SKU reside under the `device/` subdirectory [here](https://github.com/Azure/sonic-buildimage/tree/master/device). The hierarchy of which is described in the following section.
@@ -86,10 +98,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |   |-- sai.profile
  |   |   |   |-- xxx.config.bcm
  |   |   |-- plugins/ [DEPRECATED]
- |   |   |   |-- eeprom.py [DEPRECATED]
  |   |   |   |-- led_control.py
- |   |   |   |-- psuutil.py [DEPRECATED]
- |   |   |   |-- sfputil.py [DEPRECATED]
  |   |   |-- default_sku
  |   |   |-- fancontrol
  |   |   |-- installer.conf
@@ -132,7 +141,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     MINSTART=hwmon2/device/pwm2=75 hwmon2/device/pwm1=75
     MINSTOP=hwmon2/device/pwm2=22 hwmon2/device/pwm1=22
     ```
-  - Testing: Testing is device-specific. You will need to devise a way to test your temperature thresholds and related fan speeds.
+  - Testing/Validation: Testing is device-specific. You will need to devise a way to test your temperature thresholds and related fan speeds.
 
 --------------------------------------------------------------------------------
 
@@ -150,7 +159,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     ONIE_PLATFORM_EXTRA_CMDLINE_LINUX="acpi_enforce_resources=lax acpi=noirq"
     VAR_LOG_SIZE=100
     ```
-  - Testing: Build and install a SONiC image to confirm the installer was configured as expected.
+  - Testing/Validation: Build and install a SONiC image to confirm the installer was configured as expected.
 
 --------------------------------------------------------------------------------
 
@@ -163,7 +172,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     dmasize=128M
     usemsi=1
     ```
-  - Testing: Build and install a SONiC image to confirm the platform modules were loaded with the values configured.
+  - Testing/Validation: Build and install a SONiC image to confirm the platform modules were loaded with the values configured.
 
 --------------------------------------------------------------------------------
 
@@ -172,7 +181,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     - NOTE: This file is optional. If your platform does not contain Broadcom LED microprocessors, this file may be omitted
   - Example:
     - https://github.com/Azure/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6000_s1220-r0/led_proc_init.soc
-  - Testing: Upon system restart, ensure LED microprocessors are initialized properly
+  - Testing/Validation: Upon system restart, ensure LED microprocessors are initialized properly
 
 --------------------------------------------------------------------------------
 
@@ -206,7 +215,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
         "skip_ledd": true
     }
     ```
-  - Testing: Build a SONiC image and check the pmon container superviosrd conf file and 'start.sh' to see whether the skipped daemons have already been ruled out from the files, and to check whether the daemons are skipped/launched as expected after system bootup.
+  - Testing/Validation: Build a SONiC image and check the pmon container superviosrd conf file and 'start.sh' to see whether the skipped daemons have already been ruled out from the files, and to check whether the daemons are skipped/launched as expected after system bootup.
 --------------------------------------------------------------------------------
 
 - **sensors.conf**
@@ -297,7 +306,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
         set curr2_max 36
         set curr2_crit 37
     ```
-  - Testing: Testing is device-specific. You will need to adjust your thresholds and confirm that alarms are generated accordingly.
+  - Testing/Validation: Testing is device-specific. You will need to adjust your thresholds and confirm that alarms are generated accordingly.
 
 --------------------------------------------------------------------------------
 
@@ -365,7 +374,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     Ethernet120   120,121,122,123   Ethernet120   100000   0         none   30
     Ethernet124   124,125,126,127   Ethernet124   100000   0         none   31
     ```
-  - Testing: TODO
+  - Testing/Validation: TODO
 
 --------------------------------------------------------------------------------
   
@@ -391,15 +400,6 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 
  
 --------------------------------------------------------------------------------
- 
-- **~~eeprom.py~~ - Deprecated. Replaced by the [SONiC Platform API Package](#sonic-platform-api-package)**
-  - Python module providing a unified API for interfacing with your system EEPROM driver
-  - Format: Python module that must implement the class `board` which must inherit from `eeprom_tlvinfo.TlvInfoDecoder`, which communicates with your system EEPROM driver
-  - Example:
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/plugins/eeprom.py
-  - Testing: Call the `decode-syseeprom` application and confirm the output is as expected.
-
---------------------------------------------------------------------------------
 
 - **led_control.py - Note: Will be deprecated and replaced by the [SONiC Platform API Package](#sonic-platform-api-package)**
   - Python module providing a unified API for updating front-panel LED state. It is used by the SONiC LED control daemon.
@@ -407,35 +407,9 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
   - Format: Python module that must implement the class `LedControl` which must inherit from `sonic_led.led_control_base.LedControlBase`. This class receives notifications when changes in link state occur and must update front panel LED state according to your platform-specific implementation.
   - Example:
     - https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7050_qx32/plugins/led_control.py
-  - Testing:
+  - Testing/Validation:
     1. Disconnect all cables from QSFP ports. All link status LEDs should indicate a "link down" state.
     2. Enter the Redis shell on the switch by running `redis-cli`
     3. Manually toggle link states in the Redis database and ensure the link status LEDs react accordingly. For example:
         - To set the link state for port Ethernet24 to "up": `127.0.0.1:6379> hset PORT_TABLE:Ethernet24 oper_status up`
         - To set the link state for port Ethernet24 to "down": `127.0.0.1:6379> hset PORT_TABLE:Ethernet24 oper_status down`
-
---------------------------------------------------------------------------------
-
-- **~~psuutil.py~~ - Deprecated. Replaced by the [SONiC Platform API Package](#sonic-platform-api-package)**
-  - Python module providing a unified API for interfacing with power supply units (PSUs) on your platform. Class supports the ability to query real-time statistics of PSUs on the platform.
-  - *NOTE: This plugin MUST be compatible with Python 3.6!*
-  - Format: Python module that must implement the class `PsuUtil` which must inherit from `sonic_psu.psu_base.PsuBase` which communicates with your PSU device driver
-  - Example:
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/plugins/psuutil.py
-  - Testing: Call the `psuutil` application and confirm the following functionality is as expected:
-    - `psuutil numpsus` : Verify the correct number of supported PSUs on the platform is displayed
-    - `psuutil status` : Verify the correct status(es) of all PSUs on the platform are displayed
-
---------------------------------------------------------------------------------
-
-- **~~sfputil.py~~ - Deprecated. Replaced by the [SONiC Platform API Package](#sonic-platform-api-package)**
-  - Python module providing a unified API for interfacing with your SFP platform module. Class should support all features described in the Platform Drivers section above, such as the ability to read the EEPROM, reset transceivers, check for presence of a transceiver module and configure transceivers for low-power mode, etc.
-  - Format: Python module that must implement the class `SfpUtil` which must inherit from `sonic_sfp.sfputilbase.SfpUtilBase` which communicates with your SFP device driver
-  - Example:
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6000_s1220-r0/plugins/sfputil.py
-  - Testing: Call the `sfputil` application and confirm the following functionality is as expected:
-    - `sfputil show eeprom` : Verify all transceivers' EEPROM data is displayed properly
-    - `sfputil show presence` : Verify all transceivers' presence status is displayed properly
-    - `sfputil show lpmode` : Verify all transceivers' low-power mode status is displayed properly
-    - `sfputil reset ...` : Attempt to reset every transceiver, verify all transceivers reset properly
-    - `sfputil lpmode ...` : Enable low-power mode on all transceivers, verify all transceivers have low-power mode enabled. Disable low-power mode on all transceivers, verify all transceivers have low-power mode disabled.
