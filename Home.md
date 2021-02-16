@@ -43,10 +43,6 @@ Report issues [**here**](https://github.com/Azure/SONiC/issues) and provide the 
  * [OCP Summit 2016 SONiC Presentation](https://github.com/Azure/SONiC/wiki/files/talks/SAI-SONiC-OCP-Summit-Mar16-shared.pdf)
  
  
-
-
- 
-
 ### Join Us
 
 * Join the [mailing list](https://groups.google.com/forum/#!forum/sonicproject)
