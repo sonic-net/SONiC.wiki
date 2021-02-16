@@ -64,7 +64,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |              |              |             | FRR as default routing stack      |
 |              |              |             | Upgrade each docker to stretch version   |
 |              |              |             | Upgrade docker engine to 18.09    |
-|              |              |             | [Everflow enhancement](https://github.com/Azure/SONiC/blob/bb4f4a3a85935a38ec7f9625ef62cbe58c0998b4/doc/SONiC_EVERFLOW_IPv6.pdf)              |
+|              |              |             | [Everflow V2 - IPV4/IPv6 Portion 2.0](https://github.com/Azure/SONiC/blob/bb4f4a3a85935a38ec7f9625ef62cbe58c0998b4/doc/SONiC_EVERFLOW_IPv6.pdf)              |
 |              |              |             | [Egress ACL bug fix and ACL CLI enhancement](https://github.com/Azure/SONiC/blob/dfa7e58292deb4d7b10d1e0ca73f296cd206e9d2/doc/acl/egress-acl-bug-fix-description.md)|
 |              |              |             | [L3 RIF counter support](https://github.com/Azure/SONiC/pull/310 ) |
 |              |              |             | [PMon Refactoring](https://github.com/Azure/SONiC/tree/master/doc/pmon)|
@@ -192,7 +192,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md)
 | 			 |              |               | [LAG Support for Chassis](https://github.com/Azure/SONiC/blob/332ca53d938e0df24c78d76bcf1117d896ed2683/doc/voq/lag_hld.md)
 | 			 |              |               | [Inband port support for Chassis](https://github.com/Azure/SONiC/pull/639)
-| 			 |              |               | [Everflow Support](https://github.com/Azure/SONiC/blob/9c08b2f3f77230017c7035ceaf880746cb590d49/doc/voq/everflow.md)
+| 			 |              |               | [Everflow Support on VOQ Chassis](https://github.com/Azure/SONiC/blob/9c08b2f3f77230017c7035ceaf880746cb590d49/doc/voq/everflow.md)
 |			 |				|				| [Chassis infrastructure, T2 topologies and sample Testcases converted](https://github.com/Azure/sonic-mgmt/blob/master/ansible/library/multi-asic_aware_module_requirements.md) |
 | 			 |              |               | VNET ping tool to debug VNET configuration |
 |          	 |              |               | SONiC app extension (w/o orchagent)|
