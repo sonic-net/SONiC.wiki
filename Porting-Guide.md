@@ -97,6 +97,9 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |   |-- port_config.ini
  |   |   |   |-- sai.profile
  |   |   |   |-- xxx.config.bcm
+ |   |   |   |-- buffer_defaults_t0/t1.j2 
+ |   |   |   |-- pg_profile_lookup.ini 
+ |   |   |   |-- Qos.json  
  |   |   |-- plugins/ [DEPRECATED]
  |   |   |   |-- led_control.py
  |   |   |-- default_sku
@@ -113,6 +116,9 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 
 * Files that are specific to a unique platform as recognized by ONIE but are shared among all hardware SKU variations of said platform should be placed directly under the appropriate `<ONIE_PLATFORM_STRING>/` directory.
 * Files that are specific to a unique hardware SKU (port_config.ini, etc.) should be placed under the appropriate `<HARDWARE_SKU>/` directory within the appropriate `<ONIE_PLATFORM_STRING>/` directory. The hardware SKU is determined at boot time in the `default_sku` file.
+* Files that are specific to a unique hardware SKU (buffer_defaults_t0/t1.j2) sets the ingress and egress buffer pool and buffer profile which is vendor dependent and would vary across different ASIC types. 
+* Files that are specific to a unique hardware SKU (pg_profile_lookup.ini) specifies the xon, xoff, size, threshold for different cable length connecting to the port operates at various speed levels. 
+* Files that are specific to a unique hardware SKU (Qos.json) specifies the QoS templates to be used for generating vendor specific settings which includes TC, PFC, DSCP,WRED etc. 
 
 ### Common Device-Specific File Details
 - **default_sku**
