@@ -21,7 +21,7 @@
 | (Test) Testbed v2 | Reviewed | MSFT |	Confirm with Test subgroup | | Improve testbed and deployment management |
 | Testcase/Testbed Infrastructure | TBD	| MSFT | Confirm with Test subgroup | | New test cases and infrastructure improvement<br> [Define scope ] |
 | SONiC fanout support | TBD | MSFT | Define scope | | Change fanout switch o.s to SONiC.|
-| Link Training	MSFT | | Nvidia - tbd<br>BRCM- tbd<br>DELL - tbd | | | Enable and disable link training per port.|
+| Link Training	| | MSFT | Nvidia - tbd<br>BRCM- tbd<br>DELL - tbd | | Enable and disable link training per port.|
 | Inband mgmt VRF | | DELL | MSFT/<br>Intel - tbd | | HLD pending for review (#638) |
 | Sample Rate on mirror	| | Innovium | BRCM | | Ability to sample on a mirror. i.e, instead of mirroring all the packets, just send 1 out of n packets.<br>This involves adding SONiC support  for Mirror session attribute SAI_MIRROR_SESSION_ATTR_SAMPLE_RATE.|
 | Sflow with remote collector | | Innovium | BRCM/<br>Nvidia | | Currently, SONiC supports sending sFlow samples to local CPU. Add support to send the samples to a remote collector  using a mirror session of type (SAI_SAMPLEPACKET_TYPE_MIRROR_SESSION).
