@@ -28,20 +28,35 @@ sudo sonic-cfggen -H --write-to-db
 Below is a sample command line. User should provide a SKU parameter. The output file is on stdout for validation purpose. 
 
 ```
+sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8
+```
+
+If dual ToR configuration is required, add the argument `-a '{"is_dualtor": true}'` as follows:
+
+```
+sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 -a '{"is_dualtor": true}'
+```
+
+Deprecated command for image 201811 (dual ToR configuration is not supported):
+```
 sonic-cfggen -t /usr/local/lib/python2.7/dist-packages/usr/share/sonic/templates/l2switch.j2 -p -k Mellanox-SN2700-D48C8
 ```
 
 #### 4. Load the configuration into ConfigDB
 Below is a sample command line. User should provide a SKU parameter. Existing ConfigDB content not relating ports and VLAN will be kept.
 ```
-sonic-cfggen -t /usr/local/lib/python2.7/dist-packages/usr/share/sonic/templates/l2switch.j2 -p -k Mellanox-SN2700-D48C8 | sudo config load /dev/stdin -y
-```
-
-Alternative command line (recommended for 201911 and later branches)
-```
 sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 | sudo config load /dev/stdin -y
 ```
 
+If dual ToR configuration is required, add the argument `-a '{"is_dualtor": true}'`:
+```
+sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 -a '{"is_dualtor": true}' | sudo config load /dev/stdin -y
+```
+
+Deprecated command for image 201811 (dual ToR not supported):
+```
+sonic-cfggen -t /usr/local/lib/python2.7/dist-packages/usr/share/sonic/templates/l2switch.j2 -p -k Mellanox-SN2700-D48C8 | sudo config load /dev/stdin -y
+```
 
 #### 5. Save ConfigDB for persistence
 ```
@@ -103,6 +118,17 @@ Ethernet120  120,121,122,123      40G   9100    etp31      up       up
 Ethernet124  124,125,126,127      40G   9100    etp32      up       up
 ```
 If you want to know the port number of one interface, normally you can find it in the 'Alias' column. For example the interface Ethernet0 has port number 1.
+
+### Dual ToR Mux Cable Configuration (optional)
+By default, the active and standby ToRs for each port will be automatically determined at startup. To manually force a certain ToR to be active or standby for a specific port, use the command:
+
+```
+sudo config mux hwmode state <state> <port_name>
+```
+
+where 
+- `<state>` can be either `active` or `standby`
+- `<port_name>` can be either `all` or any one interface name on the device connected to a mux cable.
 
 ### References
 * [[How to Change the Password]]
