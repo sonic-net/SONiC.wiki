@@ -1,4 +1,5 @@
 # 202106 Features Tracking
+Please scroll right to see additional information (SAI & Priority)
 
 | Feature| HLD<br/>Review<br/>Date | Owner| Code<br>Review<br>Owner| Code<br>Review<br>Date | Code PR Status   | SAI Change | Priority/Conf<br>(High/Low) |
 | ------ | ------- | -----|---------| ------------ | ------- |------- |------- | 
