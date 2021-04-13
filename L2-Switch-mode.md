@@ -19,6 +19,25 @@ cat <<EOF | sudo config reload /dev/stdin -y
 }
 EOF
 ```
+
+If dual ToR configuration is required, use the following example:
+```
+cat <<EOF | sudo config reload /dev/stdin -y
+{
+    "MGMT_INTERFACE": {
+        "eth0|10.3.147.46/23": {
+            "gwaddr": "10.3.146.1"
+        }
+    },
+    "DEVICE_METADATA": {
+        "localhost": {
+            "hostname": "sonic",
+            "subtype": "DualToR"
+        }
+    }
+}
+EOF
+```
 #### 2. Config the switch MAC address with management port MAC address
 ```
 sudo sonic-cfggen -H --write-to-db
