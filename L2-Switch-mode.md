@@ -85,12 +85,17 @@ inactive
 admin@sonic:~$ systemctl is-active mux
 active
 ```
-
+Then save ConfigDB
 ```
 sudo config save -y
 ```
 
-#### 6. Restart swss
+#### 6. Startup the system
+If dual ToR configuration is required:
+```
+sudo config reload -y
+```
+Otherwise:
 ```
 sudo systemctl restart swss
 ```
