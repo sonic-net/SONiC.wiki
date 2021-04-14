@@ -50,10 +50,10 @@ Below is a sample command line. User should provide a SKU parameter. The output 
 sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8
 ```
 
-If dual ToR configuration is required, add the argument `-a '{"is_dualtor": true}'` as follows:
+If dual ToR configuration is required, add the argument `-a '{"is_dualtor": true, "uplinks": [<uplink interfaces as list>], "downlinks": [<downlink interfaces as list>]}'` as follows (any interfaces not specified as an uplink or downlink will be set to admin down):
 
 ```
-sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 -a '{"is_dualtor": true}'
+sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 -a '{"is_dualtor": true, "uplinks": ["Ethernet24", "Ethernet28"], "downlinks": ["Ethernet0", "Ethernet4"]}'
 ```
 
 Deprecated command for image 201811 (dual ToR configuration is not supported):
@@ -67,9 +67,9 @@ Below is a sample command line. User should provide a SKU parameter. Existing Co
 sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 | sudo config load /dev/stdin -y
 ```
 
-If dual ToR configuration is required, add the argument `-a '{"is_dualtor": true}'`:
+If dual ToR configuration is required, add the argument `-a '{"is_dualtor": true, "uplinks": [<uplink interfaces as list>], "downlinks": [<downlink interfaces as list>]}'` (any interfaces not specified as an uplink or downlink will be set to admin down):
 ```
-sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 -a '{"is_dualtor": true}' | sudo config load /dev/stdin -y
+sudo sonic-cfggen --preset l2 -p -H -k Mellanox-SN2700-D48C8 -a '{"is_dualtor": true, "uplinks": ["Ethernet24", "Ethernet28"], "downlinks": ["Ethernet0", "Ethernet4"]}' | sudo config load /dev/stdin -y
 ```
 
 Deprecated command for image 201811 (dual ToR not supported):
