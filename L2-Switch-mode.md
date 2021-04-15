@@ -78,12 +78,12 @@ sonic-cfggen -t /usr/local/lib/python2.7/dist-packages/usr/share/sonic/templates
 ```
 
 #### 5. Save ConfigDB for persistence
-If dual ToR configuration has been applied, wait until `systemctl is-active mux` returns `active`:
+If dual ToR configuration has been applied, wait until `show feature config mux` show the `State` as enabled (this may take up to ~2 minutes):
 ```
-admin@sonic:~$ systemctl is-active mux
-inactive
-admin@sonic:~$ systemctl is-active mux
-active
+admin@sonic:~$ show feature config mux
+Feature    State    AutoRestart    Owner
+---------  -------  -------------  -------
+mux        enabled  enabled        local
 ```
 Then save ConfigDB
 ```
