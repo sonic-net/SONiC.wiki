@@ -88,7 +88,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |              |              |             | [HW resource monitor](https://github.com/Azure/SONiC/pull/439) |
 |              |              |             | [NAT](https://github.com/Azure/SONiC/pull/390) |
 |              |              |             | ONIE FW tools - bios & cpld|
-| SONiC.202006 | 06/30/2020   | SAI1.6.3    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202006), [Release Note](https://github.com/Azure/SONiC/blob/9da3e719a613512963b075f2bd151c6d56d6b902/doc/SONiC_202006_Release_Notes.md) |
+| SONiC.202006 | 06/30/2020   | SAI1.6.3    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202006), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202006_Release_Notes.md) |
 |            |              |               | Build Improvements |
 |            |              |               | Bulk API for route |
 |            |              |               | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) |
@@ -104,7 +104,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | Pytest 100% moved from ansible to Pytest |
 |            |              |               | SPytest |
 |            |              |               | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md) |
-|SONiC.202012| 12/31/2020   |     SAI 1.7.1 | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012) |
+|SONiC.202012| 12/31/2020   |     SAI 1.7.1 | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202012_Release_Notes.md) |
 |            |              |               | [Consistent ECMP support (fine grain ECMP)](https://github.com/anish-n/SONiC/blob/e5cdb3d9337026a98d6be5d558126926a4e959e4/doc/ecmp/fine_grained_next_hop_hld.md) |
 |            |              |               | Console Support for SONiC (Hardware)|
 |            |              |               | Console Support for SONiC (SSH forwarding)|
