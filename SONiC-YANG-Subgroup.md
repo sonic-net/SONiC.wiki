@@ -19,44 +19,44 @@ Subgroup goal is to support YANG models for SONIC and act as governing body for 
 **Subgroup Recordings**
 >[Meeting Recordings](https://www.opencompute.org/wiki/Networking/SONiC) 
 
-### YANG Tables:
-||	Sonic Table |	Yang exists	| Yang model Name|
-|---------|--------|-------------|----------|
-|1|	DEVICE_METADATA:localhost |Y |https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-device_metadata.yang|
-|2|	MAP_PFC_PRIORITY_TO_QUEUE |N||
+### SONiC YANG Models :
+|SN#|	Sonic Table |	Yang Model exists|
+|---------|--------|-------------|
+|1|	[DEVICE_METADATA:localhost](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-device_metadata.yang)|Y |
+|2|	MAP_PFC_PRIORITY_TO_QUEUE |N|
 |3|	QUEUE	|N	|
 |4|	WRED_PROFILE	|N|	
 |5|	SCHEDULER	|N|	
-|6|	PORTCHANNEL	|Y|	https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-portchannel.yang|
-|7|	FLEX_COUNTER_TABLE	|Y|	sonic-buildimage/sonic-flex_counter.yang at master · Azure/sonic-buildimage (github.com)|
-|8|	PORT 	|Y|	https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-port.yang|
-|9|	CRM	|Y|	https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-crm.yang|
+|6|	[PORTCHANNEL](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-portchannel.yang)	|Y|
+|7|	[FLEX_COUNTER_TABLE](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-flex_counter.yang)	|Y|
+|8|	[PORT](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-port.yang) 	|Y|	
+|9|	[CRM](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-crm.yang)	|Y|	
 |10|	BUFFER_PG	|N|	
-|11|	BGP_NEIGHBOR	|N|	https://github.com/Azure/sonic-buildimage/blob/cfd09bf06df6e495ab594bba6211d75daa680b72/src/sonic-yang-models/yang-models/sonic-bgp-neighbor.yang|
-|12|	INTERFACE	|Y|	https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-interface.yang|
+|11|	[BGP_NEIGHBOR](https://github.com/Azure/sonic-buildimage/blob/cfd09bf06df6e495ab594bba6211d75daa680b72/src/sonic-yang-models/yang-models/sonic-bgp-neighbor.yang) 	|N|	
+|12|	[INTERFACE](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-interface.yang)	|Y|	
 |13|	PFC_WD	|N||
-|14|	PORT_QOS_MAP	|N||	
-|15|	MGMT_INTERFACE	|N||	
-|16|	BUFFER_QUEUE	|N||	
-|17|	TC_TO_PRIORITY_GROUP_MAP	|N||	
-|18|	DEVICE_NEIGHBOR_METADATA	|N|	https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-device_neighbor.yang|
-|19|	TELEMETRY	|N||	
-|20|	FEATURE_TABLE	|N||	
-|21|	DSCP_TO_TC_MAP	|N||	
-|22|	LOOPBACK_INTERFACE	|Y|	https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-loopback-interface.yang|
+|14|	PORT_QOS_MAP	|N|	
+|15|	MGMT_INTERFACE	|N|	
+|16|	BUFFER_QUEUE	|N|	
+|17|	TC_TO_PRIORITY_GROUP_MAP	|N|
+|18|	[DEVICE_NEIGHBOR_METADATA](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-device_neighbor.yang)	|Y|	
+|19|	TELEMETRY	|N|	
+|20|	FEATURE_TABLE	|N|	
+|21|	DSCP_TO_TC_MAP	|N|	
+|22|	[LOOPBACK_INTERFACE](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-loopback-interface.yang)	|Y|	
 |23|	RESTAPI	|N|	
-|24|	VERSION	|Y|	https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-versions.yang|
-|25|	ACL	|Y|	https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-acl.yang|
+|24|	[VERSION](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-versions.yang)	|Y|	
+|25|	[ACL](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-acl.yang)	|Y|	
 |26|	CABLE_LENGTH	|N|	
 |27|	BUFFER_PROFILE	|N|	
-|28|	VLAN	|Y|	|https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-vlan.yang|
-||	AAA/TACACS |N||		
-||	BGP	|Y|https://github.com/Azure/sonic-buildimage/blob/cfd09bf06df6e495ab594bba6211d75daa680b72/src/sonic-yang-models/yang-models/sonic-bgp-global.yang|
-||	DHCP Relay |N||			
-||	MUX	|N||		
-||	SYSLOG	|N||		
-||	LLDP	|N||		
-||	NAT	|N||		
-||	Breakout_config	|Y|	https://github.com/Azure/sonic-buildimage/blob/be3d4e9a81f9306c4d320723a4cbc4674e1dc050/src/sonic-yang-models/yang-models/sonic-breakout_cfg.yang |
-||	Sonic extension |N||		
-||	COPP	|Y|	https://github.com/Azure/sonic-buildimage/blob/5c0980cfb3ca2d817fb7d660fa443bb545388391/src/sonic-yang-models/yang-models/sonic-copp.yang|
+|28|	[VLAN](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-vlan.yang)	|Y|	
+|29|	AAA/TACACS |N|	
+|30|	[BGP](https://github.com/Azure/sonic-buildimage/blob/cfd09bf06df6e495ab594bba6211d75daa680b72/src/sonic-yang-models/yang-models/sonic-bgp-global.yang)|Y|
+|31|	DHCP Relay |N|		
+|32|	MUX	|N|		
+|33|	SYSLOG	|N|		
+|34|	LLDP	|N|		
+|35|	NAT	|N|		
+|36|	[Breakout_config](https://github.com/Azure/sonic-buildimage/blob/be3d4e9a81f9306c4d320723a4cbc4674e1dc050/src/sonic-yang-models/yang-models/sonic-breakout_cfg.yang)	|Y|	
+|37|	Sonic extension |N|		
+|38|	[COPP](https://github.com/Azure/sonic-buildimage/blob/5c0980cfb3ca2d817fb7d660fa443bb545388391/src/sonic-yang-models/yang-models/sonic-copp.yang)	|Y|	
