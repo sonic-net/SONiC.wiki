@@ -20,13 +20,13 @@ Subgroup goal is to support YANG models for SONIC and act as governing body for 
 >[Meeting Recordings](https://www.opencompute.org/wiki/Networking/SONiC) 
 
 ### SONiC YANG Models :
-|SN#|	Sonic Table |	Yang Model exists|
+|SN#|	Sonic Table |	Yang Model exists| 
 |---------|--------|-------------|
 |1|	[DEVICE_METADATA:localhost](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-device_metadata.yang)|Y |
 |2|	MAP_PFC_PRIORITY_TO_QUEUE |N|
-|3|	QUEUE	|N	|
-|4|	WRED_PROFILE	|N|	
-|5|	SCHEDULER	|N|	
+|3|	QUEUE	|[PR 7281](https://github.com/Azure/sonic-buildimage/pull/7281)	|
+|4|	WRED_PROFILE	|[PR 7281](https://github.com/Azure/sonic-buildimage/pull/7281)|	
+|5|	SCHEDULER	|[PR 7281](https://github.com/Azure/sonic-buildimage/pull/7281)|	
 |6|	[PORTCHANNEL](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-portchannel.yang)	|Y|
 |7|	[FLEX_COUNTER_TABLE](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-flex_counter.yang)	|Y|
 |8|	[PORT](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-port.yang) 	|Y|	
@@ -42,7 +42,7 @@ Subgroup goal is to support YANG models for SONIC and act as governing body for 
 |18|	[DEVICE_NEIGHBOR_METADATA](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-device_neighbor.yang)	|Y|	
 |19|	TELEMETRY	|N|	
 |20|	FEATURE_TABLE	|N|	
-|21|	DSCP_TO_TC_MAP	|N|	
+|21|	DSCP_TO_TC_MAP	|[PR 7375](https://github.com/Azure/sonic-buildimage/pull/7375)|	
 |22|	[LOOPBACK_INTERFACE](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-loopback-interface.yang)	|Y|	
 |23|	RESTAPI	|N|	
 |24|	[VERSION](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-versions.yang)	|Y|	
@@ -55,8 +55,8 @@ Subgroup goal is to support YANG models for SONIC and act as governing body for 
 |31|	DHCP Relay |N|		
 |32|	MUX	|N|		
 |33|	SYSLOG	|N|		
-|34|	LLDP	|N|		
-|35|	NAT	|N|		
+|34|	LLDP	|[PR 7191](https://github.com/Azure/sonic-buildimage/pull/7191)|		
+|35|	NAT	|[PR 7051](https://github.com/Azure/sonic-buildimage/pull/7051)|		
 |36|	[Breakout_config](https://github.com/Azure/sonic-buildimage/blob/be3d4e9a81f9306c4d320723a4cbc4674e1dc050/src/sonic-yang-models/yang-models/sonic-breakout_cfg.yang)	|Y|	
 |37|	Sonic extension |N|		
-|38|	[COPP](https://github.com/Azure/sonic-buildimage/blob/5c0980cfb3ca2d817fb7d660fa443bb545388391/src/sonic-yang-models/yang-models/sonic-copp.yang)	|Y|	
+|38|	[COPP](https://github.com/Azure/sonic-buildimage/blob/5c0980cfb3ca2d817fb7d660fa443bb545388391/src/sonic-yang-models/yang-models/sonic-copp.yang)	|[PR 7199](https://github.com/Azure/sonic-buildimage/pull/7199)|	
