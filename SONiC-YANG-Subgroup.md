@@ -51,7 +51,7 @@ Subgroup goal is to support YANG models for SONIC and act as governing body for 
 |27|	BUFFER_PROFILE	|N|	
 |28|	VLAN	|Y|	|https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/yang-models/sonic-vlan.yang|
 ||	AAA/TACACS |N||		
-||	BGP	|Y|	|https://github.com/Azure/sonic-buildimage/blob/cfd09bf06df6e495ab594bba6211d75daa680b72/src/sonic-yang-models/yang-models/sonic-bgp-global.yang|
+||	BGP	|Y|https://github.com/Azure/sonic-buildimage/blob/cfd09bf06df6e495ab594bba6211d75daa680b72/src/sonic-yang-models/yang-models/sonic-bgp-global.yang|
 ||	DHCP Relay |N||			
 ||	MUX	|N||		
 ||	SYSLOG	|N||		
