@@ -339,8 +339,8 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 --------------------------------------------------------------------------------
 
 - **hwsku.json**
-  - Json file is providing default breakout modes for ports of the hardware SKU. ([design](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md#platform-capability-design) and [example](https://github.com/Azure/sonic-buildimage/blob/master/device/celestica/x86_64-cel_seastone-r0/Seastone-DX010-25-50/hwsku.json))
-  - along with platform.json, we can deprecate below port_config.ini file.
+  - A JSON file which specifies the default breakout modes for ports of the particular hardware SKU. ([design](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md#platform-capability-design) and [example](https://github.com/Azure/sonic-buildimage/blob/master/device/celestica/x86_64-cel_seastone-r0/Seastone-DX010-25-50/hwsku.json))
+  - Along with platform.json, we can deprecate below port_config.ini file.
 --------------------------------------------------------------------------------
 
 - **port_config.ini**
