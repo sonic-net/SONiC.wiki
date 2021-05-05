@@ -16,6 +16,7 @@ You are required to provide drivers to expose your device-specific hardware via 
 
 - QSFP transceivers
   - Read from/write to transceiver EEPROM
+    - **NOTE: SONiC currently contains the `optoe` driver. It is highly recommended to use this existing driver to expose transceiver EEPROMs via sysfs in a uniform manner**
   - Enable/disable low-power mode
   - Reset transceiver
   - Query transceiver module presence
