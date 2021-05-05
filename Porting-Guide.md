@@ -215,7 +215,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 --------------------------------------------------------------------------------
 
 - **pmon_daemon_control.json**
-  - JSON file providing a platform-specific daemon list inside pmon container that will be skipped during bootup, more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/doc/pmon/pmon-enhancement-design.md#4-pmon-daemons-dynamically-loading).
+  - JSON file providing a platform-specific list of daemons inside the PMon container that should be skipped during bootup, more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/doc/pmon/pmon-enhancement-design.md#4-pmon-daemons-dynamically-loading).
     - NOTE 1: Only ledd, xcvrd, and psud can be controlled by this file. sensord and fancontrol are not in the scope. 
     - NOTE 2: This file is **NOT mandatory** if no daemons need to be skipped on the platform. 
   - Format: One key/value pair for one daemon, a key is composed by 'skip' and daemon name, like 'skip_xcvrd', the value shall be 'true' if you want to skip launching the daemon. If the value is set to false, then the daemon will be launched, the behavior will be the same if the key/value not defined.
