@@ -136,7 +136,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 
 - **fancontrol**
   - Configuration file for system fans used by fancontrol daemon.
-    - NOTE: This file is optional. If your device uses an an entirely hardware-based fan control solution or you intend to use your own software for fan control, you can omit this file for your device.
+    - NOTE: This file is deprecated. We suggest you utilize the SONiC Thermal Control Daemon (thermalctld) if you require a software-based solution to control your fans.
   - Format: Specified in the [fancontrol documentation](https://linux.die.net/man/8/fancontrol)
   - Example:
     ```
