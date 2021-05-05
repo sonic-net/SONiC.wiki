@@ -121,7 +121,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 * Files that are specific to a unique hardware SKU (buffer_defaults_t0/t1.j2) sets the ingress and egress buffer pool and buffer profile which is vendor dependent and would vary across different ASIC types. 
 * Files that are specific to a unique hardware SKU (pg_profile_lookup.ini) specifies the xon, xoff, size, threshold for different cable length connecting to the port operates at various speed levels. 
 * Files that are specific to a unique hardware SKU (Qos.json) specifies the QoS templates to be used for generating vendor specific settings which includes TC, PFC, DSCP,WRED etc. 
-* To support DPB(dynamic port breakout) feature, it is expected that we use same xxx.config.bcm for multiple hardware SKUs, the bcm file ([example](https://github.com/Azure/sonic-buildimage/pull/3240)) is breakout capable so we can dynamically change the breakout modes at run time. To onboard the DPB feature, we would need define platform.json for the platform and hwsku.json files for hardware SKUs. See [example](https://github.com/Azure/sonic-buildimage/pull/4235) and later sections for details.  
+* To support DPB (dynamic port breakout) feature, it is expected that we use same xxx.config.bcm for multiple hardware SKUs, the bcm file ([example](https://github.com/Azure/sonic-buildimage/pull/3240)) is breakout capable so we can dynamically change the breakout modes at run time. To onboard the DPB feature, we would need define platform.json for the platform and hwsku.json files for hardware SKUs. See [example](https://github.com/Azure/sonic-buildimage/pull/4235) and later sections for details.  
 
 ### Common Device-Specific File Details
 - **default_sku**
@@ -198,7 +198,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
   - A data file which defines static facts about the platform
   - Should contain a `chassis` element which in turn contains a hierarchy of platform hardware as is represented by the platform API. This section of the file will be utilized by the sonic-mgmt repository when performing regression tests on the platform API to ensure the data returned aligns with these facts.
   - Should contain an `interfaces` element which in turn contains information about the breakout modes available for each interface
-  - Latest [design doc](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md#platform-capability-design) for DPB platform.json.
+    - Latest [design doc](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md#platform-capability-design) for DPB (dynamic port breakout) and platform.json.
   - Examples:
     - [x86_64-mlnx_msn2700-r0](https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/platform.json)
     - [x86_64-cel_seastone-r0](https://github.com/Azure/sonic-buildimage/blob/master/device/celestica/x86_64-cel_seastone-r0/platform.json)
