@@ -320,7 +320,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 --------------------------------------------------------------------------------
 
 - **pcie.yaml**
-  - yaml file which contains the platform device information.
+  - YAML file which contains information about the PCIe devices expected on the platform
   - Should contain the pcie `bus`, `dev`, `fn`, `id` and `name` information of all PCIe devices in the platform that need to be monitored.
   - The file will be utilized by the pcied in sonic-platform-daemons repository when monitoring the PCIe devices' status periodically and pcie-check.service which is checking the initial PCIe device status.
     ```
