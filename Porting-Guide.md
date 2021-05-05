@@ -343,7 +343,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
   - Along with platform.json, we can deprecate below port_config.ini file.
 --------------------------------------------------------------------------------
 
-- **port_config.ini**
+- **port_config.ini [Note: Deprecated in favor of the use of platform.json and hwsku.json]**
   - Text file providing a SKU-specific mapping between SONiC port names, ASIC lanes and vendor port aliases.
   - Format: One line per port; variable number of columns, each separated by whitespace. Column order is also variable and *must* be specified by the column titles in the mandatory first line comment, as described below:
     - **name**: SONiC port name (required - Naming convention is at your discretion)
