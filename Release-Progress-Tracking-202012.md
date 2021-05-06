@@ -25,4 +25,4 @@ Please scroll right to see additional information (SAI & Priority)
 | SONiC fanout support | TBD | MSFT | | | Change fanout switch o.s to SONiC.|No||
 | Link Training	| Deferred| MSFT | Nvidia - tbd<br>BRCM- tbd<br>DELL - tbd | Deferred | Enable and disable link training per port.|No<br>[To be confirmed]| |
 | Inband mgmt VRF | 2/24/2021 | DELL | MSFT | | HLD pending for review (#638) ||High|
-| Sample Rate on mirror	|Need ETA | Innovium | BRCM/<br>LinkedIn | | Ability to sample on a mirror. i.e, instead of mirroring all the packets, just send 1 out of n packets.<br>This involves adding SONiC support  for Mirror session attribute SAI_MIRROR_SESSION_ATTR_SAMPLE_RATE.|No|Low|
+
