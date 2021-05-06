@@ -17,4 +17,4 @@ Please scroll right to see additional information (SAI & Priority)
 | MACSEC enhancement: primary & fallback case| 3/30/2021 | MSFT	| BRCM/<br>Juniper | | MACsec can enable primary and fallback Connectivity Association Keys(CAK) at a same time. Meanwhile the primary and fallback key can be switched or replaced without any outage.|No||
 | Error handling (swss) | 3/19/2021 | MSFT | Nvidia/<br>BRCM | | Handle SAI failures in orchagent.<br> [Ques: feature was discussed before, will we have new HLD or existing HLD?]|No||
 | SONiC YANG model | 4/30/2021 | MSFT | MSFT/<br>YANG WG | | Build a full and complete YANG model for SONiC configDB <br> New Working group: To be discussed in sonic-yang-subgroup@googlegroups.com, please join subgroup to learn more. |No||
-| New branch creation for Debian11 | (No HLD)  | MSFT | MSFT | | Create initial testing image and Debian 11 branch <br> for community to integrate with respective <br> platform drivers, SAI etc. Debian11 support is targeted for 202112 release. [Will be continued in 202112] |No||
+| New branch creation for Debian11 | (No HLD)  | MSFT | MSFT | | Create|No||
