@@ -114,6 +114,8 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |-- platform_reboot
  |   |   |-- pmon_daemon_control.json
  |   |   |-- sensors.conf
+ |   |   |-- system_health_monitoring_config.json
+ |   |   |-- thermal_policy.json
  ```
 
 * Files that are specific to a unique platform as recognized by ONIE but are shared among all hardware SKU variations of said platform should be placed directly under the appropriate `<ONIE_PLATFORM_STRING>/` directory.
@@ -428,17 +430,19 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
         - To set the link state for port Ethernet24 to "down": `127.0.0.1:6379> hset PORT_TABLE:Ethernet24 oper_status down`
 
 --------------------------------------------------------------------------------
-- **thermal_policy.json**
-  - JSON file which including all the thermal policies for the thermal control daemon on the platform. more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md#32-policy-management).
-    - NOTE 1: This file is **NOT mandatory** if no thermal policy defined on the platform. 
-  - Format: Key/value pairs in the form `<KEY>:<VALUE>`.
-  - Example:
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/thermal_policy.json
 
---------------------------------------------------------------------------------
 - **system_health_monitoring_config.json**
   - JSON file providing a way to customize system health monitoring daemon configuration. more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md#13-customization-of-monitored-critical-services-and-devices).
     - NOTE 1: This file is **NOT mandatory** if no customization needed for the system health monitoring daemon on the platform. 
   - Format: Key/value pairs in the form `<KEY>:<VALUE>`, one per line.
   - Example:
     - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/system_health_monitoring_config.json
+
+--------------------------------------------------------------------------------
+
+- **thermal_policy.json**
+  - JSON file which including all the thermal policies for the thermal control daemon on the platform. more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md#32-policy-management).
+    - NOTE 1: This file is **NOT mandatory** if no thermal policy defined on the platform. 
+  - Format: Key/value pairs in the form `<KEY>:<VALUE>`.
+  - Example:
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/thermal_policy.json
