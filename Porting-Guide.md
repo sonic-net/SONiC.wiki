@@ -216,8 +216,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 
 - **pmon_daemon_control.json**
   - JSON file providing a platform-specific list of daemons inside the PMon container that should be skipped during bootup, more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/doc/pmon/pmon-enhancement-design.md#4-pmon-daemons-dynamically-loading).
-    - NOTE 1: Only ledd, xcvrd, and psud can be controlled by this file. sensord and fancontrol are not in the scope. 
-    - NOTE 2: This file is **NOT mandatory** if no daemons need to be skipped on the platform. 
+    - NOTE 1: This file is **NOT mandatory** if no daemons need to be skipped on the platform. 
   - Format: One key/value pair for one daemon, a key is composed by 'skip' and daemon name, like 'skip_xcvrd', the value shall be 'true' if you want to skip launching the daemon. If the value is set to false, then the daemon will be launched, the behavior will be the same if the key/value not defined.
   - Example: 
     ```
@@ -427,3 +426,19 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     3. Manually toggle link states in the Redis database and ensure the link status LEDs react accordingly. For example:
         - To set the link state for port Ethernet24 to "up": `127.0.0.1:6379> hset PORT_TABLE:Ethernet24 oper_status up`
         - To set the link state for port Ethernet24 to "down": `127.0.0.1:6379> hset PORT_TABLE:Ethernet24 oper_status down`
+
+--------------------------------------------------------------------------------
+- **thermal_policy.json**
+  - JSON file which including all the thermal policies for the thermal control daemon on the platform. more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md#32-policy-management).
+    - NOTE 1: This file is **NOT mandatory** if no thermal policy defined on the platform. 
+  - Format: Key/value pairs in the form `<KEY>:<VALUE>`.
+  - Example:
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/thermal_policy.json
+
+--------------------------------------------------------------------------------
+- **system_health_monitoring_config.json**
+  - JSON file providing a way to customize system health monitoring daemon configuration. more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md#13-customization-of-monitored-critical-services-and-devices).
+    - NOTE 1: This file is **NOT mandatory** if no customization needed for the system health monitoring daemon on the platform. 
+  - Format: Key/value pairs in the form `<KEY>:<VALUE>`, one per line.
+  - Example:
+    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/system_health_monitoring_config.json
