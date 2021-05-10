@@ -105,7 +105,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |-- plugins/ [DEPRECATED]
  |   |   |   |-- led_control.py
  |   |   |-- default_sku
- |   |   |-- fancontrol
+ |   |   |-- fancontrol [DEPRECATED in favor of utilizing thermalctld]
  |   |   |-- installer.conf
  |   |   |-- led_proc_init.soc
  |   |   |-- pcie.yaml
