@@ -130,61 +130,33 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               |    |
 |SONiC.202106| 06/30/2021   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106) |
 | 			 |              |               | Telemetry for Multi-ASIC |
-| 			 |              |               | Dynamic policy based hashing| 
-| 			 |              |               | DHCP relay IPv6 support | 
-| 			 |              |               | App extension with Orchagent/SWSS |
+|			 |				|				| Dynamic port breakout |
+| 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
+| 			 |              |               | [DHCP relay IPv6 support](https://github.com/Azure/SONiC/blob/04a14bdf2805b3d3ed5e07b65062958568886e44/doc/DHCPv6_Relay/DHCPv6_Relay_HLD.md) | 
 | 			 |              |               | App extension CLI generation tool |
 | 			 |              |               | App extension with warmboot awareness |
 | 			 |              |               | Add FRR running configuration to tech support |
 | 			 |              |               | [Enable/Disable auto negotiation and speed setting with number of lanes](https://github.com/Azure/SONiC/blob/9b58ef06ab49b489e3aed287659100ce7be8c76a/doc/port_auto_neg/port-auto-negotiation-design.md#cli-enhancements)| 
-| 			 |              |               | TPID config support<br>[SONiC TPID Configuration Support by gechiang #681](https://github.com/Azure/SONiC/pull/681) | Oct-20 | MSFT | Nvidia- tbd | | Allow us to covert our PTF fanout switches to run SONiC OS |	
-| 			 |              |               | Kubernetes enhancements |
-| 			 |              |               | Deprecating Python2 platform daemons | 
-|          	 |              |               | [MACSec support in Chassis](https://github.com/Pterosaur/SONiC/blob/fdbaa116fdc4579c67974e70efcce3c882801fcf/doc/macsec/MACsec_hld.md) |
-| 			 |              |               | MACSEC enhancement: primary & fallback case| 
+| 			 |              |               | [TPID config support](https://github.com/Azure/SONiC/pull/681) | 
 | 			 |              |               | Error handling (swss) | 
 | 			 |              |               | 100% SONiC YANG model |
-| 			 |              |               | New branch creation for Debian11 | 
-| 			 |              |               | (Test) Upgrade to Python3 compliance | 
-| 			 |              |               | (Test) Ansible 2.10 upgrade | 
-| 			 |              |               | (Test) Testbed v2 |                
 | 			 |              |               | Testcase/Testbed Infrastructure |
 | 			 |              |               | SONiC fanout support | 
-| 			 |              |               | Link Training	| 
-| 			 |              |               | Inband mgmt VRF |
-| 			 |              |               | Sample Rate on mirror	|
-| 			 |              |               | Sflow with remote collector | 
-| 			 |              |               | V4/V6 L3 ACL optimization | 
+| 			 |              |               | [Inband mgmt VRF](https://github.com/venkatmahalingam/SONiC/blob/7781c097a92d9fbac3fc2fe2f8c6ce175839f473/doc/vrf/SONiC_in_band_mgmt_via_mgmt_Vrf_HLD.md) |
 | 			 |              |               | SRv6 support |
-| 			 |              |               | SONiC for MPLS Dataplane |
+| 			 |              |               | [SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/blob/364fcae0438ed583270b56319dcfcb91e20b918a/doc/mpls/MPLS_hld.md) |
 | 			 |              |               | [Better route scalability with multiple next-hops](https://github.com/Azure/SONiC/pull/712) |
-| 			 |              |               | Enabling IS-IS in the dataplane |
-| 			 |              |               | Class-based forwarding |
 | 			 |              |               | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/pull/625) |
 | 			 |              |               | [MC-LAG (L2)](https://github.com/Azure/SONiC/pull/596) |
-| 			 |              |               | [RPVST+](https://github.com/Azure/SONiC/pull/499) |
 | 			 |              |               | [Storm Control (BUM)](https://github.com/Azure/SONiC/pull/441) |
 | 			 |              |               | [RADIUS AAA](https://github.com/Azure/SONiC/pull/500) | 
-| 			 |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/pull/493) |
-| 			 |              |               | Static Anycast Gateway | 
-| 			 |              |               | BFD (SW - 100ms interval from FRR) |
 | 			 |              |               | [STP/PVST](https://github.com/Azure/SONiC/blob/master/doc/stp/SONiC_PVST_HLD.md) |
 | 			 |              |               | [L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379) |
-| 			 |              |               | [Thresholds (statistics)](https://github.com/Azure/SONiC/blob/master/doc/threshold/SONiC%20Threshold%20feature%20spec.md) |
 | 			 |              |               | [PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) | 
-| 			 |              |               | UI Content (UMF client) |
 | 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
-| 			 |              |               | DPB Reconcile |
-| 			 |              |               | Dynamic CoPP reconcile |
-| 			 |              |               | Mgmt FW Phase 3 |
-| 			 |              |               | Routed sub-interface reconcile |
-| 			 |              |               | MultiDB reconcile |
-| 			 |              |               | [CPU Queues](https://github.com/Azure/SONiC/pull/743) |
-| 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
-| 			 |              |               | ARP Refresh |
-| 			 |              |               | Gearbox part 2 |
-| 			 |              |               | libebpf support and usage | 
 | 			 |              |               | [PCIe Monitoring](https://github.com/Azure/SONiC/pull/634) 
+| 			 |              |               | Event-mgmt infra |
+| 			 |              |               | [Klish CLI for show-tech support](https://github.com/Azure/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md) |
 |			 |				|				|				  |
 | Backlog    |              |               |                 |
 |		     |			    | 				| [BGP Add Path] (https://tools.ietf.org/rfc/rfc7911.txt) |
@@ -212,9 +184,39 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | Extend FW debug info in sysdump |
 |            |              |               | Flow-based Services (incl. packet DSCP remark) |
 |            |              |               | L2 Dot1Q tunneling support |
-|            |              |               | [L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379)|
 | 			 |              |               | Telemetry for Chassis |
 | 			 |              |               | Telemetry for BGP | 
+| 			 |              |               | Deprecating Python2 platform daemons |
+| 			 |              |               | [MACSec support in Chassis](https://github.com/Pterosaur/SONiC/blob/fdbaa116fdc4579c67974e70efcce3c882801fcf/doc/macsec/MACsec_hld.md) |
+| 			 |              |               | MACSEC enhancement: primary & fallback case|
+| 			 |              |               | New branch creation for Debian11 |
+| 			 |              |               | (Test) Testbed v2 |
+| 			 |              |               | Enabling IS-IS in the dataplane |
+| 			 |              |               | Class-based forwarding |
+| 			 |              |               | App extension with Orchagent/SWSS |
+| 			 |              |               | Kubernetes enhancements |
+| 			 |              |               | (Test) Upgrade to Python3 compliance |
+| 			 |              |               | (Test) Ansible 2.10 upgrade | 
+| 			 |              |               | Link Training	|
+| 			 |              |               | Sample Rate on mirror	|
+| 			 |              |               | Sflow with remote collector |
+| 			 |              |               | V4/V6 L3 ACL optimization |
+| 			 |              |               | [RPVST+](https://github.com/Azure/SONiC/pull/499) |
+| 			 |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/pull/493) |
+| 			 |              |               | Static Anycast Gateway |
+| 			 |              |               | BFD (SW - 100ms interval from FRR) | 
+| 			 |              |               | [Thresholds (statistics)](https://github.com/Azure/SONiC/blob/master/doc/threshold/SONiC%20Threshold%20feature%20spec.md) |
+| 			 |              |               | UI Content (UMF client) | 
+| 			 |              |               | DPB Reconcile |
+| 			 |              |               | Dynamic CoPP reconcile | 
+| 			 |              |               | Mgmt FW Phase 3 |
+| 			 |              |               | Routed sub-interface reconcile | 
+| 			 |              |               | MultiDB reconcile |
+| 			 |              |               | [CPU Queues](https://github.com/Azure/SONiC/pull/743) |
+| 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
+| 			 |              |               | ARP Refresh |
+| 			 |              |               | Gearbox part 2 |
+| 			 |              |               | libebpf support and usage |
   
 
 
