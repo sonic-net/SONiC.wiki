@@ -17,8 +17,11 @@
   * [[Porting Guide]]
   * [[Testing Guide]]
   * [[Developing Guide]]
+  * [SONiC on Chassis](https://github.com/Azure/SONiC/wiki/SONiC-Chassis-Subgroup)
+
 * [[Sonic Roadmap Planning]]
 * [Report Issues](https://github.com/Azure/SONiC/issues)
+
 * Presentations
   * [OCP Summit 2016](files/talks/SAI-SONiC-OCP-Summit-Mar16-shared.pdf)
   * [OCP Summit 2017](https://www.youtube.com/watch?v=DvFTCpwnUQ4&feature=youtu.be)
