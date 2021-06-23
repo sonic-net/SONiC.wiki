@@ -90,14 +90,9 @@ Then save ConfigDB
 sudo config save -y
 ```
 
-#### 6. Startup the system
-If dual ToR configuration is required:
+#### 6. Load the new configuration
 ```
 sudo config reload -y
-```
-Otherwise:
-```
-sudo systemctl restart swss
 ```
 
 ### Port Speed Configuration CLI (optional)
