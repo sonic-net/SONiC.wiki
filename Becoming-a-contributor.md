@@ -79,7 +79,7 @@ Members should pull a separate private branch from the master branch in an appro
 4. The release tracking sheet should be updated periodically to ensure the status of the ongoing release. 
 5. Release notes will be issued upon successful release for the completed features.
 6. Any feature that is not completed before the branching will be considered for next release.
-7. For further details about the SONiC release train click [here](https://github.com/Azure/SONiC/blob/master/doc/release_train.md)
+7. For further details about the SONiC release train click [here](https://github.com/Azure/SONiC/blob/c0a9d59eb2774c22fabd2e1263bcb27f169d9a66/doc/release_train.md)
 
 ## Pull Request Process
 Find below the steps to raise a Pull Request for the HLD document as well as for the development Code.
