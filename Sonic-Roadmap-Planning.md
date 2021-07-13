@@ -128,36 +128,68 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Support hardware reboot/reload reason (Streaming Telemetry)](https://github.com/sujinmkang/SONiC/blob/6ed19e88c6f7aac74640d3d343210d840af70a23/doc/system-telemetry/reboot-cause.md)|
 |            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
 |            |              |               |    |
-|SONiC.202106| 06/30/2021   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106) |
-| 			 |              |               | Telemetry for Multi-ASIC |
-|			 |				|				| Dynamic port breakout |
-| 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
-| 			 |              |               | [DHCP relay IPv6 support](https://github.com/Azure/SONiC/blob/04a14bdf2805b3d3ed5e07b65062958568886e44/doc/DHCPv6_Relay/DHCPv6_Relay_HLD.md) | 
+|SONiC.202106| 06/30/2021   |    SAI 1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106) |
+| 			 |              |               | Add FRR running configuration to tech support |
 | 			 |              |               | App extension CLI generation tool |
 | 			 |              |               | App extension with warmboot awareness |
-| 			 |              |               | Add FRR running configuration to tech support |
-| 			 |              |               | [Enable/Disable auto negotiation and speed setting with number of lanes](https://github.com/Azure/SONiC/blob/9b58ef06ab49b489e3aed287659100ce7be8c76a/doc/port_auto_neg/port-auto-negotiation-design.md#cli-enhancements)| 
-| 			 |              |               | [TPID config support](https://github.com/Azure/SONiC/pull/681) | 
-| 			 |              |               | Error handling (swss) | 
-| 			 |              |               | 100% SONiC YANG model |
-| 			 |              |               | Testcase/Testbed Infrastructure |
-| 			 |              |               | SONiC fanout support | 
-| 			 |              |               | [Inband mgmt VRF](https://github.com/venkatmahalingam/SONiC/blob/7781c097a92d9fbac3fc2fe2f8c6ce175839f473/doc/vrf/SONiC_in_band_mgmt_via_mgmt_Vrf_HLD.md) |
-| 			 |              |               | SRv6 support |
-| 			 |              |               | [SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/blob/364fcae0438ed583270b56319dcfcb91e20b918a/doc/mpls/MPLS_hld.md) |
 | 			 |              |               | [Better route scalability with multiple next-hops](https://github.com/Azure/SONiC/pull/712) |
+| 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
+| 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
+|			 |				|				| Dynamic port breakout |
+| 			 |              |               | [Enable/Disable auto negotiation and speed setting with number of lanes](https://github.com/Azure/SONiC/blob/9b58ef06ab49b489e3aed287659100ce7be8c76a/doc/port_auto_neg/port-auto-negotiation-design.md#cli-enhancements)| 
+| 			 |              |               | Error handling (swss) | 
+| 			 |              |               | [Inband mgmt VRF](https://github.com/venkatmahalingam/SONiC/blob/7781c097a92d9fbac3fc2fe2f8c6ce175839f473/doc/vrf/SONiC_in_band_mgmt_via_mgmt_Vrf_HLD.md) |
 | 			 |              |               | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/pull/625) |
 | 			 |              |               | [MC-LAG (L2)](https://github.com/Azure/SONiC/pull/596) |
-| 			 |              |               | [Storm Control (BUM)](https://github.com/Azure/SONiC/pull/441) |
-| 			 |              |               | [RADIUS AAA](https://github.com/Azure/SONiC/pull/500) | 
-| 			 |              |               | [STP/PVST](https://github.com/Azure/SONiC/blob/master/doc/stp/SONiC_PVST_HLD.md) |
-| 			 |              |               | [L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379) |
+| 			 |              |               | [PCIe Monitoring](https://github.com/Azure/SONiC/pull/634) |
 | 			 |              |               | [PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) | 
-| 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
-| 			 |              |               | [PCIe Monitoring](https://github.com/Azure/SONiC/pull/634) 
-| 			 |              |               | Event-mgmt infra |
-| 			 |              |               | [Klish CLI for show-tech support](https://github.com/Azure/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md) |
+| 			 |              |               | [RADIUS AAA](https://github.com/Azure/SONiC/pull/500) | 
+| 			 |              |               | [SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/blob/364fcae0438ed583270b56319dcfcb91e20b918a/doc/mpls/MPLS_hld.md) |
+| 			 |              |               | SRv6 support |
+| 			 |              |               | Telemetry for Multi-ASIC |
+| 			 |              |               | Testcase/Testbed Infrastructure |
+| 			 |              |               | [TPID config support](https://github.com/Azure/SONiC/pull/681) |
 |			 |				|				|				  |
+|SONiC.202111| 11/30/2021   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
+| 			 |              |               |ACL UDF
+| 			 |              |               |Align crmorch with sai_object_type_get_availability |
+| 			 |              |               |Automatic techsupport and core dump creation |
+| 			 |              |               |[Class-Based Forwarding](https://github.com/Azure/SONiC/pull/796) |
+| 			 |              |               |CLI level authorization |
+| 			 |              |               |CMIS Diagnostics |
+| 			 |              |               |[DHCP relay IPv6 support](https://github.com/Azure/SONiC/pull/765) |
+| 			 |              |               |DHCP support IPv6  |
+| 			 |              |               |[Dynamic Policy Based Hashing](https://github.com/Azure/SONiC/pull/773) |
+| 			 |              |               |[Event-mgmt Infra](https://github.com/Azure/SONiC/pull/761) |
+| 			 |              |               |EVPN VXLAN  for platforms using P2MP tunnel based L2 forwarding |
+| 			 |              |               |EXP to TC QoS maps |
+| 			 |              |               |Generic  counters (Flow counters) |
+| 			 |              |               |Gear Box |
+| 			 |              |               |Host interface trap counter |
+| 			 |              |               |[Klish CLI for show-tech support](https://github.com/Azure/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md) |
+| 			 |              |               |[L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379) |
+| 			 |              |               |MACSEC enhancement: primary & fallback case |
+| 			 |              |               |New branch creation for Debian11 |
+| 			 |              |               |[Next hop split](https://github.com/Azure/SONiC/pull/712) |
+| 			 |              |               |One line command to extract multiple DBs info of a SONiC component  |
+| 			 |              |               |Overlay ECMP |
+| 			 |              |               |PINS |
+| 			 |              |               |Routed sub-interface naming convention |
+| 			 |              |               |100% SONiC YANG model |
+| 			 |              |               |SNMPd Enhancements  |
+| 			 |              |               |SONiC fanout support |
+| 			 |              |               |Sonic IPSEC support |
+| 			 |              |               |SONIC NAT Scaling |
+| 			 |              |               |[Storm Control (BUM)](https://github.com/Azure/SONiC/pull/441) |
+| 			 |              |               |SRv6 support (Cntd) |
+| 			 |              |               |[STP/PVST](https://github.com/Azure/SONiC/blob/master/doc/stp/SONiC_PVST_HLD.md)  |
+| 			 |              |               |Support for passing IS-IS, LDP and MicroBFD packets to CPU |
+| 			 |              |               |System Ready Enhancements |
+| 			 |              |               |System with zero port support |
+| 			 |              |               |TDR support for 1G Cu SFP |
+| 			 |              |               |(Test) Deprecating Python2 platform daemons |
+| 			 |              |               |Upgrade  SONiC init flow |
+| 			 |              |               |VXLAN src port configuration | 
 | Backlog    |              |               |                 |
 |		     |			    | 				| [BGP Add Path] (https://tools.ietf.org/rfc/rfc7911.txt) |
 |		     |			    | 				| [BGP ExtComm](https://tools.ietf.org/rfc/rfc4360.txt) |
@@ -188,11 +220,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | Telemetry for BGP | 
 | 			 |              |               | Deprecating Python2 platform daemons |
 | 			 |              |               | [MACSec support in Chassis](https://github.com/Pterosaur/SONiC/blob/fdbaa116fdc4579c67974e70efcce3c882801fcf/doc/macsec/MACsec_hld.md) |
-| 			 |              |               | MACSEC enhancement: primary & fallback case|
-| 			 |              |               | New branch creation for Debian11 |
 | 			 |              |               | (Test) Testbed v2 |
 | 			 |              |               | Enabling IS-IS in the dataplane |
-| 			 |              |               | Class-based forwarding |
 | 			 |              |               | App extension with Orchagent/SWSS |
 | 			 |              |               | Kubernetes enhancements |
 | 			 |              |               | (Test) Upgrade to Python3 compliance |
