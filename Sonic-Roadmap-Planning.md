@@ -232,7 +232,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [RPVST+](https://github.com/Azure/SONiC/pull/499) |
 | 			 |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/pull/493) |
 | 			 |              |               | Static Anycast Gateway |
-| 			 |              |               | BFD (SW - 100ms interval from FRR) | 
 | 			 |              |               | [Thresholds (statistics)](https://github.com/Azure/SONiC/blob/master/doc/threshold/SONiC%20Threshold%20feature%20spec.md) |
 | 			 |              |               | UI Content (UMF client) | 
 | 			 |              |               | DPB Reconcile |
