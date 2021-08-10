@@ -129,15 +129,11 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
 |            |              |               |    |
 |SONiC.202106| 06/30/2021   |    SAI 1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106) |
-| 			 |              |               | Add FRR running configuration to tech support |
-| 			 |              |               | App extension CLI generation tool |
-| 			 |              |               | App extension with warmboot awareness |
-| 			 |              |               | [Better route scalability with multiple next-hops](https://github.com/Azure/SONiC/pull/712) |
+| 			 |              |               |  Add FRR running configuration to tech support |
 | 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
 | 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
-|			 |				|				| Dynamic port breakout |
 | 			 |              |               | [Enable/Disable auto negotiation and speed setting with number of lanes](https://github.com/Azure/SONiC/blob/9b58ef06ab49b489e3aed287659100ce7be8c76a/doc/port_auto_neg/port-auto-negotiation-design.md#cli-enhancements)| 
-| 			 |              |               | Error handling (swss) | 
+| 			 |              |               |  Error handling (swss) | 
 | 			 |              |               | [Inband mgmt VRF](https://github.com/venkatmahalingam/SONiC/blob/7781c097a92d9fbac3fc2fe2f8c6ce175839f473/doc/vrf/SONiC_in_band_mgmt_via_mgmt_Vrf_HLD.md) |
 | 			 |              |               | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/pull/625) |
 | 			 |              |               | [MC-LAG (L2)](https://github.com/Azure/SONiC/pull/596) |
@@ -145,21 +141,23 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) | 
 | 			 |              |               | [RADIUS AAA](https://github.com/Azure/SONiC/pull/500) | 
 | 			 |              |               | [SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/blob/364fcae0438ed583270b56319dcfcb91e20b918a/doc/mpls/MPLS_hld.md) |
-| 			 |              |               | SRv6 support |
 | 			 |              |               | Telemetry for Multi-ASIC |
-| 			 |              |               | Testcase/Testbed Infrastructure |
 | 			 |              |               | [TPID config support](https://github.com/Azure/SONiC/pull/681) |
+| 			 |              |               | [Enhanced xcrvd SFP error flow HLD](https://github.com/Azure/SONiC/pull/586) |
+| 			 |              |               | [Entity sensor MIB extension](https://github.com/Azure/SONiC/pull/766)  |
 |			 |				|				|				  |
 |SONiC.202111| 11/30/2021   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
 | 			 |              |               |ACL UDF
 | 			 |              |               |Align crmorch with sai_object_type_get_availability |
 | 			 |              |               |Automatic techsupport and core dump creation |
+| 			 |              |               | [Better route scalability with multiple next-hops](https://github.com/Azure/SONiC/pull/712) |
 | 			 |              |               |[Class-Based Forwarding](https://github.com/Azure/SONiC/pull/796) |
 | 			 |              |               |CLI level authorization |
 | 			 |              |               |CMIS Diagnostics |
 | 			 |              |               |[DHCP relay IPv6 support](https://github.com/Azure/SONiC/pull/765) |
 | 			 |              |               |DHCP support IPv6  |
 | 			 |              |               |[Dynamic Policy Based Hashing](https://github.com/Azure/SONiC/pull/773) |
+|			 |				| 				| Dynamic port breakout |
 | 			 |              |               |[Event-mgmt Infra](https://github.com/Azure/SONiC/pull/761) |
 | 			 |              |               |EVPN VXLAN  for platforms using P2MP tunnel based L2 forwarding |
 | 			 |              |               |EXP to TC QoS maps |
@@ -187,10 +185,13 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               |System Ready Enhancements |
 | 			 |              |               |System with zero port support |
 | 			 |              |               |TDR support for 1G Cu SFP |
+| 			 |              |               | Testcase/Testbed Infrastructure |
 | 			 |              |               |(Test) Deprecating Python2 platform daemons |
 | 			 |              |               |Upgrade  SONiC init flow |
 | 			 |              |               |VXLAN src port configuration | 
+| 			 |              |               |App extension CLI generation tool |
 | Backlog    |              |               |                 |
+| 			 |              |               | App extension with warmboot awareness |
 |		     |			    | 				| [BGP Add Path] (https://tools.ietf.org/rfc/rfc7911.txt) |
 |		     |			    | 				| [BGP ExtComm](https://tools.ietf.org/rfc/rfc4360.txt) |
 |		     |			    | 				| [BGP Link bandwidth ExtComm](https://tools.ietf.org/pdf/draft-ietf-idr-link-bandwidth-07.pdf) |
