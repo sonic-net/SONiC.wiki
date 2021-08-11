@@ -77,7 +77,7 @@ Deprecated command for image 201811 (dual ToR not supported):
 sonic-cfggen -t /usr/local/lib/python2.7/dist-packages/usr/share/sonic/templates/l2switch.j2 -p -k Mellanox-SN2700-D48C8 | sudo config load /dev/stdin -y
 ```
 
-#### 5. Disable dynamic buffer
+#### 5. Load QoS Settings
 For 202012 images and newer:
 ```
 admin@sonic:~$ sudo config qos reload --no-dynamic-buffer
