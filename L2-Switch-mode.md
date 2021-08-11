@@ -77,7 +77,18 @@ Deprecated command for image 201811 (dual ToR not supported):
 sonic-cfggen -t /usr/local/lib/python2.7/dist-packages/usr/share/sonic/templates/l2switch.j2 -p -k Mellanox-SN2700-D48C8 | sudo config load /dev/stdin -y
 ```
 
-#### 5. Save ConfigDB for persistence
+#### 5. Disable dynamic buffer
+For 202012 images and newer:
+```
+admin@sonic:~$ sudo config qos reload --no-dynamic-buffer
+```
+
+For images older than 202012:
+```
+admin@sonic:~$ sudo config qos reload
+```
+
+#### 6. Save ConfigDB for persistence
 If dual ToR configuration has been applied, wait until `show feature config mux` show the `State` as enabled (this may take up to ~2 minutes):
 ```
 admin@sonic:~$ show feature config mux
@@ -90,7 +101,7 @@ Then save ConfigDB
 sudo config save -y
 ```
 
-#### 6. Load the new configuration
+#### 7. Load the new configuration
 ```
 sudo config reload -y
 ```
