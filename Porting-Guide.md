@@ -66,6 +66,8 @@ sonic_platform/
 
 After the `sonic-platform` package is built, it should be installed in the host OS by calling `pip3 install sonic_platform-1.0-py3-none-any.whl`, and then the `sonic_platform-1.0-py3-none-any.whl` file should be copied to the appropriate `device/<VENDOR_NAME>/<ONIE_PLATFORM_STRING>/` directory. When the PMon (platform monitor) container starts up, it will look for the wheel file in that location and install it if it is not yet installed.
 
+The SONiC Platform API may need root permission to access certain platform sysfs entries when it is called in the host OS, but it should be executed with any permission issue in PMon container.
+
 ### Testing/Validation
 #### NOTE: This section is a work-in-progress
 - Ensure all platform daemons function properly
