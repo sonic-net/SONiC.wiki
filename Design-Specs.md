@@ -1,4 +1,5 @@
 # Monitoring Features 
+* [ASIC thermal monitoring](https://github.com/Azure/SONiC/blob/master/doc/asic_thermal_monitoring_hld.md)
 * [Critical Resource Monitoring](https://github.com/Azure/SONiC/wiki/Critical-Resource-Monitoring-High-Level-Design) 
 * [Dtel support](https://github.com/Azure/SONiC/blob/master/doc/barefoot_dtel/Dtel-SONiC.md)
 * [Everflow enhancement](https://github.com/Azure/SONiC/blob/bb4f4a3a85935a38ec7f9625ef62cbe58c0998b4/doc/SONiC_EVERFLOW_IPv6.pdf) 
@@ -11,7 +12,8 @@
 * [Sensor transceiver monitoring](https://github.com/Azure/SONiC/blob/cd1761bce13a9f50c4b3599506ce9ebeac61a886/doc/transceiver-monitor-hld.md)
 * [sFlow](https://github.com/Azure/SONiC/blob/master/doc/sflow/sflow_hld.md)
 * [SSD diagnostic tolling](https://github.com/Azure/SONiC/blob/master/doc/ssdhealth_design.md)
-
+* [SONiC PCIe Monitoring services](https://github.com/Azure/SONiC/blob/master/doc/pcie-mon/pcie-monitoring-services-hld.md)
+* SONiC Platform Management & Monitoring([SONiC Chassis Platform Management & Monitoring](https://github.com/Azure/SONiC/blob/master/doc/pmon/pmon-chassis-design.md),[Platform Monitor Enhancement](https://github.com/Azure/SONiC/blob/master/doc/pmon/pmon-enhancement-design.md),[Platform Monitor for Multi-Asic platforms](https://github.com/Azure/SONiC/blob/master/doc/pmon/pmon_multiasic_design.md))
 
 # Routing/Switching Features
 * [Basic VRF and L3 VXLAN](https://github.com/Azure/SONiC/blob/master/doc/vxlan/Vxlan_hld.md) 
@@ -31,6 +33,9 @@
 * [NAT in SONiC](https://github.com/Azure/SONiC/blob/master/doc/nat/nat_design_spec.md)
 * [Proxy ARP](https://github.com/Azure/SONiC/blob/master/doc/arp/Proxy%20Arp.md)
 * [Routing Stack Graceful Restart](https://github.com/Azure/SONiC/blob/dcac72377f23521a394694214678ea4450f6f70a/doc/routing-warm-reboot/Routing_Warm_Reboot.md)
+* [SONiC in-band management via mgmt VRF](https://github.com/Azure/SONiC/blob/master/doc/vrf/SONiC_in_band_mgmt_via_mgmt_Vrf_HLD.md)
+* [SONiC Management VRF Design](https://github.com/Azure/SONiC/blob/master/doc/mgmt/sonic_stretch_management_vrf_design.md)
+* [SONiC Static IP route](https://github.com/Azure/SONiC/blob/master/doc/static-route/SONiC_static_route_hdl.md)
 * [SONiC VRF support](https://github.com/Azure/SONiC/blob/master/doc/vrf/sonic-vrf-hld.md)
 * [STP/PVST](https://github.com/Azure/SONiC/blob/master/doc/stp/SONiC_PVST_HLD.md)
 * [VRF](https://github.com/Azure/SONiC/blob/master/doc/vrf/sonic-vrf-hld.md)
@@ -44,6 +49,8 @@
 * [PFC WD](https://github.com/Azure/SONiC/wiki/PFC-Watchdog-Design) 
 * [PFC Watermark](https://github.com/Azure/SONiC/blob/master/doc/watermarks_HLD.md)
 * [Sub-port support](https://github.com/wendani/SONiC/blob/a3e669e6778c272fc571a8bf3bd78e7eb75a8ec7/doc/sonic-sub-port-intf-hld.md)
+* [SONiC Policy Based Hashing](https://github.com/Azure/SONiC/blob/master/doc/pbh/pbh-design.md)
+* VOQ ([VOQ SONiC](https://github.com/Azure/SONiC/blob/master/doc/voq/voq_hld.md),[Distributed Forwarding VOQ Architecture](https://github.com/Azure/SONiC/blob/master/doc/voq/architecture.md),[Everflow support](https://github.com/Azure/SONiC/blob/master/doc/voq/everflow.md),[Fabric port support ](https://github.com/Azure/SONiC/blob/master/doc/voq/fabric.md),[LAG on Distributed VOQ](https://github.com/Azure/SONiC/blob/master/doc/voq/lag_hld.md))
 
 
 # System
@@ -56,6 +63,7 @@
 * [D-Bus to Host Communications](https://github.com/Azure/SONiC/blob/master/doc/mgmt/Docker%20to%20Host%20communication.md)
 * [Debian Kernel Upgrade to 4.9](https://github.com/Azure/SONiC/wiki/Upgrading-SONiC-kernel-to-3.16.0‐5-or-later-versions)   
 * [Debug Framework](https://github.com/Azure/SONiC/blob/master/doc/debug_framework_design_spec.md)
+* [Docker to Host communication](https://github.com/Azure/SONiC/blob/master/doc/mgmt/Docker%20to%20Host%20communication.md)
 * [Dynamic port breakout](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md)
 * [Enable synchronous SAI APIs (error handling)](https://github.com/Azure/SONiC/blob/master/doc/synchronous-mode/synchronous-mode-cfg.md)
 * [FirmWare utils extension](https://github.com/Azure/SONiC/blob/master/doc/fwutil/fwutil.md)
@@ -67,9 +75,22 @@
 * [Management Framework (Phase 2)](https://github.com/Azure/SONiC/blob/34cac1aabdc865fc41cbe064a2ab2442645524b1/doc/mgmt/Management%20Framework.md)
 * [Mgmt VRF](https://github.com/Azure/sonic-utilities/pull/463/commits/d6d14929ef1f1d27f92e4bb5db30fba8b39dcfd4)
 * [Multi-DB optimization](https://github.com/Azure/SONiC/blob/ed69d427dcf358299b2c1b812e59a1e26a4ef4a5/doc/database/multi_database_instances.md)
+* [Port buffer drop counters in SONiC](https://github.com/Azure/SONiC/blob/master/doc/port_buffer_drop_counters/sonic_port_buffer_drop_counters.md)
+* [Port utilization in SONiC](https://github.com/Azure/SONiC/blob/master/doc/rates-and-utilization/Rates_and_utilization_HLD.md)
+* [Port illegal packets drop design](https://github.com/Azure/SONiC/blob/master/doc/Port_illegal_packets_drop_design.md)
+* [PTP support on SONiC](https://github.com/Azure/SONiC/blob/master/doc/ptp/ptp.md)
+* [SONiC Application Extension Infrastructure](https://github.com/Azure/SONiC/blob/master/doc/sonic-application-extention/sonic-application-extention-hld.md)
 * [SONiC entity MIB extensions](https://github.com/Azure/SONiC/blob/0e53548a8f1023d1be2a1dffd62737c7a1b18a2e/doc/snmp/extension-to-physical-entity-mib.md)
 * [SONiC CLI Auto-generation tool](https://github.com/Azure/SONiC/blob/master/doc/cli_auto_generation/cli_auto_generation.md)
 * [SONiC Generic Configuration Update and Rollback](https://github.com/Azure/SONiC/blob/master/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md)
+* [SONiC Optional Feature Control Enhancement](https://github.com/Azure/SONiC/blob/master/doc/Optional-Feature-Control.md)
+* [SONiC Port Auto Negotiation](https://github.com/Azure/SONiC/blob/master/doc/port_auto_neg/port-auto-negotiation-design.md)
+* [SONiC PSU Daemon Design](https://github.com/Azure/SONiC/blob/master/doc/psud/PSU_daemon_design.md)
+* [SONiC SWSS docker warm restart](https://github.com/Azure/SONiC/blob/master/doc/warm-reboot/swss_warm_restart.md)
+* [SONiC System-wide Warmboot](https://github.com/Azure/SONiC/blob/master/doc/warm-reboot/system-warmboot.md)
+* SONiC telemetry ([Dial-out mode](https://github.com/Azure/SONiC/blob/master/doc/system-telemetry/dialout.md),[gRPC data telemetry](https://github.com/Azure/SONiC/blob/master/doc/system-telemetry/grpc_telemetry.md),[Process and docker stats](https://github.com/Azure/SONiC/blob/master/doc/system-telemetry/process-docker-stats.md),[Reboot-cause information](https://github.com/Azure/SONiC/blob/master/doc/system-telemetry/reboot-cause.md))
+* [SONiC Threshold](https://github.com/Azure/SONiC/blob/master/doc/threshold/SONiC%20Threshold%20feature%20spec.md)
+* [SONiC Interface TPID](https://github.com/Azure/SONiC/blob/master/doc/tpid/SonicTPIDSettingHLD1.md)
 * [SPytest](https://github.com/Azure/sonic-mgmt/blob/master/spytest/Doc/intro.md)
 * [Support hardware reboot/reload reason (Streaming Telemetry)](https://github.com/Azure/SONiC/blob/master/doc/system-telemetry/reboot-cause.md)
 * [Sub-port support](https://github.com/wendani/SONiC/blob/a3e669e6778c272fc571a8bf3bd78e7eb75a8ec7/doc/sonic-sub-port-intf-hld.md)
@@ -85,9 +106,10 @@
 * [Kubernetes (docker to be controlled by Kubernetes)](https://github.com/Azure/SONiC/blob/master/doc/kubernetes/Kubernetes-support.md)
 * [Multi-ASIC 202006](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md)
 * [ONIE FirmWare tools](https://github.com/Azure/SONiC/blob/master/doc/fwutil/fwutil.md)
-* [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md)
+* [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/	)
 * [Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md)
 * [PMon Refactoring](https://github.com/Azure/SONiC/tree/master/doc/pmon)
+* [Sonic sfp Refactoring](https://github.com/Azure/SONiC/blob/master/doc/sfp-refactor/sfp-refactor.md)
 * [SSD diagnostic tolling](https://github.com/Azure/SONiC/blob/master/doc/ssdhealth_design.md) 
 * [Transceiver parameter tuning](https://github.com/Azure/SONiC/blob/master/doc/media-settings/Media-based-Port-settings.md)
 
