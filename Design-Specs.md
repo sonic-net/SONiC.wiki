@@ -54,7 +54,6 @@
 
 
 # System
-* AAA - ([Radius_Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/radius_authentication.md), [TACACS+ Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/TACACS%2B%20Authentication.md), [AAA Improvements](https://github.com/Azure/SONiC/tree/master/doc/aaa/AAA%20Improvements))
 * [Build system improvements](https://github.com/Azure/SONiC/blob/master/doc/sonic-build-system/build_system_improvements.md)
 * [Build time improvements](https://github.com/Azure/SONiC/blob/master/doc/sonic-build-system/build_system_improvements.md)
 * [Console Support for SONiC (SSH forwarding)](https://github.com/Azure/SONiC/blob/126a4f7af8cadd8451b22bd80227c07c11452a63/doc/console/SONiC-Console-Switch-High-Level-Design.md)
@@ -115,6 +114,7 @@
 
 
 # Security
+* AAA - ([Radius_Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/radius_authentication.md), [TACACS+ Auth](https://github.com/Azure/SONiC/blob/master/doc/aaa/TACACS%2B%20Authentication.md), [AAA Improvements](https://github.com/Azure/SONiC/tree/master/doc/aaa/AAA%20Improvements))
 * [Egress ACL bug fix and ACL CLI enhancement](https://github.com/Azure/SONiC/blob/dfa7e58292deb4d7b10d1e0ca73f296cd206e9d2/doc/acl/egress-acl-bug-fix-description.md)
 * [Egress mirroring and ACL action support check via SAI](https://github.com/Azure/SONiC/blob/master/doc/acl/acl_stage_capability.md)
 * [IPv6 ACL](https://github.com/Azure/SONiC/blob/gh-pages/doc/ACL-enhancements-on-SONIC.docx)
