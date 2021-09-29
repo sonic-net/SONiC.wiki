@@ -111,6 +111,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
  |   |   |-- installer.conf
  |   |   |-- led_proc_init.soc
  |   |   |-- pcie.yaml
+ |   |   |-- platform_asic
  |   |   |-- platform_env.conf
  |   |   |-- platform.json
  |   |   |-- platform_reboot
@@ -173,6 +174,38 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     VAR_LOG_SIZE=100
     ```
   - Testing/Validation: Build and install a SONiC image to confirm the installer was configured as expected.
+
+--------------------------------------------------------------------------------
+
+- **platform_asic**
+  - A data file which defined the ASIC vendor fact about the platform
+  - Should contains lines and each line is a ASIC vendor name, such as broadcom/broadcom-dnx/mellanox/etc. It actually supported multiple lines with multiple vendor names, which is extremely seldom.
+  - Example
+    ```
+    broadcom-dnx
+    ```
+  - You can get a list of the ASIC platforms by `ls -b platform | cat`. Currently the options are
+    ```
+    barefoot
+    broadcom
+    cavium
+    centec
+    centec-arm64
+    generic
+    innovium
+    marvell
+    marvell-arm64
+    marvell-armhf
+    mellanox
+    nephos
+    p4
+    vs
+    ```
+
+    Also support
+    ```
+    broadcom-dnx
+    ```
 
 --------------------------------------------------------------------------------
 
