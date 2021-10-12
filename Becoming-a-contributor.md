@@ -101,6 +101,7 @@ Find below the steps to raise a Pull Request for the HLD document as well as for
 10. Go to your repository in the webpage (example: https://github.com/Your_Username/sonic-buildimage) where you will see the option for creating the pull request. It will show the recent push that you had done and it will have an option for "Compare And Pull Request". Click the same and create the pull request.
 11. Provide all details in the pull request and raise it.
 12. Follow-up with community for review. Address review comments and follow-up with repository owners for merging the pull request.
+13. Use HLD PR to track all the related code PRs, example - [PR#806](https://github.com/Azure/SONiC/pull/806)
 
 ## How to file an Issue ?
 1. Issues should be filed under https://github.com/Azure/sonic-buildimage/issues;
