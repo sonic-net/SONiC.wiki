@@ -1,6 +1,6 @@
 # Supported Platforms 
 
-### NOTE: This page is updated manually once in a while and hence may not be pointing to the latest MASTER image. The current links are based on 16thOct2021 successful builds. To get the latest master image, refer pipelines page.
+### NOTE: This page is updated manually once in a while and hence may not be pointing to the latest MASTER image. The current links are based on 16thOct2021 successful builds. To get the latest master image, refer [pipelines](https://sonic-build.azurewebsites.net/ui/sonic/Pipelines) page.
 
 #### Following is the list of platforms that supports SONiC.
 | S.No | Vendor         | Platform       		| ASIC Vendor | Switch ASIC       | Port Configuration  	| Image                                                        |
