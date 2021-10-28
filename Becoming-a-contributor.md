@@ -103,6 +103,32 @@ Find below the steps to raise a Pull Request for the HLD document as well as for
 12. Follow-up with community for review. Address review comments and follow-up with repository owners for merging the pull request.
 13. Use HLD PR to track all the related code PRs, example - [PR#806](https://github.com/Azure/SONiC/pull/806)
 
+The below example [PR#806](https://github.com/Azure/SONiC/pull/806) defines the md format followed in updating the HLD PR's within the code PRs.
+
+```
+MD file format to be followed in HLD PR for updating the Code PR's :
+
+| Repo  | PR title | State |
+| ----------------- | ----------------- | ----------------- |
+| sonic-swss | [EVPN VxLAN enhancement to support P2MP tunnel based programming for Layer2 extension](https://github.com/Azure/sonic-swss/pull/1858 [github.com]) | ![GitHub issue/pull request detail](https://img.shields.io/github/pulls/detail/state/Azure/sonic-swss/1858 [img.shields.io]) |
+| sonic-buildimage   | [Enhancing vs support to mock based on platform](https://github.com/Azure/sonic-buildimage/pull/8685 [github.com]) | ![GitHub issue/pull request detail](https://img.shields.io/github/pulls/detail/state/Azure/sonic-buildimage/8685 [img.shields.io]) |
+| sonic-sairedis | [Added query Enum value capability for vxlan EVPN feature](https://github.com/Azure/sonic-sairedis/pull/920 [github.com])  | ![GitHub issue/pull request detail](https://img.shields.io/github/pulls/detail/state/Azure/sonic-sairedis/920 [img.shields.io]) |  
+| sonic-swss | [VxLAN Tunnel Counters and Rates implementation](https://github.com/Azure/sonic-swss/pull/1859 [github.com]) | ![GitHub issue/pull request detail](https://img.shields.io/github/pulls/detail/state/Azure/sonic-swss/1859 [img.shields.io]) |
+
+
+In the MD file format above,
+
+sonic-swss defines the repo name
+EVPN VxLAN enhancement to support P2MP tunnel based programming for Layer2 extension defines the PR title and
+GitHub issue/pull request detail describes the current state of the PR
+
+The above MD file format updation will be reflected in HLD PR page as shown below
+
+```
+
+![Code PR Page View](images/PR_example.png)
+
+
 ## How to file an Issue ?
 1. Issues should be filed under https://github.com/Azure/sonic-buildimage/issues;
 2. Please fill the template as 
