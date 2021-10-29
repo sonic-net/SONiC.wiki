@@ -126,7 +126,7 @@ The above MD file format updation will be reflected in HLD PR page as shown belo
 
 ```
 
-![Code PR Page View](PR_example.png)
+![](images/PR_example.png)
 
 
 ## How to file an Issue ?
