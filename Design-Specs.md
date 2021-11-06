@@ -109,7 +109,7 @@
 * [Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md)
 * [PMon Refactoring](https://github.com/Azure/SONiC/tree/master/doc/pmon)
 * [Sonic sfp Refactoring](https://github.com/Azure/SONiC/blob/master/doc/sfp-refactor/sfp-refactor.md)
-* [SSD diagnostic tolling](https://github.com/Azure/SONiC/blob/master/doc/ssdhealth_design.md) 
+* [SSD diagnostic tooling](https://github.com/Azure/SONiC/blob/master/doc/ssdhealth_design.md) 
 * [Transceiver parameter tuning](https://github.com/Azure/SONiC/blob/master/doc/media-settings/Media-based-Port-settings.md)
 
 
