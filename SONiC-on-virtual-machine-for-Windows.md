@@ -15,7 +15,7 @@ Go to: https://qemu.weilnetz.de/w64/ to download qemu-w64-setup-xxx.exe and inst
 
 
  
-#### 2. Download sonic prebuilt image: Go to: https://sonic-build.azurewebsites.net/ui/sonic/pipelines/142/builds/49244/artifacts/94210?branchName=master&artifactName=sonic-buildimage.vs and download sonic-vs.img.gz  
+#### 2. Download sonic prebuilt image: Go to: https://sonic-build.azurewebsites.net/ui/sonic/pipelines/142/builds/49244/artifacts/94210?branchName=master&artifactName=sonic-buildimage.vs and download target/sonic-vs.img.gz  
  
 ![](https://github.com/Azure/SONiC/blob/master/images/VM_image2.png)
  
