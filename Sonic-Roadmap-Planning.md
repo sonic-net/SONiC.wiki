@@ -128,7 +128,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Support hardware reboot/reload reason (Streaming Telemetry)](https://github.com/sujinmkang/SONiC/blob/6ed19e88c6f7aac74640d3d343210d840af70a23/doc/system-telemetry/reboot-cause.md)|
 |            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
 |            |              |               |    |
-|SONiC.202106| 06/30/2021   |    SAI 1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106) |
+|SONiC.202106| 06/30/2021   |    SAI 1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202106_Release_Notes.md) |
 | 			 |              |               |  Add FRR running configuration to tech support |
 | 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
 | 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
