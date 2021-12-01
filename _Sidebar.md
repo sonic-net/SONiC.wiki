@@ -18,6 +18,7 @@
   * [[Testing Guide]]
   * [[Developing Guide]]
   * [SONiC on Chassis](https://github.com/Azure/SONiC/wiki/SONiC-Chassis-Subgroup)
+  * [[SAI]]
 
 * [[Sonic Roadmap Planning]]
 * [Report Issues](https://github.com/Azure/SONiC/issues)
