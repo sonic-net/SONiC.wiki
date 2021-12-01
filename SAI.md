@@ -2,5 +2,5 @@ SAI API: The Switch Abstraction Interface (SAI) defines the API to provide a ven
 
 Hardware vendors are expected to provide a SAI-friendly implementation of the SDK required to drive their ASICs.
 
-[SAI player tool](https://github.com/Azure/SONiC/wiki/How-to-Use-SAI-Player) can help to provide info on the SAI objects and operations for a SONiC device.
+[SAI player tool](https://github.com/Azure/SONiC/wiki/How-to-Use-SAI-Player) can help to provide info on all the SAI operations done at a SONiC device.
 Here is a sample file for a leaf device.
