@@ -146,7 +146,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Enhanced xcrvd SFP error flow HLD](https://github.com/Azure/SONiC/pull/586) |
 | 			 |              |               | [Entity sensor MIB extension](https://github.com/Azure/SONiC/pull/766)  |
 |			 |				|				|				  |
-|SONiC.202111| 11/30/2021   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
+|SONiC.202111| 11/30/2021   |   SAI 1.9.1   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
 | 			 |              |               |[ACL orch redesign](https://github.com/Azure/SONiC/pull/857) |
 | 			 |              |               |[App extension CLI generation tool](https://github.com/Azure/SONiC/pull/780) |
 | 			 |              |               |[Automatic tech support and core dump creation](https://github.com/Azure/SONiC/pull/818) |
@@ -174,6 +174,60 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               |Support for passing IS-IS, LDP and MicroBFD packets to CPU |
 | 			 |              |               |[Upgrade  SONiC init flow](https://github.com/Azure/SONiC/pull/871) |
 | 			 |              |               |VXLAN src port configuration |
+|SONiC.202205| 05/31/2022   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
+| 			 |              |				| NVGRE/GRE |
+| 			 |              |				| System with zero port support|
+| 			 |              |				| Align crmorch with sai_object_type_get_availability| 
+| 			 |              |				| Move Nvidia syncd and pmon to debian11 | 
+| 			 |              |				| Dynamic Policy Based Hashing (edit flow) | 
+| 			 |              |				| counter delay via config_db and not via systemd | 
+| 			 |              |				| Route Flow counters (based on generic counters) | 
+| 			 |              |				| hostcfgd Redesign-split hostcfgd into multiple services | 
+| 			 |              |				| Password Hardening | 
+| 			 |              |				| Queue statistics based on queue configurations and not max | 
+| 			 |              |				| Add system date row to ‘show version’ | 
+| 			 |              |				| Command for showing specific MAC from DB | 
+| 			 |              |				| Event-mgmt Infra  | 
+| 			 |              |				| Klish CLI for show-tech support | 
+| 			 |              |				| Storm Control (BUM) | 
+| 			 |              |				| CMIS Diagnostics | 
+| 			 |              |				| System Ready Enhancements |
+| 			 |              |				| SONiC fanout support  | 
+| 			 |              |				| 100% SONiC YANG model  | 
+| 			 |              |				| Deprecating Python2 platform daemons  |
+| 			 |              |				| MACSEC enhancement: primary & fallback case  | 
+| 			 |              |				| SONiC management repo  Python3 compliance | 
+| 			 |              |				| Active Active ToRs |
+| 			 |              |				| Vxlan enhancement | 
+| 			 |              |				| BGP config incremental update |
+| 			 |              |				| Symcrypt integration with OpenSSL | 
+| 			 |              |				| Sorted next hop ECMP | 
+| 			 |              |				| 400G DR support |
+| 			 |              |				| ACL UDF  | 
+| 			 |              |				| Streaming Telemetry support for Syslog | 
+| 			 |              |				| FRR version update from 7.5 to 8.1 |
+| 			 |              |				| ACMS and Restful API for Arista 7060 |
+| 			 |              |				| PINS enhancement | 
+| 			 |              |				| SAG  | 
+| 			 |              |				| L2 Dot1Q tunneling support | 
+| 			 |              |				| VLAN Stacking | 
+| 			 |              |				| Config Reload Enhancement: Introduce the Transaction Mechanism | 
+| 			 |              |				| EVPN-MH Phase #1 | 
+| 			 |              |				| Further extensions and uses of application extension framework | 
+| 			 |              |				| MPLS scalability enhancement in SAI and SWSS | 
+| 			 |              |				| Global setting to allow IPv6 link-local neighbours to always be programmed | 
+| 			 |              |				| Docker image on Bulleyes |
+| 			 |              |				| Platform support for Edgecore AS4630 |
+| 			 |              |				| Platform support for Edgecore AS7326 |
+| 			 |              |				| Platform support for Edgecore AS7816 |
+| 			 |              |				| Platform support for Edgecore AS5835 |
+|            |              |           	| PINS SAI Extensions | 
+|            |              |           	| PINS SAI.P4 enhancements for Layer2 support and VxLAN | 
+|            |              |             	| SRv6 policy steering w/ FRR protocols integration |
+|            |              |             	| SRv6 sBFD, DT46 |  | | Intel/<br> Alibaba  | 
+|            |              |             	| DASH – SAI PTF extension for SmartNIC | 
+|            |              |             	| SONiC with P4 DPDK (PNA architecture) – Basic SoftSwitch with DPDK | 
+|            |              |             	| Deterministic interface Link bring-up |
 | Backlog    |              |               |                 |
 |          	 |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
