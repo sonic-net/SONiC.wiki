@@ -170,6 +170,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               |[Reclaim reserved buffer for unused ports](https://github.com/Azure/SONiC/pull/831) |
 | 			 |              |               |[Routed sub-interface naming convention](https://github.com/Azure/SONiC/pull/833) |
 | 			 |              |               |[SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/pull/706) | 
+| 			 |              |               |[SONiC Generic Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md) |
 | 			 |              |               |[SRv6 support (Cntd)](https://github.com/Azure/SONiC/pull/795) |
 | 			 |              |               |Support for passing IS-IS, LDP and MicroBFD packets to CPU |
 | 			 |              |               |[Upgrade  SONiC init flow](https://github.com/Azure/SONiC/pull/871) |
