@@ -2,7 +2,7 @@
 * [[FAQ]]
 * For Users
   * [[Quick Start]]
-  * [[Supported Devices and Platforms]]
+  * [Supported Devices and Platforms](https://github.com/Azure/SONiC/blob/sonic_image_md_update/supported_devices_platforms.md)
   * [[SONiC P4 Software Switch]]
   * [Configuration](https://github.com/Azure/sonic-swss/blob/master/doc/Configuration.md)
   * [Command Reference](https://github.com/Azure/sonic-utilities/blob/master/doc/Command-Reference.md)
