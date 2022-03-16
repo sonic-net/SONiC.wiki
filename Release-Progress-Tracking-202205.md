@@ -55,7 +55,7 @@ Go back to [Roadmap Page](https://github.com/Azure/SONiC/wiki/Sonic-Roadmap-Plan
 | EVPN-MH Phase #1 | TBD |N/A | EdgeCore | Nvidia | Jan 1 | NA |  | Yes | | |
 | Docker image on Bulleyes |  | |  |  |  | |  |  | | SONiC docker image on Bulleyes |
 | Platform support for Edgecore AS4630/AS7326/AS7816/AS5835 | NA | Feb 1 | Target | Edgecore | Feb 15 | Mar 1 |  | No | | 1. [AS7726-32X] [Add to support mulit PSU SN in PDDF](https://github.com/Azure/sonic-buildimage/pull/8164) <br> 2. [AS7326-56X] [Support mulit PSU SN in PDDF](https://github.com/Azure/sonic-buildimage/pull/7966) <br> 3. [AS7712-32X] [Add to support PDDF](https://github.com/Azure/sonic-buildimage/pull/8040) <br> 4. [AS4630-54PE] [Add to support PDDF](https://github.com/Azure/sonic-buildimage/pull/8014) <br> 5. [as5835-54x] [Add to support PDDF](https://github.com/Azure/sonic-buildimage/pull/7828) <br> 6. [AS9716-32d] [Modify check eeprom via pre_pddf sh](https://github.com/Azure/sonic-buildimage/pull/7827) <br> 7. [as7816-64x] [Modify to check specific DUT](https://github.com/Azure/sonic-buildimage/pull/7826) <br> |
-| PINS SAI Extensions | Mar 30 | Intel| Google  | Mar 30 | Apr 15 | Apr 15 |  |   Yes | | |
+| PINS SAI Extensions | Mar 30 | Mar 30| Intel  | Google | Apr 15 | Apr 15 |  |   Yes | | |
 | PINS SAI.P4 enhancements for Layer2 support and VxLAN | Mar 31  |  Mar 31 | Intel |  | Apr 16 | Apr 16 | | No |  | | 
 | SRv6 policy steering w/ FRR protocols integration | Mar 30  | Mar 30 | Intel/<br> Alibaba | | Apr 12 | Mar 31 | | No |  | |  
 | SRv6 sBFD, DT46 | TBD | TBD | Intel/<br> Alibaba  |  |  | |  | No | | |
