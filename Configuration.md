@@ -4,7 +4,7 @@ Table of Contents
 =================
 
    * [Introduction](#introduction)  
-   * [Configuration](#configuration)  
+   * [Configuration](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/doc/Configuration.md)  
    * [Config Load and Save](#config-load-and-save)
        * [Incremental Configuration](#incremental-configuration)  
    * [Redis and Json Schema](#redis-and-json-schema)
