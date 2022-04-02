@@ -970,6 +970,7 @@ name as object key and member list as attribute.
         "tc_to_pg_map": "[TC_TO_PRIORITY_GROUP_MAP|AZURE]", 
         "tc_to_queue_map": "[TC_TO_QUEUE_MAP|AZURE]", 
         "pfc_enable": "3,4", 
+        "pfcwd_sw_enable": "3,4", 
         "pfc_to_queue_map": "[MAP_PFC_PRIORITY_TO_QUEUE|AZURE]", 
         "dscp_to_tc_map": "[DSCP_TO_TC_MAP|AZURE]"
     }
