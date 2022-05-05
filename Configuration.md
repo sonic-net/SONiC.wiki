@@ -1,5 +1,5 @@
 # SONiC Configuration Database Manual
-
+**NOTE: this page is frozen, please use [https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/doc/Configuration.md](https://github.com/Azure/sonic-buildimage/blob/master/src/sonic-yang-models/doc/Configuration.md)**
 Table of Contents
 =================
 
