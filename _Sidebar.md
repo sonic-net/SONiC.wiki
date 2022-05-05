@@ -8,7 +8,7 @@
   * [Command Reference](https://github.com/Azure/sonic-utilities/blob/master/doc/Command-Reference.md)
   * [[Troubleshooting Guide]]
   * [[SONiC Roadmap Planning]]
-  * [SONiC on virtual machine for Windows](https://github.com/Azure/SONiC/wiki/SONiC-on-virtual-machine-for-Windows)
+  * [SONiC on virtual machine for Windows](https://github.com/sonic-net/SONiC/wiki/SONiC-on-virtual-machine-for-Windows)
 
 * For Developers
   * [[Becoming a Contributor]]
@@ -17,11 +17,11 @@
   * [[Porting Guide]]
   * [[Testing Guide]]
   * [[Developing Guide]]
-  * [SONiC on Chassis](https://github.com/Azure/SONiC/wiki/SONiC-Chassis-Subgroup)
+  * [SONiC on Chassis](https://github.com/sonic-net/SONiC/wiki/SONiC-Chassis-Subgroup)
   * [[SAI]]
 
 * [[Sonic Roadmap Planning]]
-* [Report Issues](https://github.com/Azure/SONiC/issues)
+* [Report Issues](https://github.com/sonic-net/SONiC/issues)
 
 * Presentations
   * [OCP Summit 2016](files/talks/SAI-SONiC-OCP-Summit-Mar16-shared.pdf)
