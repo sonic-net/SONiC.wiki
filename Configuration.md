@@ -105,17 +105,18 @@ redis and json, correspondingly:
 
 
 ***Redis format***
-```
-127.0.0.1:6379[4]> keys BGP_NEIGHBOR:*
 
-1) "BGP_NEIGHBOR:10.0.0.31"
-2) "BGP_NEIGHBOR:10.0.0.39"
-3) "BGP_NEIGHBOR:10.0.0.11"
-4) "BGP_NEIGHBOR:10.0.0.7"
+```
+127.0.0.1:6379[4]> keys BGP_NEIGHBOR|*
+
+1) "BGP_NEIGHBOR|10.0.0.31"
+2) "BGP_NEIGHBOR|10.0.0.39"
+3) "BGP_NEIGHBOR|10.0.0.11"
+4) "BGP_NEIGHBOR|10.0.0.7"
 
 ...
 
-127.0.0.1:6379[4]> hgetall BGP_NEIGHBOR:10.0.0.3
+127.0.0.1:6379[4]> hgetall BGP_NEIGHBOR|10.0.0.3
 
 1) "admin_status"
 2) "up"
