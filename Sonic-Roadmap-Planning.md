@@ -177,7 +177,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               |VXLAN src port configuration |
 |SONiC.202205| 05/31/2022   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
 | 			 |              |				| NVGRE/GRE |
-| 			 |              |				| System with zero port support|
 | 			 |              |				| Align crmorch with sai_object_type_get_availability| 
 | 			 |              |				| Move Nvidia syncd and pmon to debian11 | 
 | 			 |              |				| Dynamic Policy Based Hashing (edit flow) | 
@@ -188,62 +187,50 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |				| Queue statistics based on queue configurations and not max | 
 | 			 |              |				| Add system date row to ‘show version’ | 
 | 			 |              |				| Command for showing specific MAC from DB | 
-| 			 |              |				| Event-mgmt Infra  | 
+|			 |				|				| Extend auto tech support for memory threshold |
+|			 |				|				| Add SAI version check to SONiC build system |
 | 			 |              |				| Klish CLI for show-tech support | 
+| 			 |              |				| FRR version update from 7.5 to 8.1 |
 | 			 |              |				| Storm Control (BUM) | 
+|			 |				|				| Migrated PDDF to Bullseye |
+|			 |				|				| Updated PDDF kernel modules in compliance with kernel 5.10 APIs |
+|			 |				|				| Updated PDDF SFP Class with refactored SFP framework |
+|			 |				|				| Added fan_drawer class support in PDDF |
 | 			 |              |				| CMIS Diagnostics | 
 | 			 |              |				| System Ready Enhancements |
 | 			 |              |				| SONiC fanout support  | 
-| 			 |              |				| 100% SONiC YANG model  | 
-| 			 |              |				| Deprecating Python2 platform daemons  |
-| 			 |              |				| MACSEC enhancement: primary & fallback case  | 
-| 			 |              |				| SONiC management repo  Python3 compliance | 
-| 			 |              |				| Active Active ToRs |
-| 			 |              |				| Vxlan enhancement | 
-| 			 |              |				| BGP config incremental update |
-| 			 |              |				| Symcrypt integration with OpenSSL | 
+|			 |				|				| SONIC YANG Support for KDUMP, ACL, MCLAG, BUM Storm Control |
 | 			 |              |				| Sorted next hop ECMP | 
-| 			 |              |				| 400G DR support |
-| 			 |              |				| ACL UDF  | 
-| 			 |              |				| Streaming Telemetry support for Syslog | 
-| 			 |              |				| FRR version update from 7.5 to 8.1 |
-| 			 |              |				| ACMS and Restful API for Arista 7060 |
-| 			 |              |				| PINS enhancement | 
-| 			 |              |				| SAG  | 
-| 			 |              |				| L2 Dot1Q tunneling support | 
-| 			 |              |				| VLAN Stacking | 
-| 			 |              |				| Config Reload Enhancement: Introduce the Transaction Mechanism | 
-| 			 |              |				| EVPN-MH Phase #1 | 
-| 			 |              |				| Further extensions and uses of application extension framework | 
-| 			 |              |				| MPLS scalability enhancement in SAI and SWSS | 
-| 			 |              |				| Global setting to allow IPv6 link-local neighbours to always be programmed | 
-| 			 |              |				| Docker image on Bulleyes |
+|			 |				|				| PINS - Batched programming requests for higher throughput |
 | 			 |              |				| Platform support for Edgecore AS4630 |
 | 			 |              |				| Platform support for Edgecore AS7326 |
 | 			 |              |				| Platform support for Edgecore AS7816 |
 | 			 |              |				| Platform support for Edgecore AS5835 |
-|            |              |           	| PINS SAI Extensions | 
-|            |              |           	| PINS SAI.P4 enhancements for Layer2 support and VxLAN | 
-|            |              |             	| SRv6 policy steering w/ FRR protocols integration |
-|            |              |             	| SRv6 sBFD, DT46 |  | | Intel/<br> Alibaba  | 
-|            |              |             	| DASH – SAI PTF extension for SmartNIC | 
-|            |              |             	| SONiC with P4 DPDK (PNA architecture) – Basic SoftSwitch with DPDK | 
+| 			 |              |				| Active Active ToRs |
+| 			 |              |				| Symcrypt integration with OpenSSL | 
+| 			 |              |				| 400G DR support |
+|			 |				|				| DSCP/TC remapping for tunnel traffic |
 |            |              |             	| Deterministic interface Link bring-up |
+| 			 |              |				| Docker image on Bulleyes |
 | Backlog    |              |               |                 |
 |          	 |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
 | 			 |              |               | ACL UDF |
+| 			 |              |				| ACMS and Restful API for Arista 7060 |
 | 			 |              |               | Align crmorch with sai_object_type_get_availability |
 | 			 |              |               | ARP Refresh |
 | 			 |              |               | App extension with warmboot awareness |
 | 			 |              |               | App extension with Orchagent/SWSS |
 |		     |			    | 				| [BGP Add Path](https://tools.ietf.org/rfc/rfc7911.txt) |
+| 			 |              |				| BGP config incremental update |
 |		     |			    | 				| [BGP ExtComm](https://tools.ietf.org/rfc/rfc4360.txt) |
 |		     |			    | 				| [BGP Link bandwidth ExtComm](https://tools.ietf.org/pdf/draft-ietf-idr-link-bandwidth-07.pdf) |
 |            |              |               | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)| 
 |			 |				|				| [Chassis infrastructure, T2 topologies and sample Testcases converted](https://github.com/Azure/sonic-mgmt/blob/master/ansible/library/multi-asic_aware_module_requirements.md) |
 | 			 |              |               | [CMIS Diagnostics](https://github.com/Azure/SONiC/blob/d1633130fa192d99eaa9cc32d9eb6087f45e64e1/doc/sfp-cmis/cmis.md) |
+| 			 |              |				| Config Reload Enhancement: Introduce the Transaction Mechanism | 
 | 			 |              |               | [CPU Queues](https://github.com/Azure/SONiC/pull/743) |
+|            |              |             	| DASH – SAI PTF extension for SmartNIC |
 | 			 |              |               | [Distributed VOQ architecture HLD](https://github.com/Azure/SONiC/blob/a9b221e3252e5ef3a45d18f615c23d3794f39a5b/doc/voq/voq_hld.md)
 | 			 |              |               | Deprecating Python2 platform daemons |
 | 			 |              |               | DHCP relay IPv6 support |
@@ -254,10 +241,13 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | Extend FW debug info in sysdump |
 | 			 |              |               | [Event-mgmt Infra](https://github.com/Azure/SONiC/pull/761)  |
 | 			 |              |               | [Everflow Support on VOQ Chassis](https://github.com/Azure/SONiC/blob/9c08b2f3f77230017c7035ceaf880746cb590d49/doc/voq/everflow.md)
+| 			 |              |				| EVPN-MH Phase #1 | 
 | 			 |              |               | [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md)
 |            |              |               | Flow-based Services (incl. packet DSCP remark) |
+| 			 |              |				| Further extensions and uses of application extension framework | 
 | 			 |              |               | Gearbox part 2 |
 | 			 |              |               | Generic counters (Flow counters) |
+| 			 |              |				| Global setting to allow IPv6 link-local neighbours to always be programmed | 
 | 			 |              |               | [Inband port support for Chassis](https://github.com/Azure/SONiC/pull/639)
 | 			 |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/pull/493) |
 | 			 |              |               | [Klish CLI for show-tech support](https://github.com/Azure/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md)  |
@@ -271,9 +261,13 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | [Management Framework RBAC](https://github.com/Azure/SONiC/blob/48fab9db4f090c5beaea5f7a8fdcb9474d23a4e9/doc/aaa/SONiC%20RBAC.md) | 
 |            |              |               | [Media Enhancements<br>(Media Information & Settings)](https://github.com/Azure/SONiC/blob/a6e9636552149829e39a82705d1ad2b48a17b3f0/doc/media-info-enhancements/media-info.md) | 
 | 			 |              |               | Mgmt FW Phase 3 |
+| 			 |              |				| MPLS scalability enhancement in SAI and SWSS | 
 | 			 |              |               | MultiDB reconcile |
 | 			 |              |               | [NVGRE/GRE](https://github.com/Azure/SONiC/pull/869) | 
 | 			 |              |               | [Platform Monitoring for Chassis systems](https://github.com/Azure/SONiC/blob/4206c5420c4b63f1d2ec40b10d54adb27fc9d42a/doc/pmon/pmon-chassis-design.md)
+| 			 |              |				| PINS enhancement | 
+|          	 |              |      			| PINS SAI Extensions | 
+|            |              |      			| PINS SAI.P4 enhancements for Layer2 support and VxLAN | 
 | 			 |              |               | [Routing/BGP for Chassis](https://github.com/Azure/SONiC/blob/35d6f8d1a88a8f8b08237d6ec9f719e9c06a6758/doc/voq/bgp_voq_chassis.md)
 | 			 |              |               | Routed sub-interface reconcile | 
 | 			 |              |               | [RPVST+](https://github.com/Azure/SONiC/pull/499) |
@@ -284,15 +278,20 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Show running enhancement](https://github.com/Azure/SONiC/pull/838) |  
 | 			 |              |               | SNMPd Enhancements |
 |            |              |               | SONiC shared headroom - enhanced configuration | 
+| 			 |              |				| SONiC management repo  Python3 compliance | 
 |            |              |               | SONiC new polling counters for counters which has extend CPU req.|
 |          	 |              |               | SONiC app extension (w/o orchagent)|
 | 			 |              |               | SONiC fanout support |
 | 			 |              |               | SONiC IPSEC support |
 | 			 |              |               | SONiC NAT Scaling |
+|            |              |             	| SONiC with P4 DPDK (PNA architecture) – Basic SoftSwitch with DPDK | 
 | 			 |              |               | 100% SONiC YANG model | 
 | 			 |              |               | Static Anycast Gateway |
 | 			 |              |               | [Storm Control (BUM)](https://github.com/Azure/SONiC/blob/453ca2acb11ef551cd7b859705f7bf6234ad9b5f/doc/bum_storm_control/bum_storm_control_hld.md) |
 | 			 |              |               | STP/PVST |
+| 			 |              |				| Streaming Telemetry support for Syslog | 
+|            |              |             	| SRv6 policy steering w/ FRR protocols integration |
+|            |              |             	| SRv6 sBFD, DT46 |
 | 			 |              |               | [System Ready Enhancements](https://github.com/Azure/SONiC/pull/875/files) |
 | 			 |              |               | [System with zero port support](https://github.com/Azure/SONiC/pull/900) |
 | 			 |              |               | TDR support for 1G Cu SFP |
@@ -304,8 +303,10 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | (Test) Ansible 2.10 upgrade | 
 | 			 |              |               | [Thresholds (statistics)](https://github.com/Azure/SONiC/blob/master/doc/threshold/SONiC%20Threshold%20feature%20spec.md) |
 | 			 |              |               | V4/V6 L3 ACL optimization |
+| 			 |              |				| VLAN Stacking | 
 |            |              |               | VoQ Chassis Support in SONiC |
 | 			 |              |               | VNET ping tool to debug VNET configuration |
+| 			 |              |				| Vxlan enhancement | 
 | 			 |              |               | UI Content (UMF client) | 
 
 **NOTE**
