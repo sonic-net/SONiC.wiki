@@ -175,7 +175,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               |Support for passing IS-IS, LDP and MicroBFD packets to CPU |
 | 			 |              |               |[Upgrade  SONiC init flow](https://github.com/Azure/SONiC/pull/871) |
 | 			 |              |               |VXLAN src port configuration |
-|SONiC.202205| 05/31/2022   |       TBD     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
+|SONiC.202205| 05/31/2022   |  SAI 1.10.2   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
 | 			 |              |				| NVGRE/GRE |
 | 			 |              |				| Align crmorch with sai_object_type_get_availability| 
 | 			 |              |				| Move Nvidia syncd and pmon to debian11 | 
@@ -212,6 +212,47 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| DSCP/TC remapping for tunnel traffic |
 |            |              |             	| Deterministic interface Link bring-up |
 | 			 |              |				| Docker image on Bulleyes |
+|SONiC.202211| 11/30/2022   |  TBD          | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202211) |
+|			 |				|				|OSFP Transceiver monitoring |
+|			 |				|				|RJ-45 |
+|			 |				|				|Bulk counters |
+|			 |				|				|Setting RIF loopback action to drop |
+|			 |				|				|BGP Unnumbered config_db knobs |
+|			 |				|				|Reproducible SONiC web server population script |
+|			 |				|				|Syslog Source IP configuration |
+|			 |				|				|incremental port configuration update |
+|			 |				|				|Systemd bootchart integration |
+|			 |				|				|Make syslog log level configuration persistent |
+|			 |				|				|Add syslog message rate limit configuration per container |
+|			 |				|				|PINS GE Netlink |
+|			 |				|				|PINS SAI Generic Extensions |
+|			 |				|				|PINS SAI.P4 enhancements for Layer2 support and VxLAN |
+|			 |				|				|SRv6 uSID support in SONiC dataplane - uN, uA |
+|			 |				|				|Build Time Improvement |
+|			 |				|				|Link Training |
+|			 |				|				|Auto Neg Enhancement |
+|			 |				|				|SNMP Enhancement |
+|			 |				|				|Nbrmgrd Enhancements |
+|			 |				|				|gNMI interface for config |
+|			 |				|				|ConfigDB 100% YANG model |
+|			 |				|				|StateDB on YANG model |
+|			 |				|				|MMU incremental config update |
+|			 |				|				|BGP config incremental update |
+|			 |				|				|Structured message by streaming telemetry |
+|			 |				|				|Default value from SONiC YANG for configuration |
+|			 |				|				|General config CLI validation by YANG model |
+|			 |				|				|DHCPv4 refactoring |
+|			 |				|				|Testbed v2 scale out |
+|			 |				|				|Python 3.0 upgrade for testbed |
+|			 |				|				|Firmware upgrade infra |
+|			 |				|				|IPSec on vSwitch |
+|			 |				|				|Extended TeamD expire timer |
+|			 |				|				|Platform Integration Test, aka. PIT |
+|			 |				|				|Port-security |
+|			 |				|				|L2 IEEE 802.1Q Tunneling |
+|			 |				|				|Dynamic Load Balancing (DLB) |
+|			 |				|				|Teamd warm-restart |
+|			 |				|				|S3IP sysfs |
 | Backlog    |              |               |                 |
 |          	 |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
@@ -222,7 +263,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | App extension with warmboot awareness |
 | 			 |              |               | App extension with Orchagent/SWSS |
 |		     |			    | 				| [BGP Add Path](https://tools.ietf.org/rfc/rfc7911.txt) |
-| 			 |              |				| BGP config incremental update |
 |		     |			    | 				| [BGP ExtComm](https://tools.ietf.org/rfc/rfc4360.txt) |
 |		     |			    | 				| [BGP Link bandwidth ExtComm](https://tools.ietf.org/pdf/draft-ietf-idr-link-bandwidth-07.pdf) |
 |            |              |               | [BFD SW 100ms interval from FRR](https://github.com/Azure/SONiC/blob/master/doc/bfd/BFD_Enhancement_HLD.md)| 
@@ -253,7 +293,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Klish CLI for show-tech support](https://github.com/Azure/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md)  |
 | 			 |              |               | Kubernetes enhancements |
 | 			 |              |               | [LAG Support for Chassis](https://github.com/Azure/SONiC/blob/332ca53d938e0df24c78d76bcf1117d896ed2683/doc/voq/lag_hld.md)
-| 			 |              |               | Link Training	|
 |            |              |               | L2 Dot1Q tunneling support |
 | 			 |              |               | libebpf support and usage |
 | 			 |              |               | [MACSec support in Chassis](https://github.com/Pterosaur/SONiC/blob/fdbaa116fdc4579c67974e70efcce3c882801fcf/doc/macsec/MACsec_hld.md) |
