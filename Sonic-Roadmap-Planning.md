@@ -4,214 +4,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 
 | Release      | Release Date | SAI version | Features Included                  |
 |--------------|--------------|-------------|------------------------------------|
-| SONiC.201705 | 5/15/2017    | 0.9.4       | BGP                                |
-|              |              |             | ECMP                               |
-|              |              |             | LAG                                |
-|              |              |             | LLDP                               |
-|              |              |             | QoS - ECN                          |
-|              |              |             | QoS - RDMA                         |
-|              |              |             | Priority Flow Control              |
-|              |              |             | WRED                               |
-|              |              |             | COS                                |
-|              |              |             | SNMP                               |
-|              |              |             | Syslog                             |
-|              |              |             | Sysdump                            |
-|              |              |             | NTP                                |
-|              |              |             | COPP                               |
-|              |              |             | DHCP Relay Agent                   |
-|              |              |             | SONiC to SONiC upgrade             |
-|              |              |             | Multiple Images support            |
-|              |              |             | One Image                          |
-| SONiC.201709 | 9/15/2017    | 0.9.4       | VLAN                               |
-|              |              |             | ACL permit/deny                    |
-|              |              |             | IPv6                               |
-|              |              |             | Tunnel Decap                       |
-|              |              |             | Mirroring                          |
-|              |              |             | Post Speed Setting                 |
-|              |              |             | BGP Graceful restart helper        |
-|              |              |             | BGP MP                             |
-|SONiC.201712  | 12/15/2017   | 1.0         | Fast Reload                        |
-|              |              |             | SONiC Support SAI 1.0              |
-|              |              |             | TACACS+                            |
-|              |              |             | LACP Fallback                      |
-|              |              |             | MTU Setting                        |
-|              |              |             | Vlan Trunk                         |
-|              |              |             | Static Port breakout<sup>1<sup>    |
-|              |              |             | Dynamic ACL Upgrade                |
-|              |              |             | SWSS Unit Test Framework           |
-|              |              |             | CobfigDB framework                 |
-| SONiC.201803 | 03/15/18     | 1.2         |                                    |
-|              |              |             | [Critical Resource Monitoring](https://github.com/Azure/SONiC/wiki/Critical-Resource-Monitoring-High-Level-Design)       |
-|              |              |             | MAC Aging                          |
-|              |              |             | [IPv6 ACL](https://github.com/Azure/SONiC/blob/gh-pages/doc/ACL-enhancements-on-SONIC.docx) |
-|              |              |             | [BGP/Neighbor-down fib-accelerate](https://github.com/Azure/SONiC/blob/gh-pages/doc/sonic-ecmp-acceleration.docx)   |
-|              |              |             | [PFC WD](https://github.com/Azure/SONiC/wiki/PFC-Watchdog-Design)                             |
-| SONiC.201807 | 07/30/18     | 1.3         |                   |
-|              |              |             | [gRPC](https://github.com/Azure/SONiC/pull/207)|
-|              |              |             | [Dtel support](https://github.com/Azure/SONiC/pull/182)|
-|              |              |             | SONiC Architecture and User Manual (Documentation)| 
-|              |              |             | [Sensor transceiver monitoring](https://github.com/Azure/SONiC/pull/202)|
-|              |              |             |LLDP extended MIB: lldpremtable, lldplocporttable, lldpremmanaddrtable, lldplocmanaddrtable, lldplocporttable, lldpLocalSystemData|
-| SONiC.201811 | 11/30/18     | 1.3         | [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC%20201811%20Release%20Note.pdf)                                   |
-|              |              |             | [Debian Kernel Upgrade to 4.9](https://github.com/Azure/SONiC/wiki/Upgrading-SONiC-kernel-to-3.16.0‐5-or-later-versions)       |
-|              |              |             | [Warm Reboot](https://github.com/Azure/SONiC/pull/187) |
-|              |              |             | [Incremental Config (IP, LAG, Port shut/unshut)](https://github.com/Azure/SONiC/blob/7ae7106fd3106cfc9a6a60a81d3b8f5ebd9ebab5/doc/Incremental%20IP%20LAG%20Update.md)|
-|              |              |             | [Asymmetric PFC](https://github.com/Azure/SONiC/wiki/Asymmetric-PFC-High-Level-Design)|
-|              |              |             | [PFC Watermark](https://github.com/Azure/SONiC/blob/master/doc/watermarks_HLD.md) |
-|              |              |             | [Routing Stack Graceful Restart](https://github.com/Azure/SONiC/blob/dcac72377f23521a394694214678ea4450f6f70a/doc/routing-warm-reboot/Routing_Warm_Reboot.md)|
-|              |              |             | [Basic VRF and L3 VXLAN](https://github.com/Azure/SONiC/blob/master/doc/vxlan/Vxlan_hld.md)             |
-| SONiC.201904 | 04/30/2019   |   1.4       | [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC%20201904%20Release%20Notes.md )                                  |
-|              |              |             | FRR as default routing stack      |
-|              |              |             | Upgrade each docker to stretch version   |
-|              |              |             | Upgrade docker engine to 18.09    |
-|              |              |             | [Everflow V2 - IPV4/IPv6 Portion 2.0](https://github.com/Azure/SONiC/blob/bb4f4a3a85935a38ec7f9625ef62cbe58c0998b4/doc/SONiC_EVERFLOW_IPv6.pdf)              |
-|              |              |             | [Egress ACL bug fix and ACL CLI enhancement](https://github.com/Azure/SONiC/blob/dfa7e58292deb4d7b10d1e0ca73f296cd206e9d2/doc/acl/egress-acl-bug-fix-description.md)|
-|              |              |             | [L3 RIF counter support](https://github.com/Azure/SONiC/pull/310 ) |
-|              |              |             | [PMon Refactoring](https://github.com/Azure/SONiC/tree/master/doc/pmon)|
-|              |              |             | BGP-EVPN support(type 5), (related HLD [Fpmsyncd](https://github.com/Azure/SONiC/pull/375),[Vxlanmgr](https://github.com/Azure/SONiC/pull/369),[template](https://github.com/Azure/sonic-buildimage/pull/2838/files))  |
-|              |              |             | [Transceiver parameter tuning](https://github.com/Azure/SONiC/pull/328/files) PR pending on CR sign off|
-| SONiC.201911 | 10/30/2019   |   1.5       |  [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-201911) &nbsp;&nbsp; &nbsp;&nbsp; [Release Notes](https://github.com/Azure/SONiC/blob/master/doc/SONiC_201911_Release_Notes.md)  |
-|              |              |             | [ZTP - design review in progress](https://github.com/Azure/SONiC/blob/master/doc/ztp/ztp.md)      |
-|              |              |             | [Mgmt VRF](https://github.com/Azure/sonic-utilities/pull/463/commits/d6d14929ef1f1d27f92e4bb5db30fba8b39dcfd4)      |
-|              |              |             | [sFlow](https://github.com/Azure/SONiC/pull/389)      |
-|              |              |             | [L3 perf enhancement](https://github.com/Azure/SONiC/pull/399) |
-|              |              |             | [VRF](https://github.com/Azure/SONiC/blob/master/doc/vrf/sonic-vrf-hld.md) |
-|              |              |             | Platform test                                                |
-|              |              |             | [SSD diagnostic<br/>tolling](https://github.com/Azure/SONiC/pull/378) |
-|              |              |             | [Management<br/>Framework](https://github.com/Azure/SONiC/pull/436) |
-|              |              |             | [Multi-DB optimization-Part 1](https://github.com/Azure/SONiC/blob/master/doc/database/multi_database_instances.md) |
-|              |              |             | [Sub-port support](https://github.com/Azure/SONiC/pull/420)  |
-|              |              |             | [Build time<br/>improvements](https://github.com/Azure/SONiC/pull/419) |
-|              |              |             | [Egress mirroring and<br/>ACL action support check via SAI](https://github.com/Azure/SONiC/pull/411) |
-|              |              |             | [Configurable<br/>drop counters](https://github.com/Azure/SONiC/pull/434) |
-|              |              |             | [Log analyzer to pytest](https://github.com/Azure/SONiC/pull/421) |
-|              |              |             | [HW resource monitor](https://github.com/Azure/SONiC/pull/439) |
-|              |              |             | [NAT](https://github.com/Azure/SONiC/pull/390) |
-|              |              |             | ONIE FW tools - bios & cpld|
-| SONiC.202006 | 06/30/2020   | SAI1.6.3    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202006), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202006_Release_Notes.md) |
-|            |              |               | Build Improvements |
-|            |              |               | Bulk API for route |
-|            |              |               | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) |
-|            |              |               | Debian 10 upgrade, base image,driver |
-|            |              |               | [Dynamic port break](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md) |
-|            |              |               | [Egress shaping (port, queue)](https://github.com/Azure/SONiC/pull/535) |
-|            |              |               | [FW utils extension: SSD upgrade](https://github.com/Azure/SONiC/blob/master/doc/fwutil/fwutil.md) |
-|            |              |               | Getting docker ready for Debian 10 |
-|            |              |               | Platform APIs move to new APIs * - Continuation |
-|            |              |               | [Port Mirroring](https://github.com/Azure/SONiC/pull/580) |
-|            |              |               | Porting mVRF support to Debian 10  |
-|            |              |               | [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c) |
-|            |              |               | Pytest 100% moved from ansible to Pytest |
-|            |              |               | SPytest |
-|            |              |               | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md) |
-|SONiC.202012| 12/31/2020   |     SAI 1.7.1 | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202012_Release_Notes.md) |
-|            |              |               | [Consistent ECMP support (fine grain ECMP)](https://github.com/anish-n/SONiC/blob/e5cdb3d9337026a98d6be5d558126926a4e959e4/doc/ecmp/fine_grained_next_hop_hld.md) |
-|            |              |               | Console Support for SONiC (Hardware)|
-|            |              |               | Console Support for SONiC (SSH forwarding)|
-|            |              |               | Container warm restart (BGP/TeamD/SWSS/SyncD) |
-|            |              |               | [CoPP Config/Management](https://github.com/Azure/SONiC/blob/262e2581c3360e971c370e347c608d081d7e1c49/doc/copp/CoPP%20Config%20and%20Management.md) |
-|            |              |               | [Distributed forwarding in a VOQ architecture HLD](https://github.com/Azure/SONiC/blob/e607a9f3e8e0cc77687acf7913b559210804cc65/doc/chassis/system-ports.md) |
-|            |              |               | [Dynamic headroom calculation](https://github.com/Azure/SONiC/blob/415f19931bccd900ac528b100aafffa6000e82e9/doc/qos/dynamically-headroom-calculation.md)               |
-|            |              |               | [Enable synchornous SAI APIs (error handling)](https://github.com/shi-su/SONiC/blob/61762c8e709ead5f8ee7df83facea6ceee9de6f5/doc/synchronous-mode/synchronous-mode-cfg.md)|
-|            |              |               | [EVPN/VXLAN](https://github.com/Azure/SONiC/blob/7fbda34ee3315960c164a0c202f39c2ec515cfc3/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md) |
-|            |              |               | [FRR BGP NBI](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md) |
-|            |              |               | [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md) |
-|            |              |               | [Kubernetes (docker to be controlled by Kubernetes)](https://github.com/renukamanavalan/SONiC/blob/kube_systemd/doc/kubernetes/Kubernetes-support.md) |
-|            |              |               | Management Framework (Phase 2) |
-|            |              |               | Merge common lib for C++ and python (SWSS common lib)  |
-|            |              |               | Move from Python2->python3 |
-|            |              |               | [Multi-ASIC](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
-|            |              |               | Multi-DB enhancement-Part 2 |
-|            |              |               | ONIE FW tools CPLD, BIOS, SSD, Firmware upgrade [Uniform Tool] |
-|            |              |               | [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
-|            |              |               | [SONiC entity MIB extensions](https://github.com/Azure/SONiC/blob/0e53548a8f1023d1be2a1dffd62737c7a1b18a2e/doc/snmp/extension-to-physical-entity-mib.md) |
-|            |              |               | [Support hardware reboot/reload reason (Streaming Telemetry)](https://github.com/sujinmkang/SONiC/blob/6ed19e88c6f7aac74640d3d343210d840af70a23/doc/system-telemetry/reboot-cause.md)|
-|            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
-|            |              |               |    |
-|SONiC.202106| 06/30/2021   |    SAI 1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202106_Release_Notes.md) |  |
-| 			 |              |               |  Add FRR running configuration to tech support |
-| 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
-| 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
-| 			 |              |               | [Enable/Disable auto negotiation and speed setting with number of lanes](https://github.com/Azure/SONiC/blob/9b58ef06ab49b489e3aed287659100ce7be8c76a/doc/port_auto_neg/port-auto-negotiation-design.md#cli-enhancements)| 
-| 			 |              |               |  Error handling (swss) | 
-| 			 |              |               | [Inband mgmt VRF](https://github.com/venkatmahalingam/SONiC/blob/7781c097a92d9fbac3fc2fe2f8c6ce175839f473/doc/vrf/SONiC_in_band_mgmt_via_mgmt_Vrf_HLD.md) |
-| 			 |              |               | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/pull/625) |
-| 			 |              |               | [MC-LAG (L2)](https://github.com/Azure/SONiC/pull/596) |
-| 			 |              |               | [PCIe Monitoring](https://github.com/Azure/SONiC/pull/634) |
-| 			 |              |               | [PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) | 
-| 			 |              |               | [RADIUS AAA](https://github.com/Azure/SONiC/pull/500) | 
-| 			 |              |               | [SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/blob/364fcae0438ed583270b56319dcfcb91e20b918a/doc/mpls/MPLS_hld.md) |
-| 			 |              |               | Telemetry for Multi-ASIC |
-| 			 |              |               | [TPID config support](https://github.com/Azure/SONiC/pull/681) |
-| 			 |              |               | [Enhanced xcrvd SFP error flow HLD](https://github.com/Azure/SONiC/pull/586) |
-| 			 |              |               | [Entity sensor MIB extension](https://github.com/Azure/SONiC/pull/766)  |
-|			 |				|				|				  |
-|SONiC.202111| 11/30/2021   |   SAI 1.9.1   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
-| 			 |              |               |[ACL orch redesign](https://github.com/Azure/SONiC/pull/857) |
-| 			 |              |               |[App extension CLI generation tool](https://github.com/Azure/SONiC/pull/780) |
-| 			 |              |               |[Automatic tech support and core dump creation](https://github.com/Azure/SONiC/pull/818) |
-| 			 |              |               |[Better route scalability with multiple next-hops](https://github.com/Azure/SONiC/pull/712) | 
-| 			 |              |               |[Class-Based Forwarding](https://github.com/Azure/SONiC/pull/796) |
-| 			 |              |               |[CLI level authorization](https://github.com/Azure/SONiC/pull/813) |
-| 			 |              |               |[DHCP support IPv6](https://github.com/Azure/SONiC/pull/787) |
-| 			 |              |               |[Dynamic Policy Based Hashing](https://github.com/Azure/SONiC/pull/773) |
-| 			 |              |               |[Dynamic port breakout](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md) |
-| 			 |              |               |[EXP to TC QoS maps](https://github.com/Azure/SONiC/pull/844) |
-| 			 |              |               |[EVPN VXLAN  for platforms using P2MP tunnel based L2 forwarding](https://github.com/Azure/SONiC/pull/806) |
-| 			 |              |               |[Handle port config change on fly in xcvrd](https://github.com/Azure/SONiC/pull/839) |
-| 			 |              |               |[Host interface trap counter](https://github.com/Azure/SONiC/pull/858) |
-| 			 |              |               |[L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379) | 
-| 			 |              |               |[New branch creation for Debian11](https://github.com/Azure/sonic-buildimage/pull/8191) |
-| 			 |              |               |[One line command to extract multiple DBs info of a SONiC component - Debug dump utility](https://github.com/Azure/SONiC/pull/789) |
-| 			 |              |               |[Overlay ECMP](https://github.com/Azure/SONiC/pull/861) |
-| 			 |              |               |[Overlay ECMP - BFD offload](https://github.com/Azure/SONiC/pull/880) |
-| 			 |              |               |[PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) | 
-| 			 |              |               |[PINS (P4 Integrated Network Stack)](https://github.com/Azure/SONiC/issues/841) | 
-| 			 |              |               |[Reclaim reserved buffer for unused ports](https://github.com/Azure/SONiC/pull/831) |
-| 			 |              |               |[Routed sub-interface naming convention](https://github.com/Azure/SONiC/pull/833) |
-| 			 |              |               |[SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/pull/706) | 
-| 			 |              |               |[SONiC Generic Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md) |
-| 			 |              |               |[SRv6 support (Cntd)](https://github.com/Azure/SONiC/pull/795) |
-| 			 |              |               |Support for passing IS-IS, LDP and MicroBFD packets to CPU |
-| 			 |              |               |[Upgrade  SONiC init flow](https://github.com/Azure/SONiC/pull/871) |
-| 			 |              |               |VXLAN src port configuration |
-|SONiC.202205| 05/31/2022   |  SAI 1.10.2   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
-| 			 |              |				| NVGRE/GRE |
-| 			 |              |				| Align crmorch with sai_object_type_get_availability| 
-| 			 |              |				| Move Nvidia syncd and pmon to debian11 | 
-| 			 |              |				| Dynamic Policy Based Hashing (edit flow) | 
-| 			 |              |				| counter delay via config_db and not via systemd | 
-| 			 |              |				| Route Flow counters (based on generic counters) | 
-| 			 |              |				| hostcfgd Redesign-split hostcfgd into multiple services | 
-| 			 |              |				| Password Hardening | 
-| 			 |              |				| Queue statistics based on queue configurations and not max | 
-| 			 |              |				| Add system date row to ‘show version’ | 
-| 			 |              |				| Command for showing specific MAC from DB | 
-|			 |				|				| Extend auto tech support for memory threshold |
-|			 |				|				| Add SAI version check to SONiC build system |
-| 			 |              |				| Klish CLI for show-tech support | 
-| 			 |              |				| FRR version update from 7.5 to 8.1 |
-| 			 |              |				| Storm Control (BUM) | 
-|			 |				|				| Migrated PDDF to Bullseye |
-|			 |				|				| Updated PDDF kernel modules in compliance with kernel 5.10 APIs |
-|			 |				|				| Updated PDDF SFP Class with refactored SFP framework |
-|			 |				|				| Added fan_drawer class support in PDDF |
-| 			 |              |				| CMIS Diagnostics | 
-| 			 |              |				| System Ready Enhancements |
-| 			 |              |				| SONiC fanout support  | 
-|			 |				|				| SONIC YANG Support for KDUMP, ACL, MCLAG, BUM Storm Control |
-| 			 |              |				| Sorted next hop ECMP | 
-|			 |				|				| PINS - Batched programming requests for higher throughput |
-| 			 |              |				| Platform support for Edgecore AS4630 |
-| 			 |              |				| Platform support for Edgecore AS7326 |
-| 			 |              |				| Platform support for Edgecore AS7816 |
-| 			 |              |				| Platform support for Edgecore AS5835 |
-| 			 |              |				| Active Active ToRs |
-| 			 |              |				| Symcrypt integration with OpenSSL | 
-| 			 |              |				| 400G DR support |
-|			 |				|				| DSCP/TC remapping for tunnel traffic |
-|            |              |             	| Deterministic interface Link bring-up |
-| 			 |              |				| Docker image on Bulleyes |
 |SONiC.202211| 11/30/2022   |  TBD          | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202211) |
 |			 |				|				|OSFP Transceiver monitoring |
 |			 |				|				|RJ-45 |
@@ -253,6 +45,226 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|Dynamic Load Balancing (DLB) |
 |			 |				|				|Teamd warm-restart |
 |			 |				|				|S3IP sysfs |
+|			 |				|				|				  |
+|SONiC.202205| 05/31/2022   | SAI1.10.2     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
+| 			 |              |				| NVGRE/GRE |
+| 			 |              |				| Align crmorch with sai_object_type_get_availability| 
+| 			 |              |				| Move Nvidia syncd and pmon to debian11 | 
+| 			 |              |				| Dynamic Policy Based Hashing (edit flow) | 
+| 			 |              |				| counter delay via config_db and not via systemd | 
+| 			 |              |				| Route Flow counters (based on generic counters) | 
+| 			 |              |				| hostcfgd Redesign-split hostcfgd into multiple services | 
+| 			 |              |				| Password Hardening | 
+| 			 |              |				| Queue statistics based on queue configurations and not max | 
+| 			 |              |				| Add system date row to ‘show version’ | 
+| 			 |              |				| Command for showing specific MAC from DB | 
+|			 |				|				| Extend auto tech support for memory threshold |
+|			 |				|				| Add SAI version check to SONiC build system |
+| 			 |              |				| Klish CLI for show-tech support | 
+| 			 |              |				| FRR version update from 7.5 to 8.1 |
+| 			 |              |				| Storm Control (BUM) | 
+|			 |				|				| Migrated PDDF to Bullseye |
+|			 |				|				| Updated PDDF kernel modules in compliance with kernel 5.10 APIs |
+|			 |				|				| Updated PDDF SFP Class with refactored SFP framework |
+|			 |				|				| Added fan_drawer class support in PDDF |
+| 			 |              |				| CMIS Diagnostics | 
+| 			 |              |				| System Ready Enhancements |
+| 			 |              |				| SONiC fanout support  | 
+|			 |				|				| SONIC YANG Support for KDUMP, ACL, MCLAG, BUM Storm Control |
+| 			 |              |				| Sorted next hop ECMP | 
+|			 |				|				| PINS - Batched programming requests for higher throughput |
+| 			 |              |				| Platform support for Edgecore AS4630 |
+| 			 |              |				| Platform support for Edgecore AS7326 |
+| 			 |              |				| Platform support for Edgecore AS7816 |
+| 			 |              |				| Platform support for Edgecore AS5835 |
+| 			 |              |				| Active Active ToRs |
+| 			 |              |				| Symcrypt integration with OpenSSL | 
+| 			 |              |				| 400G DR support |
+|			 |				|				| DSCP/TC remapping for tunnel traffic |
+|            |              |             	| Deterministic interface Link bring-up |
+| 			 |              |				| Docker image on Bulleyes |
+|			 |				|				|				  |
+|SONiC.202111| 11/30/2021   |   SAI1.9.1   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
+| 			 |              |               |[ACL orch redesign](https://github.com/Azure/SONiC/pull/857) |
+| 			 |              |               |[App extension CLI generation tool](https://github.com/Azure/SONiC/pull/780) |
+| 			 |              |               |[Automatic tech support and core dump creation](https://github.com/Azure/SONiC/pull/818) |
+| 			 |              |               |[Better route scalability with multiple next-hops](https://github.com/Azure/SONiC/pull/712) | 
+| 			 |              |               |[Class-Based Forwarding](https://github.com/Azure/SONiC/pull/796) |
+| 			 |              |               |[CLI level authorization](https://github.com/Azure/SONiC/pull/813) |
+| 			 |              |               |[DHCP support IPv6](https://github.com/Azure/SONiC/pull/787) |
+| 			 |              |               |[Dynamic Policy Based Hashing](https://github.com/Azure/SONiC/pull/773) |
+| 			 |              |               |[Dynamic port breakout](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md) |
+| 			 |              |               |[EXP to TC QoS maps](https://github.com/Azure/SONiC/pull/844) |
+| 			 |              |               |[EVPN VXLAN  for platforms using P2MP tunnel based L2 forwarding](https://github.com/Azure/SONiC/pull/806) |
+| 			 |              |               |[Handle port config change on fly in xcvrd](https://github.com/Azure/SONiC/pull/839) |
+| 			 |              |               |[Host interface trap counter](https://github.com/Azure/SONiC/pull/858) |
+| 			 |              |               |[L2 functional and performance enhancements](https://github.com/Azure/SONiC/pull/379) | 
+| 			 |              |               |[New branch creation for Debian11](https://github.com/Azure/sonic-buildimage/pull/8191) |
+| 			 |              |               |[One line command to extract multiple DBs info of a SONiC component - Debug dump utility](https://github.com/Azure/SONiC/pull/789) |
+| 			 |              |               |[Overlay ECMP](https://github.com/Azure/SONiC/pull/861) |
+| 			 |              |               |[Overlay ECMP - BFD offload](https://github.com/Azure/SONiC/pull/880) |
+| 			 |              |               |[PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) | 
+| 			 |              |               |[PINS (P4 Integrated Network Stack)](https://github.com/Azure/SONiC/issues/841) | 
+| 			 |              |               |[Reclaim reserved buffer for unused ports](https://github.com/Azure/SONiC/pull/831) |
+| 			 |              |               |[Routed sub-interface naming convention](https://github.com/Azure/SONiC/pull/833) |
+| 			 |              |               |[SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/pull/706) | 
+| 			 |              |               |[SONiC Generic Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md) |
+| 			 |              |               |[SRv6 support (Cntd)](https://github.com/Azure/SONiC/pull/795) |
+| 			 |              |               |Support for passing IS-IS, LDP and MicroBFD packets to CPU |
+| 			 |              |               |[Upgrade  SONiC init flow](https://github.com/Azure/SONiC/pull/871) |
+| 			 |              |               |VXLAN src port configuration |
+|			 |				|				|				  |
+|SONiC.202106| 06/30/2021   |    SAI1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202106_Release_Notes.md) |  |
+| 			 |              |               |  Add FRR running configuration to tech support |
+| 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
+| 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
+| 			 |              |               | [Enable/Disable auto negotiation and speed setting with number of lanes](https://github.com/Azure/SONiC/blob/9b58ef06ab49b489e3aed287659100ce7be8c76a/doc/port_auto_neg/port-auto-negotiation-design.md#cli-enhancements)| 
+| 			 |              |               |  Error handling (swss) | 
+| 			 |              |               | [Inband mgmt VRF](https://github.com/venkatmahalingam/SONiC/blob/7781c097a92d9fbac3fc2fe2f8c6ce175839f473/doc/vrf/SONiC_in_band_mgmt_via_mgmt_Vrf_HLD.md) |
+| 			 |              |               | [IPv6 Link Local and BGP Unnumbered](https://github.com/Azure/SONiC/pull/625) |
+| 			 |              |               | [MC-LAG (L2)](https://github.com/Azure/SONiC/pull/596) |
+| 			 |              |               | [PCIe Monitoring](https://github.com/Azure/SONiC/pull/634) |
+| 			 |              |               | [PDK - Platform Development Environment](https://github.com/Azure/SONiC/blob/master/doc/platform/pde.md) | 
+| 			 |              |               | [RADIUS AAA](https://github.com/Azure/SONiC/pull/500) | 
+| 			 |              |               | [SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/blob/364fcae0438ed583270b56319dcfcb91e20b918a/doc/mpls/MPLS_hld.md) |
+| 			 |              |               | Telemetry for Multi-ASIC |
+| 			 |              |               | [TPID config support](https://github.com/Azure/SONiC/pull/681) |
+| 			 |              |               | [Enhanced xcrvd SFP error flow HLD](https://github.com/Azure/SONiC/pull/586) |
+| 			 |              |               | [Entity sensor MIB extension](https://github.com/Azure/SONiC/pull/766)  |
+|			 |				|				|				  |
+|SONiC.202012| 12/31/2020   |    SAI1.7.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202012_Release_Notes.md) |
+|            |              |               | [Consistent ECMP support (fine grain ECMP)](https://github.com/anish-n/SONiC/blob/e5cdb3d9337026a98d6be5d558126926a4e959e4/doc/ecmp/fine_grained_next_hop_hld.md) |
+|            |              |               | Console Support for SONiC (Hardware)|
+|            |              |               | Console Support for SONiC (SSH forwarding)|
+|            |              |               | Container warm restart (BGP/TeamD/SWSS/SyncD) |
+|            |              |               | [CoPP Config/Management](https://github.com/Azure/SONiC/blob/262e2581c3360e971c370e347c608d081d7e1c49/doc/copp/CoPP%20Config%20and%20Management.md) |
+|            |              |               | [Distributed forwarding in a VOQ architecture HLD](https://github.com/Azure/SONiC/blob/e607a9f3e8e0cc77687acf7913b559210804cc65/doc/chassis/system-ports.md) |
+|            |              |               | [Dynamic headroom calculation](https://github.com/Azure/SONiC/blob/415f19931bccd900ac528b100aafffa6000e82e9/doc/qos/dynamically-headroom-calculation.md)               |
+|            |              |               | [Enable synchornous SAI APIs (error handling)](https://github.com/shi-su/SONiC/blob/61762c8e709ead5f8ee7df83facea6ceee9de6f5/doc/synchronous-mode/synchronous-mode-cfg.md)|
+|            |              |               | [EVPN/VXLAN](https://github.com/Azure/SONiC/blob/7fbda34ee3315960c164a0c202f39c2ec515cfc3/doc/vxlan/EVPN/EVPN_VXLAN_HLD.md) |
+|            |              |               | [FRR BGP NBI](https://github.com/Azure/SONiC/blob/48e9012c548528b6528745bda9d75b4164e785eb/doc/mgmt/SONiC_Design_Doc_Unified_FRR_Mgmt_Interface.md) |
+|            |              |               | [Gearbox](https://github.com/Azure/SONiC/blob/master/doc/gearbox/gearbox_mgr_design.md) |
+|            |              |               | [Kubernetes (docker to be controlled by Kubernetes)](https://github.com/renukamanavalan/SONiC/blob/kube_systemd/doc/kubernetes/Kubernetes-support.md) |
+|            |              |               | Management Framework (Phase 2) |
+|            |              |               | Merge common lib for C++ and python (SWSS common lib)  |
+|            |              |               | Move from Python2->python3 |
+|            |              |               | [Multi-ASIC](https://github.com/Azure/SONiC/blob/ebe4f4b695af5d2dbd23756d3cff03aef0a0c880/doc/multi_asic/SONiC_multi_asic_hld.md) |
+|            |              |               | Multi-DB enhancement-Part 2 |
+|            |              |               | ONIE FW tools CPLD, BIOS, SSD, Firmware upgrade [Uniform Tool] |
+|            |              |               | [PDDF advance to SONiC Platform 2.0, BMC](https://github.com/Azure/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
+|            |              |               | [SONiC entity MIB extensions](https://github.com/Azure/SONiC/blob/0e53548a8f1023d1be2a1dffd62737c7a1b18a2e/doc/snmp/extension-to-physical-entity-mib.md) |
+|            |              |               | [Support hardware reboot/reload reason (Streaming Telemetry)](https://github.com/sujinmkang/SONiC/blob/6ed19e88c6f7aac74640d3d343210d840af70a23/doc/system-telemetry/reboot-cause.md)|
+|            |              |               | [System health and system LED](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md) |
+|			 |				|				|				  |
+|SONiC.202006| 06/30/2020   |    SAI1.6.3   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202006), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202006_Release_Notes.md) |
+|            |              |               | Build Improvements |
+|            |              |               | Bulk API for route |
+|            |              |               | [D-Bus to Host Communications](https://github.com/Azure/SONiC/pull/541/files#diff-0fe927c97d0445fd919a2316bd0c5aa7) |
+|            |              |               | Debian 10 upgrade, base image,driver |
+|            |              |               | [Dynamic port break](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md) |
+|            |              |               | [Egress shaping (port, queue)](https://github.com/Azure/SONiC/pull/535) |
+|            |              |               | [FW utils extension: SSD upgrade](https://github.com/Azure/SONiC/blob/master/doc/fwutil/fwutil.md) |
+|            |              |               | Getting docker ready for Debian 10 |
+|            |              |               | Platform APIs move to new APIs * - Continuation |
+|            |              |               | [Port Mirroring](https://github.com/Azure/SONiC/pull/580) |
+|            |              |               | Porting mVRF support to Debian 10  |
+|            |              |               | [Proxy ARP](https://github.com/Azure/SONiC/pull/579/files#diff-27f0a7d1396a80ae9bb361e779f14e8c) |
+|            |              |               | Pytest 100% moved from ansible to Pytest |
+|            |              |               | SPytest |
+|            |              |               | [Thermal control](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md) |
+|			 |				|				|				  |
+|SONiC.201911| 10/30/2019   |   1.5         |  [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-201911) &nbsp;&nbsp; &nbsp;&nbsp; [Release Notes](https://github.com/Azure/SONiC/blob/master/doc/SONiC_201911_Release_Notes.md)  |
+|            |              |               | [ZTP - design review in progress](https://github.com/Azure/SONiC/blob/master/doc/ztp/ztp.md)      |
+|            |              |               | [Mgmt VRF](https://github.com/Azure/sonic-utilities/pull/463/commits/d6d14929ef1f1d27f92e4bb5db30fba8b39dcfd4)      |
+|            |              |               | [sFlow](https://github.com/Azure/SONiC/pull/389)      |
+|            |              |               | [L3 perf enhancement](https://github.com/Azure/SONiC/pull/399) |
+|            |              |               | [VRF](https://github.com/Azure/SONiC/blob/master/doc/vrf/sonic-vrf-hld.md) |
+|            |              |               | Platform test                                                |
+|            |              |               | [SSD diagnostic<br/>tolling](https://github.com/Azure/SONiC/pull/378) |
+|            |              |               | [Management<br/>Framework](https://github.com/Azure/SONiC/pull/436) |
+|            |              |               | [Multi-DB optimization-Part 1](https://github.com/Azure/SONiC/blob/master/doc/database/multi_database_instances.md) |
+|            |              |               | [Sub-port support](https://github.com/Azure/SONiC/pull/420)  |
+|            |              |               | [Build time<br/>improvements](https://github.com/Azure/SONiC/pull/419) |
+|            |              |               | [Egress mirroring and<br/>ACL action support check via SAI](https://github.com/Azure/SONiC/pull/411) |
+|            |              |               | [Configurable<br/>drop counters](https://github.com/Azure/SONiC/pull/434) |
+|            |              |               | [Log analyzer to pytest](https://github.com/Azure/SONiC/pull/421) |
+|            |              |               | [HW resource monitor](https://github.com/Azure/SONiC/pull/439) |
+|            |              |               | [NAT](https://github.com/Azure/SONiC/pull/390) |
+|            |              |               | ONIE FW tools - bios & cpld|
+|			 |		        |			    |				  |
+|SONiC.201904| 04/30/2019   |   1.4         | [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC%20201904%20Release%20Notes.md )                                  |
+|            |              |               | FRR as default routing stack      |
+|            |              |               | Upgrade each docker to stretch version   |
+|            |              |               | Upgrade docker engine to 18.09    |
+|            |              |               | [Everflow V2 - IPV4/IPv6 Portion 2.0](https://github.com/Azure/SONiC/blob/bb4f4a3a85935a38ec7f9625ef62cbe58c0998b4/doc/SONiC_EVERFLOW_IPv6.pdf)              |
+|            |              |               | [Egress ACL bug fix and ACL CLI enhancement](https://github.com/Azure/SONiC/blob/dfa7e58292deb4d7b10d1e0ca73f296cd206e9d2/doc/acl/egress-acl-bug-fix-description.md)|
+|            |              |               | [L3 RIF counter support](https://github.com/Azure/SONiC/pull/310 ) |
+|            |              |               | [PMon Refactoring](https://github.com/Azure/SONiC/tree/master/doc/pmon)|
+|            |              |               | BGP-EVPN support(type 5), (related HLD [Fpmsyncd](https://github.com/Azure/SONiC/pull/375),[Vxlanmgr](https://github.com/Azure/SONiC/pull/369),[template](https://github.com/Azure/sonic-buildimage/pull/2838/files))  |
+|            |              |               | [Transceiver parameter tuning](https://github.com/Azure/SONiC/pull/328/files) PR pending on CR sign off|
+| 			 |              |               |                 |
+|SONiC.201811| 11/30/18     | 1.3           | [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC%20201811%20Release%20Note.pdf)                                   |
+|            |              |               | [Debian Kernel Upgrade to 4.9](https://github.com/Azure/SONiC/wiki/Upgrading-SONiC-kernel-to-3.16.0‐5-or-later-versions)       |
+|            |              |               | [Warm Reboot](https://github.com/Azure/SONiC/pull/187) |
+|            |              |               | [Incremental Config (IP, LAG, Port shut/unshut)](https://github.com/Azure/SONiC/blob/7ae7106fd3106cfc9a6a60a81d3b8f5ebd9ebab5/doc/Incremental%20IP%20LAG%20Update.md)|
+|            |              |               | [Asymmetric PFC](https://github.com/Azure/SONiC/wiki/Asymmetric-PFC-High-Level-Design)|
+|            |              |               | [PFC Watermark](https://github.com/Azure/SONiC/blob/master/doc/watermarks_HLD.md) |
+|            |              |               | [Routing Stack Graceful Restart](https://github.com/Azure/SONiC/blob/dcac72377f23521a394694214678ea4450f6f70a/doc/routing-warm-reboot/Routing_Warm_Reboot.md)|
+|            |              |               | [Basic VRF and L3 VXLAN](https://github.com/Azure/SONiC/blob/master/doc/vxlan/Vxlan_hld.md)             |
+| 			 |              |               |                 |
+|SONiC.201807| 07/30/18     | 1.3           |                 |
+|            |              |               | [gRPC](https://github.com/Azure/SONiC/pull/207)|
+|            |              |               | [Dtel support](https://github.com/Azure/SONiC/pull/182)|
+|            |              |               | SONiC Architecture and User Manual (Documentation)| 
+|            |              |               | [Sensor transceiver monitoring](https://github.com/Azure/SONiC/pull/202)|
+|            |              |               |LLDP extended MIB: lldpremtable, lldplocporttable, lldpremmanaddrtable, lldplocmanaddrtable, lldplocporttable, lldpLocalSystemData|
+| 			 |              |               |                 |
+|SONiC.20180 | 03/15/18     | 1.2           |                                    |
+|            |              |               | [Critical Resource Monitoring](https://github.com/Azure/SONiC/wiki/Critical-Resource-Monitoring-High-Level-Design)       |
+|            |              |               | MAC Aging                          |
+|            |              |               | [IPv6 ACL](https://github.com/Azure/SONiC/blob/gh-pages/doc/ACL-enhancements-on-SONIC.docx) |
+|            |              |               | [BGP/Neighbor-down fib-accelerate](https://github.com/Azure/SONiC/blob/gh-pages/doc/sonic-ecmp-acceleration.docx)   |
+|            |              |               | [PFC WD](https://github.com/Azure/SONiC/wiki/PFC-Watchdog-Design)                             |
+| 			 |              |               |                 |
+|SONiC.201712| 12/15/2017   | 1.0           | Fast Reload                        |
+|            |              |               | SONiC Support SAI 1.0              |
+|            |              |               | TACACS+                            |
+|            |              |               | LACP Fallback                      |
+|            |              |               | MTU Setting                        |
+|            |              |               | Vlan Trunk                         |
+|            |              |               | Static Port breakout<sup>1<sup>    |
+|            |              |               | Dynamic ACL Upgrade                |
+|            |              |               | SWSS Unit Test Framework           |
+|            |              |               | CobfigDB framework                 |
+| 			 |              |               |                 |
+|SONiC.201709| 9/15/2017    | 0.9.4         | VLAN                               |
+|            |              |               | ACL permit/deny                    |
+|            |              |               | IPv6                               |
+|            |              |               | Tunnel Decap                       |
+|            |              |               | Mirroring                          |
+|            |              |               | Post Speed Setting                 |
+|            |              |               | BGP Graceful restart helper        |
+|            |              |               | BGP MP                             |
+| 			 |              |               |                 |
+|SONiC.201705| 5/15/2017    | 0.9.4         | BGP                                |
+|            |              |               | ECMP                               |
+|            |              |               | LAG                                |
+|            |              |               | LLDP                               |
+|            |              |               | QoS - ECN                          |
+|            |              |               | QoS - RDMA                         |
+|            |              |               | Priority Flow Control              |
+|            |              |               | WRED                               |
+|            |              |               | COS                                |
+|            |              |               | SNMP                               |
+|            |              |               | Syslog                             |
+|            |              |               | Sysdump                            |
+|            |              |               | NTP                                |
+|            |              |               | COPP                               |
+|            |              |               | DHCP Relay Agent                   |
+|            |              |               | SONiC to SONiC upgrade             |
+|            |              |               | Multiple Images support            |
+|            |              |               | One Image                          |
+| 			 |              |               |                 |
 | Backlog    |              |               |                 |
 |          	 |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
