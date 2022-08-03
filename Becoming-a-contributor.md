@@ -17,7 +17,7 @@
 # Legal
 We welcome everyone to contribute to SONiC project. A Contribution License Agreement(CLA) is required before you making a contribution to the open source project. 
 
-Please follow the process and sign the CLA [here](https://cla.microsoft.com). Thanks for your support.
+Please follow the process and sign the CLA [here](https://docs.linuxfoundation.org/lfx/easycla). Thanks for your support.
 
 
 # How to Contribute
