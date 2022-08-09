@@ -47,44 +47,39 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|S3IP sysfs |
 |			 |				|				|				  |
 |SONiC.202205| 05/31/2022   | SAI1.10.2     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
-| 			 |              |				| NVGRE/GRE |
-| 			 |              |				| Align crmorch with sai_object_type_get_availability| 
-| 			 |              |				| Move Nvidia syncd and pmon to debian11 | 
-| 			 |              |				| Dynamic Policy Based Hashing (edit flow) | 
-| 			 |              |				| counter delay via config_db and not via systemd | 
-| 			 |              |				| Route Flow counters (based on generic counters) | 
-| 			 |              |				| hostcfgd Redesign-split hostcfgd into multiple services | 
-| 			 |              |				| Password Hardening | 
-| 			 |              |				| Queue statistics based on queue configurations and not max | 
-| 			 |              |				| Add system date row to ‘show version’ | 
-| 			 |              |				| Command for showing specific MAC from DB | 
-|			 |				|				| Extend auto tech support for memory threshold |
-|			 |				|				| Add SAI version check to SONiC build system |
-| 			 |              |				| Klish CLI for show-tech support | 
-| 			 |              |				| FRR version update from 7.5 to 8.1 |
-| 			 |              |				| Storm Control (BUM) | 
-|			 |				|				| Migrated PDDF to Bullseye |
-|			 |				|				| Updated PDDF kernel modules in compliance with kernel 5.10 APIs |
-|			 |				|				| Updated PDDF SFP Class with refactored SFP framework |
-|			 |				|				| Added fan_drawer class support in PDDF |
-| 			 |              |				| CMIS Diagnostics | 
-| 			 |              |				| System Ready Enhancements |
-| 			 |              |				| SONiC fanout support  | 
-|			 |				|				| SONIC YANG Support for KDUMP, ACL, MCLAG, BUM Storm Control |
-| 			 |              |				| Sorted next hop ECMP | 
-|			 |				|				| PINS - Batched programming requests for higher throughput |
-| 			 |              |				| Platform support for Edgecore AS4630 |
-| 			 |              |				| Platform support for Edgecore AS7326 |
-| 			 |              |				| Platform support for Edgecore AS7816 |
-| 			 |              |				| Platform support for Edgecore AS5835 |
-| 			 |              |				| Active Active ToRs |
-| 			 |              |				| Symcrypt integration with OpenSSL | 
-| 			 |              |				| 400G DR support |
-|			 |				|				| DSCP/TC remapping for tunnel traffic |
-|            |              |             	| Deterministic interface Link bring-up |
-| 			 |              |				| Docker image on Bulleyes |
+|			 |				|               |[Active Active ToRs](https://github.com/sonic-net/SONiC/blob/master/doc/dualtor/active_active_hld.md) |
+|			 |				|               |Add SAI version check to SONiC build system |
+|			 |				|               |Add system date row to ‘show version’ |
+ |			 |				|               |Added fan_drawer class support in PDDF |
+|			 |				|               |Align crmorch with sai_object_type_get_availability  |
+|			 |				|               |[CMIS Diagnostics](https://github.com/sonic-net/SONiC/blob/d1633130fa192d99eaa9cc32d9eb6087f45e64e1/doc/sfp-cmis/cmis.md)  |
+|			 |				|               |Command for showing specific MAC from DB  |
+|			 |				|               |[counter delay via config_db and not via systemd](https://github.com/Azure/SONiC/blob/1e5a5cdc2cd16142801b80d8cbb02eec38440fb6/doc/counters_enabling_redesign.md)  |
+|			 |				|               |[Deterministic interface Link bring-up](https://github.com/sonic-net/SONiC/blob/323b161349a0c0d6d2319d66026f38536c266990/doc/sfp-cmis/Interface-Link-bring-up-sequence.md) |
+|			 |				|               |[DSCP/TC remapping for tunnel traffic](https://github.com/sonic-net/SONiC/blob/master/doc/qos/tunnel_dscp_remapping.md)  |
+|			 |				|               |[Dynamic Policy Based Hashing (edit flow)](https://github.com/sonic-net/SONiC/blob/master/doc/pbh/pbh-design.md)  |
+|			 |				|               |[Extend auto tech support for memory threshold](https://github.com/sonic-net/SONiC/blob/master/doc/auto_techsupport_and_coredump_mgmt.md) |
+|			 |				|               |FRR version update from 7.5 to 8.2  |
+|			 |				|               |hostcfgd Redesign-split hostcfgd into multiple services  |
+|			 |				|               |[Klish CLI for show-tech support](https://github.com/sonic-net/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md)  |
+|			 |				|               |Migrated PDDF to Bullseye |
+|			 |				|               |Move Nvidia syncd and pmon to Debian11- "Bullseye"  |
+|			 |				|               |[NVGRE/GRE](https://github.com/sonic-net/SONiC/blob/master/doc/nvgre_tunnel/nvgre_tunnel.md)  |
+|			 |				|               |[Password Hardening](https://github.com/sonic-net/SONiC/blob/master/doc/passw_hardening/hld_password_hardening.md) |
+|			 |				|               |[PINS - Batched programming requests for higher throughput](https://github.com/sonic-net/SONiC/blob/5a5922499b388acafa85dd3c9a64520514e01946/doc/pins/batch_requests_api_hld.md)  |
+|			 |				|               |Platform support for Edgecore AS4630/AS7326/AS7816/AS5835  |
+|			 |				|               |Queue statistics based on queue configurations and not max  |
+|			 |				|               |[Route Flow counters (based on generic counters)](https://github.com/sonic-net/SONiC/blob/master/doc/flow_counters/routes_flow_counters.md)  |
+|			 |				|               |[SONiC Generic Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md)  |
+|			 |				|               |SONIC YANG Support for KDUMP, ACL, MCLAG, BUM Storm Control  |
+|			 |				|               |[Sorted next hop ECMP](https://github.com/sonic-net/SONiC/blob/master/doc/bum_storm_control/bum_storm_control_hld.md)  |
+|			 |				|               |[Storm Control (BUM)](https://github.com/sonic-net/SONiC/blob/453ca2acb11ef551cd7b859705f7bf6234ad9b5f/doc/bum_storm_control/bum_storm_control_hld.md) |
+|			 |				|               |[Symcrypt integration with OpenSSL](https://github.com/sonic-net/SONiC/blob/master/doc/fips/SONiC-OpenSSL-FIPS-140-3.md) |
+|			 |				|               |[System Ready Enhancements](https://github.com/sonic-net/SONiC/blob/master/doc/system_health_monitoring/system-ready-HLD.md)  |
+|			 |				|               |Updated PDDF kernel modules in compliance with kernel 5.10 APIs  |
+|			 |				|               |Updated PDDF SFP Class with refactored SFP framework |
 |			 |				|				|				  |
-|SONiC.202111| 11/30/2021   |   SAI1.9.1   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
+|SONiC.202111| 11/30/2021   |   SAI1.9.1    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202111) |
 | 			 |              |               |[ACL orch redesign](https://github.com/Azure/SONiC/pull/857) |
 | 			 |              |               |[App extension CLI generation tool](https://github.com/Azure/SONiC/pull/780) |
 | 			 |              |               |[Automatic tech support and core dump creation](https://github.com/Azure/SONiC/pull/818) |
@@ -266,6 +261,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |            |              |               | One Image                          |
 | 			 |              |               |                 |
 | Backlog    |              |               |                 |
+| 			 |              |				| 400G DR support |
 |          	 |              |               | [AAA improvement ](https://github.com/Azure/SONiC/blob/a46aa68b3a3ca57fea28c3d139fcef437e0cf0e6/doc/aaa/AAA20Improvements/AAA%20Improvements.md) |
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
 | 			 |              |               | ACL UDF |
@@ -286,6 +282,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Distributed VOQ architecture HLD](https://github.com/Azure/SONiC/blob/a9b221e3252e5ef3a45d18f615c23d3794f39a5b/doc/voq/voq_hld.md)
 | 			 |              |               | Deprecating Python2 platform daemons |
 | 			 |              |               | DHCP relay IPv6 support |
+| 			 |              |				| Docker image on Bulleyes |
 | 			 |              |               | DPB Reconcile |
 | 			 |              |               | Dynamic CoPP reconcile | 
 | 			 |              |               | Enabling IS-IS in the dataplane |
