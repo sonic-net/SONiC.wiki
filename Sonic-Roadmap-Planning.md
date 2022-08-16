@@ -50,7 +50,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|               |[Active Active ToRs](https://github.com/sonic-net/SONiC/blob/master/doc/dualtor/active_active_hld.md) |
 |			 |				|               |Add SAI version check to SONiC build system |
 |			 |				|               |Add system date row to ‘show version’ |
- |			 |				|               |Added fan_drawer class support in PDDF |
+|			 |				|               |Added fan_drawer class support in PDDF |
 |			 |				|               |Align crmorch with sai_object_type_get_availability  |
 |			 |				|               |[CMIS Diagnostics](https://github.com/sonic-net/SONiC/blob/d1633130fa192d99eaa9cc32d9eb6087f45e64e1/doc/sfp-cmis/cmis.md)  |
 |			 |				|               |Command for showing specific MAC from DB  |
@@ -70,7 +70,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|               |Platform support for Edgecore AS4630/AS7326/AS7816/AS5835  |
 |			 |				|               |Queue statistics based on queue configurations and not max  |
 |			 |				|               |[Route Flow counters (based on generic counters)](https://github.com/sonic-net/SONiC/blob/master/doc/flow_counters/routes_flow_counters.md)  |
-|			 |				|               |[SONiC Generic Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md)  |
+|			 |				|               |[SONiC Generic Configuration Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md) - Full Support |
 |			 |				|               |SONIC YANG Support for KDUMP, ACL, MCLAG, BUM Storm Control  |
 |			 |				|               |[Sorted next hop ECMP](https://github.com/sonic-net/SONiC/blob/master/doc/bum_storm_control/bum_storm_control_hld.md)  |
 |			 |				|               |[Storm Control (BUM)](https://github.com/sonic-net/SONiC/blob/453ca2acb11ef551cd7b859705f7bf6234ad9b5f/doc/bum_storm_control/bum_storm_control_hld.md) |
@@ -103,7 +103,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               |[Reclaim reserved buffer for unused ports](https://github.com/Azure/SONiC/pull/831) |
 | 			 |              |               |[Routed sub-interface naming convention](https://github.com/Azure/SONiC/pull/833) |
 | 			 |              |               |[SONiC for MPLS Dataplane](https://github.com/Azure/SONiC/pull/706) | 
-| 			 |              |               |[SONiC Generic Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md) |
+|			 |				|               |[SONiC Generic Configuration Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md) - Preliminary Support |
 | 			 |              |               |[SRv6 support (Cntd)](https://github.com/Azure/SONiC/pull/795) |
 | 			 |              |               |Support for passing IS-IS, LDP and MicroBFD packets to CPU |
 | 			 |              |               |[Upgrade  SONiC init flow](https://github.com/Azure/SONiC/pull/871) |
