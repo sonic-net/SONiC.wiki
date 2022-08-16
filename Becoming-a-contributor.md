@@ -130,7 +130,7 @@ The above MD file format updation will be reflected in HLD PR page as shown belo
 
 
 ## How to file an Issue ?
-1. Issues should be filed under https://github.com/Azure/sonic-buildimage/issues;
+1. Issues should be filed under https://github.com/sonic-net/sonic-buildimage/issues;
 2. Please fill the template as 
     - Description
     - Steps to reproduce the issue:
@@ -143,8 +143,8 @@ The above MD file format updation will be reflected in HLD PR page as shown belo
 
 ## Design Spec
 1. Create the file as MD (markdown) format;
-2. Send as a pull request to https://github.com/Azure/SONiC/pulls;
+2. Send as a pull request to https://github.com/sonic-net/SONiC/pulls;
 3. Go through community design review;
-4. Once approved, the doc will be merged to https://github.com/Azure/SONiC repo;
+4. Once approved, the doc will be merged to https://github.com/sonic-net/SONiC repo;
 5. The doc will be published on SONiC WiKi;
 
