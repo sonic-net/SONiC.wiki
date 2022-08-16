@@ -55,9 +55,9 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 
 ### Design
 1. Create the file as MD (markdown) format;
-2. Send as a pull request to https://github.com/Azure/SONiC/pulls;
+2. Send as a pull request to https://github.com/sonic-net/SONiC/pulls;
 3. Go through community design review;
-4. Once approved, the doc will be merged to https://github.com/Azure/SONiC repo;
+4. Once approved, the doc will be merged to https://github.com/sonic-net/SONiC repo;
 5. The doc will be published on SONiC WiKi;
 
 ###  Code
@@ -67,7 +67,7 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 4. Members should inform the community if a new repository is created the feature.
 5. Code has to be in file format such as python, C/C++, ruby, etc.,
 6. Go through community for code review.
-7. Once approved, the code will be merged to https://github.com/Azure/SONiC repo.
+7. Once approved, the code will be merged to https://github.com/sonic-net/SONiC repo.
 
 Repositories  
 Members should pull a separate private branch from the master branch in an appropriate repository. There are various code repository available such as sonic-buildimage, sonic-utilities, sonic-swss, sonic-build-system etc. Members should ensure that the owned feature is updated in  the right repository to add the development code and its corresponding HLD document.
@@ -83,7 +83,7 @@ Members should pull a separate private branch from the master branch in an appro
 
 ## Pull Request Process
 Find below the steps to raise a Pull Request for the HLD document as well as for the development Code.
-1. Fork the repository in which you want to make the changes. For example, if you want to make changes in sonic-buildimage, go to https://github.com/Azure/sonic-buildimage and click "Fork". If you have already forked that repository, you can either rebase your forked repository (to sync it to the latest repo), or, you can delete your forked repository and fork afresh.
+1. Fork the repository in which you want to make the changes. For example, if you want to make changes in sonic-buildimage, go to https://github.com/sonic-net/sonic-buildimage and click "Fork". If you have already forked that repository, you can either rebase your forked repository (to sync it to the latest repo), or, you can delete your forked repository and fork afresh.
 2. Clone your forked repository and go to the base directory
    Example: https://github.com/Your_Username/sonic-buildimage.git
             cd sonic-buildimage
@@ -103,7 +103,7 @@ Find below the steps to raise a Pull Request for the HLD document as well as for
 12. Follow-up with community for review. Address review comments and follow-up with repository owners for merging the pull request.
 13. Use HLD PR to track all the related code PRs, example - [PR#806](https://github.com/Azure/SONiC/pull/806)
 
-The below example [PR#806](https://github.com/Azure/SONiC/pull/806) defines the md format followed in updating the HLD PR's within the code PRs.
+The below example [PR#806](https://github.com/sonic/SONiC/pull/806) defines the md format followed in updating the HLD PR's within the code PRs.
 
 ```
 MD file format to be followed in HLD PR for updating the Code PR's :
