@@ -50,6 +50,12 @@ Partners are welcome to set up booths at the OCP summits with their platforms ru
 ### Documentation
 Members are welcome to review the existing documents in SONiC and also help in enhancing the existing technical documents like Config guide, CLI  guide, Wiki pages, etc., 
 Members are welcome to capture the SONiC deployment scenarios as well as the use cases in a document and add it to the SONiC Wiki library.
+1. High level design documents https://github.com/sonic-net/SONiC/tree/master/doc
+2. Test plans  https://github.com/sonic-net/sonic-mgmt/tree/master/docs 
+3. SONiC release notes https://github.com/sonic-net/SONiC/tree/master/doc
+4. SONiC command reference https://github.com/sonic-net/sonic-utilities/blob/master/doc/
+5. SONiC yang model https://github.com/sonic-net/sonic-buildimage/tree/master/src/sonic-yang-models/yang-models
+ 
 
 ## Development Process
 
