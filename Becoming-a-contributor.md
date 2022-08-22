@@ -53,7 +53,7 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 1. High level design documents https://github.com/sonic-net/SONiC/tree/master/doc
 2. Test plans  https://github.com/sonic-net/sonic-mgmt/tree/master/docs 
 3. SONiC release notes https://github.com/sonic-net/SONiC/tree/master/doc
-4. SONiC command reference https://github.com/sonic-net/sonic-utilities/blob/master/doc/
+4. SONiC command reference https://github.com/sonic-net/sonic-utilities/blob/master/doc/Command-Reference.md
 5. SONiC yang model https://github.com/sonic-net/sonic-buildimage/tree/master/src/sonic-yang-models/yang-models
  
 
