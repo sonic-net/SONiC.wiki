@@ -108,7 +108,7 @@ Find below the steps to raise a Pull Request for the HLD document as well as for
 11. Ensure to add label/tag for the feature raised. example - [PR#2174](https://github.com/sonic-net/sonic-utilities/pull/2174) where, Generic Config and Update feature has been labelled as GCU.
 12. Provide all details in the pull request and raise it.
 13. Follow-up with community for review. Address review comments and follow-up with repository owners for merging the pull request.
-14. Use HLD PR to track all the related code PRs, if no HLD PR, please create a dedicated tracking PR to track the code PRs. Example - [PR#806](https://github.com/Azure/SONiC/pull/806)
+14. Use HLD PR to track all the related code PRs, if no HLD PR, please create a dedicated tracking PR to track the code PRs. Example - [PR#806](https://github.com/Azure/SONiC/pull/806). Please note: if your feature has new CLI or update existing CLIs, please make sure to update the https://github.com/sonic-net/sonic-utilities/blob/master/doc/Command-Reference.md
 
 The below example [PR#806](https://github.com/sonic-net/SONiC/pull/806) defines the md format followed in updating the HLD PR's within the code PRs.
 
