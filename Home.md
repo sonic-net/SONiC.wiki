@@ -36,6 +36,7 @@ Report issues [**here**](https://github.com/sonic-net/SONiC/issues) and provide 
 
 ### Presentations
  * [Weekly Community Meetings](https://github.com/sonic-net/SONiC/wiki/Community-Meetings)
+ * [OCP Summit 2021 SONiC Presentation (YouTube)](https://www.youtube.com/watch?v=t54Tqf13UFs)
  * [OCP 2020 SONiC/SAI Workshop](https://www.opencompute.org/events/past-events)
  * [OCP 2020 Virtual Summit](https://github.com/sonic-net/SONiC/wiki/OCP-2020-Virtual-Summit-SONiC-SAI-Decks-and-Demos)
  * [SONiC/SAI pre-Summit Workshop and Hackathon 2019](https://github.com/sonic-net/SONiC/wiki/SONiC-Pre-Summit-Workshop-and-Hackathon-2019)
