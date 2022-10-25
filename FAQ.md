@@ -96,3 +96,7 @@ Microsoft has no plans to sell SONiC to customers or provide any network enginee
 ### Q. How can I contribute to SONiC? 
 
 **A**. SONiC welcome collaboration with the community in many different capacities.  Please check the contributor's guide for details: https://github.com/Azure/SONiC/wiki
+
+### Q. How can I rerun a build for my PR? 
+
+**A**. In your PR, add "/azpw run Azure.sonic-buildimage" as comments, it will trigger a new build.
