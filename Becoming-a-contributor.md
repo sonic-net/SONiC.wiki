@@ -54,8 +54,9 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 2. Test plans  https://github.com/sonic-net/sonic-mgmt/tree/master/docs 
 3. SONiC release notes https://github.com/sonic-net/SONiC/tree/master/doc
 4. SONiC command reference https://github.com/sonic-net/sonic-utilities/blob/master/doc/Command-Reference.md
-5. SONiC yang model https://github.com/sonic-net/sonic-buildimage/tree/master/src/sonic-yang-models/yang-models
-6. Technical Charter https://github.com/sonic-net/SONiC/blob/master/SONiC%20Foundation%20Technical%20Charter.pdf
+5. SONiC YANG models https://github.com/sonic-net/sonic-buildimage/tree/master/src/sonic-yang-models/yang-models
+6. SONiC YANG model guidelines https://github.com/sonic-net/SONiC/blob/master/doc/mgmt/SONiC_YANG_Model_Guidelines.md
+7. Technical Charter https://github.com/sonic-net/SONiC/blob/master/SONiC%20Foundation%20Technical%20Charter.pdf
  
 
 ## Development Process
