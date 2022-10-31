@@ -49,5 +49,5 @@ Report issues [**here**](https://github.com/sonic-net/SONiC/issues) and provide 
  
 ### Join Us
 
-* Join the [mailing list](https://groups.google.com/forum/#!forum/sonicproject)
+* Join the [mailing list](https://lists.sonicfoundation.dev/g/sonic-dev)
 * Join the [Slack discussion group](https://sonicswitch.slack.com)
