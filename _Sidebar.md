@@ -29,4 +29,4 @@
 * [Community Meetings](https://github.com/Azure/SONiC/wiki/Community-Meetings)
 * Join Us
   * [Mailing list](https://lists.sonicfoundation.dev/g/sonic-dev)
-  * [Slack discussion](https://groups.google.com/forum/#!forum/sonicproject)
+  * [Slack discussion](https://sonicswitch.slack.com)
