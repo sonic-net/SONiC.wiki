@@ -7,7 +7,7 @@ This guide describes requirements and general guidelines to follow when porting 
 
 ## Introduction
 
-As mentioned above, to port SONiC to a new device, you will need to provide device-specific hardware drivers as well as device-specific configuration files to initialize your device properly. All device-specific changes will be made in the [sonic-buildimage](https://github.com/Azure/sonic-buildimage) repository.
+As mentioned above, to port SONiC to a new device, you will need to provide device-specific hardware drivers as well as device-specific configuration files to initialize your device properly. All device-specific changes will be made in the [sonic-buildimage](https://github.com/sonic-net/sonic-buildimage) repository.
 
 
 ## Platform Drivers
@@ -26,7 +26,7 @@ You are required to provide drivers to expose your device-specific hardware via 
 - Front panel port status LEDs
   - Control LED state
 
-These modules should be placed in the appropriate directory under the `platform/` directory [here](https://github.com/Azure/sonic-buildimage/tree/master/platform).
+These modules should be placed in the appropriate directory under the `platform/` directory [here](https://github.com/sonic-net/sonic-buildimage/tree/master/platform).
 
 SONiC images are compiled for each ASIC vendor, and as such are designed to be installed on any supported device running that vendor's ASIC. For example, a sonic-broadcom.bin image is designed to be installed on all supported devices which implement a Broadcom ASIC. Therefore, all platform modules for all devices which implement that vendor's ASIC are compiled into one image. The appropriate platform drivers are installed on the first boot of the device upon detection of the device's SKU.
 
@@ -46,7 +46,7 @@ SONiC needs a way to interface with the unique configuration of peripheral hardw
 
 The SONiC Platform API is an object-oriented API which is designed to reflect the physical composition of a network device. At the root level of the API is the Platform object. The Platform contains a Chassis object. The Chassis object, in turn, can contain an array of other hardware devices (fans, LEDs, power supply units, SFP transceivers, thermal sensors, etc.). If the platform's chassis is modular, the Chassis can also contain objects which represent the various modules (line cards, fabric cards, etc.).
 
-When porting SONiC to a new platform, one must create a concrete implementation of a `sonic-platform` Python 3 [wheel](https://pythonwheels.com/) package. The The classes in this package must inherit from the abstract base classes defined in the [`sonic-platform-base`](https://github.com/Azure/sonic-platform-common/tree/master/sonic_platform_base) Python package. The `sonic-platform` Python package is expected to be generated at the time of building the platform device drivers. The package file should be named `sonic_platform-1.0-py3-none-any.whl` and should contain a file hierarchy similar to the following (note that additional files may be added as necessary to hold any shared code and avoid code duplication):
+When porting SONiC to a new platform, one must create a concrete implementation of a `sonic-platform` Python 3 [wheel](https://pythonwheels.com/) package. The classes in this package must inherit from the abstract base classes defined in the [`sonic-platform-base`](https://github.com/sonic-net/sonic-platform-common/tree/master/sonic_platform_base) Python package. The `sonic-platform` Python package is expected to be generated at the time of building the platform device drivers. The package file should be named `sonic_platform-1.0-py3-none-any.whl` and should contain a file hierarchy similar to the following (note that additional files may be added as necessary to hold any shared code and avoid code duplication):
 
 ```
 sonic_platform/
@@ -82,7 +82,7 @@ The SONiC Platform API may need root permission to access certain platform sysfs
 
 ## Device-Specific Files
 
-All files that contain configuration or diagnostic information that are specific to a particular platform or hardware SKU reside under the `device/` subdirectory [here](https://github.com/Azure/sonic-buildimage/tree/master/device). The hierarchy of which is described in the following section.
+All files that contain configuration or diagnostic information that are specific to a particular platform or hardware SKU reside under the `device/` subdirectory [here](https://github.com/sonic-net/sonic-buildimage/tree/master/device). The hierarchy of which is described in the following section.
 
 ### Device-Specific File Directory Structure
 
@@ -126,7 +126,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 * Files that are specific to a unique hardware SKU (buffer_defaults_t0/t1.j2) sets the ingress and egress buffer pool and buffer profile which is vendor dependent and would vary across different ASIC types. 
 * Files that are specific to a unique hardware SKU (pg_profile_lookup.ini) specifies the xon, xoff, size, threshold for different cable length connecting to the port operates at various speed levels. 
 * Files that are specific to a unique hardware SKU (Qos.json) specifies the QoS templates to be used for generating vendor specific settings which includes TC, PFC, DSCP,WRED etc. 
-* To support DPB (dynamic port breakout) feature, it is expected that we use same xxx.config.bcm for multiple hardware SKUs, the bcm file ([example](https://github.com/Azure/sonic-buildimage/pull/3240)) is breakout capable so we can dynamically change the breakout modes at run time. To onboard the DPB feature, we would need define platform.json for the platform and hwsku.json files for hardware SKUs. See [example](https://github.com/Azure/sonic-buildimage/pull/4235) and later sections for details.  
+* To support DPB (dynamic port breakout) feature, it is expected that we use same xxx.config.bcm for multiple hardware SKUs, the bcm file ([example](https://github.com/sonic-net/sonic-buildimage/pull/3240)) is breakout capable so we can dynamically change the breakout modes at run time. To onboard the DPB feature, we would need define platform.json for the platform and hwsku.json files for hardware SKUs. See [example](https://github.com/sonic-net/sonic-buildimage/pull/4235) and later sections for details.  
 
 ### Common Device-Specific File Details
 - **default_sku**
@@ -226,7 +226,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
   - Initialization file for Broadcom LED microprocessors
     - NOTE: This file is optional. If your platform does not contain Broadcom LED microprocessors, this file may be omitted
   - Example:
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6000_s1220-r0/led_proc_init.soc
+    - https://github.com/sonic-net/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6000_s1220-r0/led_proc_init.soc
   - Testing/Validation: Upon system restart, ensure LED microprocessors are initialized properly
 
 --------------------------------------------------------------------------------
@@ -235,10 +235,10 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
   - A data file which defines static facts about the platform
   - Should contain a `chassis` element which in turn contains a hierarchy of platform hardware as is represented by the platform API. This section of the file will be utilized by the sonic-mgmt repository when performing regression tests on the platform API to ensure the data returned aligns with these facts.
   - Should contain an `interfaces` element which in turn contains information about the breakout modes available for each interface
-    - Latest [design doc](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md#platform-capability-design) for DPB (dynamic port breakout) and platform.json.
+    - Latest [design doc](https://github.com/sonic-net/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md#platform-capability-design) for DPB (dynamic port breakout) and platform.json.
   - Examples:
-    - [x86_64-mlnx_msn2700-r0](https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/platform.json)
-    - [x86_64-cel_seastone-r0](https://github.com/Azure/sonic-buildimage/blob/master/device/celestica/x86_64-cel_seastone-r0/platform.json)
+    - [x86_64-mlnx_msn2700-r0](https://github.com/sonic-net/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/platform.json)
+    - [x86_64-cel_seastone-r0](https://github.com/sonic-net/sonic-buildimage/blob/master/device/celestica/x86_64-cel_seastone-r0/platform.json)
 
 --------------------------------------------------------------------------------
 
@@ -252,7 +252,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 --------------------------------------------------------------------------------
 
 - **pmon_daemon_control.json**
-  - JSON file providing a platform-specific list of daemons inside the PMon container that should be skipped during bootup, more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/doc/pmon/pmon-enhancement-design.md#4-pmon-daemons-dynamically-loading).
+  - JSON file providing a platform-specific list of daemons inside the PMon container that should be skipped during bootup, more details are available in the [design doc](https://github.com/sonic-net/SONiC/blob/master/doc/pmon/pmon-enhancement-design.md#4-pmon-daemons-dynamically-loading).
     - NOTE 1: This file is **NOT mandatory** if no daemons need to be skipped on the platform. 
   - Format: One key/value pair for one daemon, a key is composed by 'skip' and daemon name, like 'skip_xcvrd', the value shall be 'true' if you want to skip launching the daemon. If the value is set to false, then the daemon will be launched, the behavior will be the same if the key/value not defined.
   - Example: 
@@ -368,14 +368,14 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
       name: 'Ethernet controller: Intel Corporation Ethernet Connection I354'
     ```
   - Examples (both are currently works-in-progress, and thus are incomplete):
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6100_c2538-r0/pcie.yaml
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7060_cx32s/pcie.yaml
+    - https://github.com/sonic-net/sonic-buildimage/blob/master/device/dell/x86_64-dell_s6100_c2538-r0/pcie.yaml
+    - https://github.com/sonic-net/sonic-buildimage/blob/master/device/arista/x86_64-arista_7060_cx32s/pcie.yaml
 * This file can be generated using `pcieutil generate`.
 
 --------------------------------------------------------------------------------
 
 - **hwsku.json**
-  - A JSON file which specifies the default breakout modes for ports of the particular hardware SKU. ([design](https://github.com/Azure/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md#platform-capability-design) and [example](https://github.com/Azure/sonic-buildimage/blob/master/device/celestica/x86_64-cel_seastone-r0/Seastone-DX010-25-50/hwsku.json))
+  - A JSON file which specifies the default breakout modes for ports of the particular hardware SKU. ([design](https://github.com/sonic-net/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md#platform-capability-design) and [example](https://github.com/sonic-net/sonic-buildimage/blob/master/device/celestica/x86_64-cel_seastone-r0/Seastone-DX010-25-50/hwsku.json))
   - Along with platform.json, we can deprecate below port_config.ini file.
 --------------------------------------------------------------------------------
 
@@ -437,7 +437,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     - If sai.profile is generated by a j2 template, please make sure it points to the new config.bcm file under /usr/share/sonic/hwsku/
   - How to test new Broadcom configuration file:
     1. Add new Broadcom configuration file to `device/<VENDOR_NAME>/<ONIE_PLATFORM_STRING>/<HARDWARE_SKU>` folder.
-    1. Run a regular make to build an image. If the build passes, the configuration file also passed the [smoke test](https://github.com/Azure/sonic-buildimage/pull/1611).
+    1. Run a regular make to build an image. If the build passes, the configuration file also passed the [smoke test](https://github.com/sonic-net/sonic-buildimage/pull/1611).
     1. Install the built image on DUT and test it. The smoke test doesn't guarantee the configuration file actually works.
   - What if the new Broadcom configuration file contains entries denied by the build test?
     - Please don't create PR. It won't get approved or merged as-is.
@@ -445,8 +445,8 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     - Please contact Broadcom with list of entries currently being denied, ask Broadcom to give written permission to add these entries. Once we have the written approval from Broadcom, we will add the newly approved entries to the permission list. Then you can create PR.
 
   - Examples:
-    - [device/arista/x86_64-arista_7260cx3_64/Arista-7260CX3-D108C8/sai.profile](https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7260cx3_64/Arista-7260CX3-D108C8/sai.profile)
-    - [device/arista/x86_64-arista_7260cx3_64/Arista-7260CX3-D108C8/th2-a7260cx3-64-112x50G+8x100G.config.bcm](https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7260cx3_64/Arista-7260CX3-D108C8/th2-a7260cx3-64-112x50G%2B8x100G.config.bcm)
+    - [device/arista/x86_64-arista_7260cx3_64/Arista-7260CX3-D108C8/sai.profile](https://github.com/sonic-net/sonic-buildimage/blob/master/device/arista/x86_64-arista_7260cx3_64/Arista-7260CX3-D108C8/sai.profile)
+    - [device/arista/x86_64-arista_7260cx3_64/Arista-7260CX3-D108C8/th2-a7260cx3-64-112x50G+8x100G.config.bcm](https://github.com/sonic-net/sonic-buildimage/blob/master/device/arista/x86_64-arista_7260cx3_64/Arista-7260CX3-D108C8/th2-a7260cx3-64-112x50G%2B8x100G.config.bcm)
 
  
 --------------------------------------------------------------------------------
@@ -456,7 +456,7 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
     - NOTE: This file is optional. If your device uses an an entirely hardware-based LED control solution you can omit this file for your device.
   - Format: Python module that must implement the class `LedControl` which must inherit from `sonic_led.led_control_base.LedControlBase`. This class receives notifications when changes in link state occur and must update front panel LED state according to your platform-specific implementation.
   - Example:
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/arista/x86_64-arista_7050_qx32/plugins/led_control.py
+    - https://github.com/sonic-net/sonic-buildimage/blob/master/device/arista/x86_64-arista_7050_qx32/plugins/led_control.py
   - Testing/Validation:
     1. Disconnect all cables from QSFP ports. All link status LEDs should indicate a "link down" state.
     2. Enter the Redis shell on the switch by running `redis-cli`
@@ -467,17 +467,17 @@ SONiC distinguishes devices by a hierarchy of two levels, *Platform* and *Hardwa
 --------------------------------------------------------------------------------
 
 - **system_health_monitoring_config.json**
-  - JSON file providing a way to customize system health monitoring daemon configuration. more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md#13-customization-of-monitored-critical-services-and-devices).
+  - JSON file providing a way to customize system health monitoring daemon configuration. more details are available in the [design doc](https://github.com/sonic-net/SONiC/blob/master/doc/system_health_monitoring/system-health-HLD.md#13-customization-of-monitored-critical-services-and-devices).
     - NOTE 1: This file is **NOT mandatory** if no customization needed for the system health monitoring daemon on the platform. 
   - Format: Key/value pairs in the form `<KEY>:<VALUE>`, one per line.
   - Example:
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/system_health_monitoring_config.json
+    - https://github.com/sonic-net/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/system_health_monitoring_config.json
 
 --------------------------------------------------------------------------------
 
 - **thermal_policy.json**
-  - JSON file which including all the thermal policies for the thermal control daemon on the platform. more details are available in the [design doc](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md#32-policy-management).
+  - JSON file which including all the thermal policies for the thermal control daemon on the platform. more details are available in the [design doc](https://github.com/sonic-net/SONiC/blob/master/thermal-control-design.md#32-policy-management).
     - NOTE 1: This file is **NOT mandatory** if no thermal policy defined on the platform. 
   - Format: Key/value pairs in the form `<KEY>:<VALUE>`.
   - Example:
-    - https://github.com/Azure/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/thermal_policy.json
+    - https://github.com/sonic-net/sonic-buildimage/blob/master/device/mellanox/x86_64-mlnx_msn2700-r0/thermal_policy.json
