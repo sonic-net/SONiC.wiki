@@ -45,6 +45,7 @@ Report issues [**here**](https://github.com/sonic-net/SONiC/issues) and provide 
  * [OCP Summit 2018 and SONiC/SAI Workshop Slides](https://github.com/sonic-net/SONiC/wiki/OCP-Summit-2018--and-SONiC-SAI-Workshop-Slide-Collection)
  * [OCP Summit 2017 SONiC Presentation (YouTube)](https://www.youtube.com/watch?v=DvFTCpwnUQ4&feature=youtu.be)
  * [OCP Summit 2016 SONiC Presentation](https://github.com/sonic-net/SONiC/wiki/files/talks/SAI-SONiC-OCP-Summit-Mar16-shared.pdf)
+ * [SONiC Workshop @Linux Foundation ONE](https://sonic-net.github.io/SONiC/SONiC_Workshop_Agenda_2022.html) 
  
  
 ### Join Us
