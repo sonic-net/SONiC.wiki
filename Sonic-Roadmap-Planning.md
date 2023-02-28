@@ -63,6 +63,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| YANG model enhancement | 
 |			 |				|				|				  |
 |SONiC.202211| 11/30/2022   |  SAI1.11.0    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202211) |
+|			 |				|				| [Add syslog message rate limit configuration per container](https://github.com/sonic-net/SONiC/blob/master/doc/syslog/syslog-rate-limit-design.md) |
 |			 |				|				|[Auto Neg Enhancement](https://github.com/ds952811/SONiC/blob/1cfa5041db5326c816725c487e73bfb77118c527/doc/port_auto_neg/port-auto-negotiation-design.md) |  
 |			 |				|				| BRCM KNET sflow psample API compliance upgrade |
 |			 |				|				|[Bulk counters](https://github.com/sonic-net/SONiC/blob/master/doc/bulk_counter/bulk_counter.md) | 
@@ -79,6 +80,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|[PINS Runtime Configuration](https://github.com/sonic-net/SONiC/blob/master/doc/pins/p4rt_app_hld.md) | 
 |			 |				|				| RJ-45 | 
 |			 |				|				|[Setting RIF loopback action to drop](https://github.com/sonic-net/SONiC/blob/master/doc/ip-interface/loopback-action/ip-interface-loopback-action-design.md) | 
+| 			 |              |               |[Security California Law](https://github.com/sonic-net/SONiC/blob/master/doc/California-SB237/California-SB237.md) |
 |			 |				|				|[SONIC YANG - VxLAN, SNMP](https://github.com/sonic-net/sonic-buildimage/blob/master/src/sonic-yang-models/doc/Configuration.md) | 
 |			 |				|				|[SRv6 uSID support in SONiC dataplane - uN, uA](https://github.com/sonic-net/SONiC/blob/master/doc/srv6/SRv6_uSID.md) | 
 |			 |				|				|[Structured message by streaming telemetry](https://github.com/sonic-net/SONiC/blob/9decb8c43b131fc9aeb1e28d8b55a548ae92248c/doc/event-alarm-framework/events-producer.md) | 
@@ -87,8 +89,8 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|				  |
 |SONiC.202205| 05/31/2022   | SAI1.10.2     | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202205) |
 |			 |				|               |[Active Active ToRs](https://github.com/sonic-net/SONiC/blob/master/doc/dualtor/active_active_hld.md) |
-|			 |				|               |Add SAI version check to SONiC build system |
-|			 |				|               |Add system date row to ‘show version’ |
+|			 |				|               |[Add SAI version check to SONiC build system](https://github.com/sonic-net/SONiC/blob/master/doc/sonic-build-system/saiversioncheck.md) |
+|			 |				|               |[Add system date row to ‘show version’](https://github.com/sonic-net/sonic-utilities/blob/master/doc/Command-Reference.md) |
 |			 |				|               |Added fan_drawer class support in PDDF |
 |			 |				|               |Align crmorch with sai_object_type_get_availability  |
 |			 |				|               |[CMIS Diagnostics](https://github.com/sonic-net/SONiC/blob/d1633130fa192d99eaa9cc32d9eb6087f45e64e1/doc/sfp-cmis/cmis.md)  |
@@ -99,14 +101,12 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|               |[Dynamic Policy Based Hashing (edit flow)](https://github.com/sonic-net/SONiC/blob/master/doc/pbh/pbh-design.md)  |
 |			 |				|               |[Extend auto tech support for memory threshold](https://github.com/sonic-net/SONiC/blob/master/doc/auto_techsupport_and_coredump_mgmt.md) |
 |			 |				|               |FRR version update from 7.5 to 8.2  |
-|			 |				|               |hostcfgd Redesign-split hostcfgd into multiple services  |
 |			 |				|               |[Klish CLI for show-tech support](https://github.com/sonic-net/SONiC/blob/d0986fb74c0210bb4661ede3674ca2a7eb367432/doc/mgmt/SONiC%20Management%20Framework%20Show%20Techsupport%20HLD.md)  |
 |			 |				|               |Migrated PDDF to Bullseye |
 |			 |				|               |Move Nvidia syncd and pmon to Debian11- "Bullseye"  |
 |			 |				|               |[NVGRE/GRE](https://github.com/sonic-net/SONiC/blob/master/doc/nvgre_tunnel/nvgre_tunnel.md)  |
 |			 |				|               |[Password Hardening](https://github.com/sonic-net/SONiC/blob/master/doc/passw_hardening/hld_password_hardening.md) |
 |			 |				|               |[PINS - Batched programming requests for higher throughput](https://github.com/sonic-net/SONiC/blob/5a5922499b388acafa85dd3c9a64520514e01946/doc/pins/batch_requests_api_hld.md)  |
-|			 |				|               |Platform support for Edgecore AS4630/AS7326/AS7816/AS5835  |
 |			 |				|               |Queue statistics based on queue configurations and not max  |
 |			 |				|               |[Route Flow counters (based on generic counters)](https://github.com/sonic-net/SONiC/blob/master/doc/flow_counters/routes_flow_counters.md)  |
 |			 |				|               |[SONiC Generic Configuration Update and Rollback](https://github.com/ghooo/SONiC/blob/c1f3f3b5427d0cafb3defd93df8b906a26fcee8a/doc/config-generic-update-rollback/SONiC_Generic_Config_Update_and_Rollback_Design.md) - Full Support |
@@ -305,7 +305,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | ACL enhancements: Policing, DHCP/PCP remark, L2 |
 | 			 |              |               | ACL UDF |
 | 			 |              |				| ACMS and Restful API for Arista 7060 - Deferred from 202205 release |
-|			 |				|				| [Add syslog message rate limit configuration per container](https://github.com/sonic-net/SONiC/blob/master/doc/syslog/syslog-rate-limit-design.md) - Deferred from 202211 release
 | 			 |              |               | Align crmorch with sai_object_type_get_availability |
 | 			 |              |               | ARP Refresh |
 | 			 |              |               | App extension with warmboot awareness |
@@ -380,7 +379,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| S3IP sysfs - Deferred from 202211 release | 
 | 			 |              |               | Sample Rate on mirror	|
 | 			 |              |               | Segment Routing support in SONiC | 
-| 			 |              |               | [Security California Law](https://github.com/sonic-net/SONiC/blob/master/doc/California-SB237/California-SB237.md) - Deferred from 202211 release |
 |			 |				|				| [Security Secure boot](https://github.com/sonic-net/SONiC/blob/master/doc/secure_boot/hld_secure_boot.md) - Deferred from 202211 release |
 |			 |				|				| [Security Secure upgrade](https://github.com/sonic-net/SONiC/blob/master/doc/secure_upgrade/secure_upgrade.md) - Deferred from 202211 release |
 | 			 |              |               | Sflow with remote collector |
