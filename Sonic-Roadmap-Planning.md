@@ -69,6 +69,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|[Bulk counters](https://github.com/sonic-net/SONiC/blob/master/doc/bulk_counter/bulk_counter.md) | 
 |			 |				|				| Bullseye Docker Migration - FRR, PDE, BRCM Platform, ICCPD |
 |			 |				|				|[Build Time Improvement](https://github.com/sonic-net/SONiC/blob/master/doc/sonic-build-system/build-enhancements.md) | 
+|			 |				|				| [gNMI interface for config](https://github.com/sonic-net/SONiC/blob/master/doc/mgmt/gnmi/SONiC_GNMI_Server_Interface_Design.md)  | 
 |			 |				|				|[Incremental port configuration update](https://github.com/sonic-net/SONiC/blob/master/doc/port_auto_neg/port-auto-negotiation-design.md) | 
 |			 |				|				|[Link Training](https://github.com/ds952811/SONiC/blob/5b8291a3c2770b84ebb1827f037c123201cb4745/doc/port_link_training/port-link-training-design.md) | 
 |			 |				|				|[Make syslog log level configuration persistent](https://github.com/sonic-net/SONiC/blob/master/doc/logging/persistent_logger/persistent_loglevel.md) | 
@@ -81,6 +82,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| RJ-45 | 
 |			 |				|				|[Setting RIF loopback action to drop](https://github.com/sonic-net/SONiC/blob/master/doc/ip-interface/loopback-action/ip-interface-loopback-action-design.md) | 
 | 			 |              |               |[Security California Law](https://github.com/sonic-net/SONiC/blob/master/doc/California-SB237/California-SB237.md) |
+|			 |				|				| [SONiC ECMP calculator](https://github.com/sonic-net/SONiC/pull/1163) |
 |			 |				|				|[SONIC YANG - VxLAN, SNMP](https://github.com/sonic-net/sonic-buildimage/blob/master/src/sonic-yang-models/doc/Configuration.md) | 
 |			 |				|				|[SRv6 uSID support in SONiC dataplane - uN, uA](https://github.com/sonic-net/SONiC/blob/master/doc/srv6/SRv6_uSID.md) | 
 |			 |				|				|[Structured message by streaming telemetry](https://github.com/sonic-net/SONiC/blob/9decb8c43b131fc9aeb1e28d8b55a548ae92248c/doc/event-alarm-framework/events-producer.md) | 
@@ -346,7 +348,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | Generic counters (Flow counters) |
 |			 |				|				| General config CLI validation by YANG model - Deferred from 202211 release |  
 | 			 |              |				| Global setting to allow IPv6 link-local neighbours to always be programmed | 
-|			 |				|				| gNMI interface for config - Deferred from 202205 release | 
 | 			 |              |               | [Inband port support for Chassis](https://github.com/Azure/SONiC/pull/639) |
 |			 |				|				| IPSec on vSwitch - Deferred from 202211 release |
 | 			 |              |               | [Kernel programming performance enhancement](https://github.com/Azure/SONiC/pull/493) |
