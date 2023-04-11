@@ -69,6 +69,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|[Bulk counters](https://github.com/sonic-net/SONiC/blob/master/doc/bulk_counter/bulk_counter.md) | 
 |			 |				|				| Bullseye Docker Migration - FRR, PDE, BRCM Platform, ICCPD |
 |			 |				|				|[Build Time Improvement](https://github.com/sonic-net/SONiC/blob/master/doc/sonic-build-system/build-enhancements.md) | 
+|			 |				|				| [General config CLI validation by YANG model](https://github.com/sonic-net/SONiC/blob/master/doc/config_yang_validation/config_db_yang_validation.md) |  
 |			 |				|				| [gNMI interface for config](https://github.com/sonic-net/SONiC/blob/master/doc/mgmt/gnmi/SONiC_GNMI_Server_Interface_Design.md)  | 
 |			 |				|				|[Incremental port configuration update](https://github.com/sonic-net/SONiC/blob/master/doc/port_auto_neg/port-auto-negotiation-design.md) | 
 |			 |				|				|[Link Training](https://github.com/ds952811/SONiC/blob/5b8291a3c2770b84ebb1827f037c123201cb4745/doc/port_link_training/port-link-training-design.md) | 
@@ -76,13 +77,13 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|[NPU MDIO Access Support and gbsyncd Enhancement](https://github.com/sonic-net/SONiC/blob/master/doc/gearbox/gearbox_mdio-HLD.md) | 
 |			 |				|				| OSFP Transceiver monitoring |
 |			 |				|				| PDDF QSFPs Low Power Mode Support | 
-|			 |				|				|[PINS GE Netlink](https://github.com/sonic-net/SONiC/blob/d84acffa39f9481a4657bd08d08fb56812ad937b/doc/pins/Packet_io.md) |
 |			 |				|				|[PINS Generic SAI Extensions](https://github.com/sonic-net/SONiC/blob/master/doc/pins/PINS_SONiC_Design_for_SaiGenericExt.md) |
 |			 |				|				|[PINS Runtime Configuration](https://github.com/sonic-net/SONiC/blob/master/doc/pins/p4rt_app_hld.md) | 
 |			 |				|				| RJ-45 | 
-|			 |				|				|[Setting RIF loopback action to drop](https://github.com/sonic-net/SONiC/blob/master/doc/ip-interface/loopback-action/ip-interface-loopback-action-design.md) | 
+|			 |				|				|[Security Secure boot](https://github.com/sonic-net/SONiC/blob/master/doc/secure_boot/hld_secure_boot.md) |
 | 			 |              |               |[Security California Law](https://github.com/sonic-net/SONiC/blob/master/doc/California-SB237/California-SB237.md) |
-|			 |				|				| [SONiC ECMP calculator](https://github.com/sonic-net/SONiC/pull/1163) |
+|			 |				|				|[Setting RIF loopback action to drop](https://github.com/sonic-net/SONiC/blob/master/doc/ip-interface/loopback-action/ip-interface-loopback-action-design.md) | 
+|			 |				|				|[SONiC ECMP calculator](https://github.com/sonic-net/SONiC/pull/1163) |
 |			 |				|				|[SONIC YANG - VxLAN, SNMP](https://github.com/sonic-net/sonic-buildimage/blob/master/src/sonic-yang-models/doc/Configuration.md) | 
 |			 |				|				|[SRv6 uSID support in SONiC dataplane - uN, uA](https://github.com/sonic-net/SONiC/blob/master/doc/srv6/SRv6_uSID.md) | 
 |			 |				|				|[Structured message by streaming telemetry](https://github.com/sonic-net/SONiC/blob/9decb8c43b131fc9aeb1e28d8b55a548ae92248c/doc/event-alarm-framework/events-producer.md) | 
@@ -346,7 +347,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |				| Further extensions and uses of application extension framework | 
 | 			 |              |               | Gearbox part 2 |
 | 			 |              |               | Generic counters (Flow counters) |
-|			 |				|				| General config CLI validation by YANG model - Deferred from 202211 release |  
 | 			 |              |				| Global setting to allow IPv6 link-local neighbours to always be programmed | 
 | 			 |              |               | [Inband port support for Chassis](https://github.com/Azure/SONiC/pull/639) |
 |			 |				|				| IPSec on vSwitch - Deferred from 202211 release |
@@ -369,6 +369,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Platform Monitoring for Chassis systems](https://github.com/Azure/SONiC/blob/4206c5420c4b63f1d2ec40b10d54adb27fc9d42a/doc/pmon/pmon-chassis-design.md)
 |			 |				|				|[Platform Integration Test, aka. PIT](https://github.com/sonic-net/SONiC/blob/4c5192665dbb4a4a7c1a1d138db2f7772fbf38b4/doc/pit/Platform_Integration_Test_high_level_design.md)  - Deferred from 202211 release |  
 | 			 |              |				| PINS enhancement | 
+|			 |				|				|[PINS GE Netlink](https://github.com/sonic-net/SONiC/blob/d84acffa39f9481a4657bd08d08fb56812ad937b/doc/pins/Packet_io.md) - Deferred from 202211 release |
 |            |              |      			| PINS SAI.P4 enhancements for Layer2 support and VxLAN - Deferred from 202205 release | 
 |			 |				|				| Port-security - Deferred from 202211 release | 
 |			 |				|				| [Port bulk support](https://github.com/sonic-net/SONiC/blob/master/doc/port-profile-init/port-profile-init-design.md) - Deferred from 202211 release | 
@@ -380,7 +381,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| S3IP sysfs - Deferred from 202211 release | 
 | 			 |              |               | Sample Rate on mirror	|
 | 			 |              |               | Segment Routing support in SONiC | 
-|			 |				|				| [Security Secure boot](https://github.com/sonic-net/SONiC/blob/master/doc/secure_boot/hld_secure_boot.md) - Deferred from 202211 release |
 |			 |				|				| [Security Secure upgrade](https://github.com/sonic-net/SONiC/blob/master/doc/secure_upgrade/secure_upgrade.md) - Deferred from 202211 release |
 | 			 |              |               | Sflow with remote collector |
 | 			 |              |               | [Show running enhancement](https://github.com/Azure/SONiC/pull/838) |  
