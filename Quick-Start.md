@@ -3,7 +3,7 @@ This guide details the steps to install a SONiC image on your supported switch.
 
 ## Download Image
 
-We have one SONiC Image per ASIC vendor. You can download SONiC Image [here](https://github.com/Azure/SONiC/wiki/Supported-Devices-and-Platforms)
+We have one SONiC Image per ASIC vendor. You can download SONiC Image [here](https://github.com/sonic-net/SONiC/blob/sonic_image_md_update/supported_devices_platforms.md)
 
 You can also build SONiC from source and the instructions can be found [here](https://github.com/Azure/sonic-buildimage).
 
