@@ -67,6 +67,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				|[PINS Generic SAI Extensions](https://github.com/sonic-net/SONiC/blob/master/doc/pins/PINS_SONiC_Design_for_SaiGenericExt.md) |
 |			 |				|				|[PINS Runtime Configuration](https://github.com/sonic-net/SONiC/blob/master/doc/pins/p4rt_app_hld.md) | 
 |			 |				|				| RJ-45 | 
+|			 |				|				|[S3IP sysfs](https://github.com/sonic-net/SONiC/blob/f352ebfcacbaa7073c7496367d64a4b8caf1fb90/doc/s3ip_sysfs/s3ip_sysfs_hld.md) | 
 |			 |				|				|[Security Secure boot](https://github.com/sonic-net/SONiC/blob/master/doc/secure_boot/hld_secure_boot.md) |
 | 			 |              |               |[Security California Law](https://github.com/sonic-net/SONiC/blob/master/doc/California-SB237/California-SB237.md) |
 |			 |				|				|[Setting RIF loopback action to drop](https://github.com/sonic-net/SONiC/blob/master/doc/ip-interface/loopback-action/ip-interface-loopback-action-design.md) | 
@@ -372,7 +373,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Routing/BGP for Chassis](https://github.com/Azure/SONiC/blob/35d6f8d1a88a8f8b08237d6ec9f719e9c06a6758/doc/voq/bgp_voq_chassis.md)
 | 			 |              |               | Routed sub-interface reconcile | 
 | 			 |              |               | [RPVST+](https://github.com/Azure/SONiC/pull/499) |
-|			 |				|				| S3IP sysfs - Deferred from 202211 release | 
 | 			 |              |               | Sample Rate on mirror	|
 | 			 |              |               | Segment Routing support in SONiC | 
 |			 |				|				| [Security Secure upgrade](https://github.com/sonic-net/SONiC/blob/master/doc/secure_upgrade/secure_upgrade.md) - Deferred from 202211 release |
