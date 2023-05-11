@@ -1,3 +1,5 @@
+### Community calendar
+- https://sonic-net.github.io/SONiC/Calendar.html
 ### Community meeting video recording 04/2018 ~ present
 - https://www.opencompute.org/wiki/Networking/SONiC
 
