@@ -27,6 +27,7 @@ SONiC is an open source project for network routers and switches.
 * [Security Process](https://github.com/Azure/sonic-security)
 * [Pull Request Age Count](https://github.com/sonic-net/SONiC/wiki/pr_open_count)
 * [SONiC Build Status](https://dev.azure.com/mssonic/build/_dashboards/dashboard/8cd564c6-a7e9-4451-a59e-776ff99f1ae0)
+* [Github Project Adoption Guideline](https://github.com/sonic-net/SONiC/blob/master/Github%20Project%20Adoption%20Guideline.md)
 
 ### Report Issues
 
