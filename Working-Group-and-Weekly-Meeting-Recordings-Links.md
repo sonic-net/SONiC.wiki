@@ -1,3 +1,7 @@
+_Please find earlier recordings [here](https://www.opencompute.org/wiki/Networking/SONiC)_
+***
+
+
 ## SONiC OTN Working Group
 * [July 25, 2023](https://zoom.us/rec/share/Ml4h1sGxNNaSmHQS4yb4ArKPBwGXdIB2BOlkc6iTM77pTwBETLZMM-Xyq_F8qeo0.t2BPb5Nh5ndKWLIX)
 * [July 11, 2023](https://zoom.us/rec/share/efDwOkuII8ShaEmGDDH532lJ6a6xosmKvVPd8CjIBQDDvr2cYIXjJIImxDRn1Bqy.fQcgrwZUMBXlP5Ko)
