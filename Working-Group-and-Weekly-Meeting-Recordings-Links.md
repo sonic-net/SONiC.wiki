@@ -27,7 +27,7 @@
 * [April 25, 2023](https://zoom.us/rec/share/i6AZGBx1TtlxgD1iEZI9ZgjcPwg8mD6HjEK0JxIX6bstGOOfmX5YWJ5bIQ42toc.fDh-en84BxksO9Hm)
 * [April 18, 2023](https://zoom.us/rec/share/Zi6_1C81twnSRRner4um3QrSJxoxlw5DH4BRbS2qoBKYwRqOHESxp70Kp7_8HTg.lSqQmAQSpwid-vFj)
 * [April 11, 2023](https://zoom.us/rec/share/JMeCxznmy0m81PIiWzxNrlMWJ-lE0FkGC__D-j9tWowrbrmAfpft58CrgEWqTBya.BSQ7F4aEN5HONon3)
-* [April 04, 2023](https://zoom.us/rec/share/2hEh6za6T_ePaAYDJHljATKewzhZglISS7rsHe3Z-llocqckVlJ2MsUWll8eafm1.3U580Ek2avPEp6wi)
+* [April 4, 2023](https://zoom.us/rec/share/2hEh6za6T_ePaAYDJHljATKewzhZglISS7rsHe3Z-llocqckVlJ2MsUWll8eafm1.3U580Ek2avPEp6wi)
 * [March 28, 2023](https://zoom.us/rec/share/nNjQ2eEQ4udCthoraMUWKczEAs-SVHlbhX03Ox0u3Il_k_1NSBUaVYRabkKGyjpg.oZrIW9mE1L_r2do-)
 * [March 21, 2023](https://zoom.us/rec/share/MIdyPJwyhqf-CzjuXoomftB29fg-F3UslRX1bhYUZ2V-7DqKW9gncTHiqLvTrNfR.ukpvZD2wvhIPszFi)
 * [March 14, 2023](https://zoom.us/rec/share/QEAC7_LANDYmCDNGOQyThvHKSVpLak_QjLogZERokzWw0AlXmydAbmWGRCsESKJG.-UBzP7EhQqSl7ELU)
@@ -67,5 +67,16 @@
 * [February 8, 2023](https://zoom.us/rec/share/Fq9-Y8dYBhb-tW-9xEejqrsS2uf2vDKkonJxUKS3AxQivFifHeU3eGl4sfqYxopU.fphdORCQZx9iAZZh)
 
 ## SONiC Outreach Committee
-[July 24, 2023](https://zoom.us/rec/share/ET4H0K59jOe_IoKp26NfzupwMHayuzeJfLl1MXH-2wqgKUo0Cm8roCPw9Un1e8yM.aMc7pXucB6Fdzr4P)
-[July 10, 2023](https://zoom.us/rec/share/ERG_GkbNbU1FZg9PvSZjMjfqUgFSD9FL__Z5aGs14FBt0pHmQ2DJblR7sCU2PA.8H0VY3Y7thHRpneU)
+* [July 24, 2023](https://zoom.us/rec/share/ET4H0K59jOe_IoKp26NfzupwMHayuzeJfLl1MXH-2wqgKUo0Cm8roCPw9Un1e8yM.aMc7pXucB6Fdzr4P)
+* [July 10, 2023](https://zoom.us/rec/share/ERG_GkbNbU1FZg9PvSZjMjfqUgFSD9FL__Z5aGs14FBt0pHmQ2DJblR7sCU2PA.8H0VY3Y7thHRpneU)
+* [June 26, 2023](https://zoom.us/rec/share/3lwj_AxPaZCOelfpJfCHynX2DtetCBHmmVUKVbS398zPNhMK7IDG78Pmng7FywPC.IY0h_vtZjtHSiavW)
+* [June 12, 2023](https://zoom.us/rec/share/TEXg-iJeQ2XwKaogU-URIQuIr3Ejex7I4n5z5wfqXHkKEXmfWSQ2nTCF1mPDSj4k.BmwNv1nlk7bJdP5T)
+* May 29, 2023 - Holiday
+* [May 15, 2023](https://zoom.us/rec/share/rGgCQd5UeECn7gILZeGgZZJWbK9BfQuY0IxZHjSLfQVOb290WUSSwBGExdz9fLSb.eKewlsqKlH_ghopa)
+* [May 1, 2023](https://zoom.us/rec/share/BQGDYOAXEb0V_txryZDdz0efbcwHPhpz3b2PeGLryMr_st1xzqRvn0OZC4oeAiLF.ewAOYi-5jRkBYlsp)
+* [April 17, 2023](https://zoom.us/rec/share/Jztl9NqdFvzRC51qlqedFkkjpuuHL49dvv0NJUMCLg1W9ysTQXeYZOdiiWBRnlM.VFsjUucCD1bahN_x)
+* [April 3, 2023](https://zoom.us/rec/share/VVCo322Pjqiji95ryzlQ3Lg4o1fSuWoPnZRVG6P1wSwwPg-gQooXOBmxqM4TvmdF.xlJXQNh3XFM_lKGP)
+* [March 20, 2023](https://zoom.us/rec/share/eeNAUBZlgxCUrkPiE_xRK_zLTFOitoKPj057ttJZNFJ2Du2k4wijs7Thq2QR8xzo.tFZmx7SbzAa6YZJl)
+* [March 6, 2023](https://zoom.us/rec/share/aKM5cCJdAOuhGU-PkjpyMxX1jgSQuTIFgSgxcXhX34AVf1LDbzSNR0dOQdu40Xxo.heT1cHK3RCIK9BYn)
+* [February 21, 2023](https://zoom.us/rec/share/J-au5dKnQDXMCCUnjGNVRiaoIm0PsjSlrtOQr-KqVoFtfX2XvXnnw-dYswBc1lu5.wbjbQIW8BAeWg2u3)
+* [February 6, 2023](https://zoom.us/rec/share/8TVjWv2W28l2bUZNLXVDWcvjX4NjTo5QUkkewJoCwcZ2TQedU5mUrufC3mrG-XJt.FmMFjCjCrGNRq1rn)
