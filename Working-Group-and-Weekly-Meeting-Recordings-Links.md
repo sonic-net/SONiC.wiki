@@ -42,6 +42,7 @@ _Please find earlier recordings [here](https://www.opencompute.org/wiki/Networki
 * [February 7, 2023](https://zoom.us/rec/share/HDZ-mP0YaEXRe83pTJ0xWjlU_i-vEHGtBBIoNgBSPCWpafA16zlGCZl2ymukW5je.6O9OnZXhAB4y9h7V)
 
 ## SONiC Routing Working Group
+* [July 27, 2023](https://zoom.us/rec/share/xGGt9alBkDU-3d1SW3FvGXKKfqqDqRYSPXg-RJOhqgaXJCxUGVK3bXuq0FVAQtqR.x0jYK2lDqsMFC1Oy)
 * [July 20, 2023](https://zoom.us/rec/share/T1ZWYgQqDISmU-_lPhfjl5qmMpPZ8_P8gG6rArB3LATxIhMmK2dxIzbW4JH7nDGR.u2ly4TvcdMrKVUrr)
 * [July 13, 2023](https://zoom.us/rec/share/OJTU0LuAZJ4uR4Qg89c2eGqHQbSybadzO60kyUT3Vy67J8iN6gZSGhFl3tC_YAzn.7KrpKbuUVyOImVoS)
 * [July 6, 2023](https://zoom.us/rec/share/zBDcfeZwLf0UrQLI6EdurZGnjMDPwtGtdTGCUt-mpDp2v_9vwRKpWem0Y6GEJR4u.331zkZ6OCP4o6w_J)
@@ -56,6 +57,7 @@ _Please find earlier recordings [here](https://www.opencompute.org/wiki/Networki
 
 
 ## SONiC Test Group
+* [July 26, 2023](https://zoom.us/rec/share/bKHBUlf-_mIPUqOO2y8HTIQ7tZrBryYIrxgVK5XtMK_CtPtNcl-SKKWHhzAm_UWV.vgCD6s9TbdpYjhF2)
 * [July 16, 2023](https://zoom.us/rec/share/ZnPDBBWxv9R2bB3AcoWRsaGxJ6jVfe7xvmicg1j5KnIuw5eVuiUBYgHVABn6W-pb.ROy92NWmOLNBmQKe)
 * [July 12, 2023](https://zoom.us/rec/share/B3KIpYuhwPqqLM_wH6rMSPh82I_XB-4Mr8cmgNRSZHW981oteB89HVBq6r-iLHJp.74FJf-2F4OKGAnyC?startTime=1689173738000)
 * [June 28, 2023](https://zoom.us/rec/share/nJ87jcFjrqCsDNlbmsgP4V32iqu7ANztzV9Av-tfquaZp72YuOPQ4iiqCKvWObZ3.8ghC1o4ifKKp20GL)
