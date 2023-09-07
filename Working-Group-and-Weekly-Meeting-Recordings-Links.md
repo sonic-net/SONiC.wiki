@@ -57,6 +57,7 @@ _Please find earlier recordings [here](https://www.opencompute.org/wiki/Networki
 
 ## SONiC SmartSwitch Working Group
 * [Aug 24, 2023](https://zoom.us/rec/share/FyVEPdW6MjUFo6zG_Xpu_qht0dVAFuUbfqTvpMTBisU_ThkBmlhsPEKG5KPQQ438.eap_KP0Hlui4aQez)
+* [Aug 31, 2023](https://zoom.us/rec/share/vtXFu2fyqZJUE06_ckmC6D9F7u6AARNh83Kk6WwATInpTNSqVVcjYUjyoo32XZfg.yyXVratmZm3QHpN_)
 
 ## SONiC Test Group
 * [July 26, 2023](https://zoom.us/rec/share/bKHBUlf-_mIPUqOO2y8HTIQ7tZrBryYIrxgVK5XtMK_CtPtNcl-SKKWHhzAm_UWV.vgCD6s9TbdpYjhF2)
