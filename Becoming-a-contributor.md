@@ -8,10 +8,12 @@
  2) Members are expected to follow the [code of conduct](https://github.com/Azure/SONiC/blob/master/CODE_OF_CONDUCT.md) and agree.
  
  3) Members are welcome to join the [mailing list](https://sonic-net.github.io/SONiC/contact.html) and start attending the weekly discussion on the ongoing activities to contribute. 
+
+ 4) Members are welcome to join [SONiC community meetings](https://sonic-net.github.io/SONiC/Calendar.html)
  
- 4) Members are welcome to join the [sub work groups](https://github.com/sonic-net/SONiC/wiki/SONiC_workgroup) and contribute.
+ 5) Members are welcome to join the [sub work groups](https://github.com/sonic-net/SONiC/wiki/SONiC_workgroup) and contribute.
  
- 5) Members shall go through the [SONiC webpage](https://azure.github.io/SONiC/) and [SONiC Wiki](https://github.com/Azure/SONiC/wiki) and familiarize themselves about the basics.
+ 6) Members shall go through the [SONiC webpage](https://azure.github.io/SONiC/) and [SONiC Wiki](https://github.com/Azure/SONiC/wiki) and familiarize themselves about the basics.
  
 
 # Legal
