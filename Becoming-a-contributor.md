@@ -9,7 +9,7 @@
  
  3) Members are welcome to join the [mailing list](https://sonic-net.github.io/SONiC/contact.html) and start attending the weekly discussion on the ongoing activities to contribute. 
 
- 4) Members are welcome to join [SONiC community meetings](https://sonic-net.github.io/SONiC/Calendar.html)
+ 4) Members are welcome to join [SONiC community meetings](https://sonic-net.github.io/SONiC/Calendar.html). Please reserve the slots in your calendar.
  
  5) Members are welcome to join the [sub work groups](https://github.com/sonic-net/SONiC/wiki/SONiC_workgroup) and contribute.
  
