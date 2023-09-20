@@ -20,6 +20,8 @@ _Please find earlier recordings [here](https://www.opencompute.org/wiki/Networki
 * [March 21, 2023](https://zoom.us/rec/share/nN28Y3-mOMiTch7JB0AZN0RJDV5rm1oNjnWnLSwJdqMCCQNM1fVQN005HMzaFgdy.kzt9iF1rJ4YFHfwn)
 
 ## SONiC Foundation Weekly Meeting
+* [September 19, 2023](https://zoom.us/rec/share/xcymBl6H5y2N439z-ec0Oho8ejAocE4esMwYfVTixuyBHWEmiN9OG_Rw6gplLDAA.JQC5NHzmX3QQWEnZ)
+* [September 14, 2023](https://zoom.us/rec/share/MRtP4jIiJ8scPLafkE5cNZ7BmukFDaJmDXL3F_hK9SMunLkFfqU5AjGqH6FJnFcd.Aj89Upwg4R7msDSa)
 * [September 12, 2023](https://zoom.us/rec/share/3h_PGQPeUYY3rVRbY6sxlzyCuwXRsGETXq0jqlLmSS4gBSRKEPwMgeqYww3Ykpiq.gG7FTF3N19HxRJSE)
 * [September 5, 2023](https://zoom.us/rec/share/BU4Xu9LwZYoQgZfR3BHec7m5wmdLFTPzdmq9jHFr8E-akT4YmTw7jc3FiqJYD2d9.nVT9XdvU8tgPTt0t)
 * [August 29, 2023](https://zoom.us/rec/share/vWc1E-6LjYeEMoeA2SLl63HI1KKD_3EPcLjQru_OiiMoiuS5Q1yCDR8Qc8t9V72D.Xam3et6DfkA8c-qv)
@@ -54,6 +56,7 @@ _Please find earlier recordings [here](https://www.opencompute.org/wiki/Networki
 * [February 7, 2023](https://zoom.us/rec/share/HDZ-mP0YaEXRe83pTJ0xWjlU_i-vEHGtBBIoNgBSPCWpafA16zlGCZl2ymukW5je.6O9OnZXhAB4y9h7V)
 
 ## SONiC Routing Working Group
+* [September 14, 2023](https://zoom.us/rec/share/S7wVV4QHSJ_0M1swnoGBRKf8D-4FR0WkCz0036bgugypYFFaOD_ChLboRrw8uDsf.xpD_Xj96LqS4TE_J)
 * [September 12, 2023](https://zoom.us/rec/share/jbEKOSSjU090RzPa3T8UY5JGEB2iD8Xe2EdU0ua9s4NsuxapkZzrJ8JOavPXoBe7.A6PVl-hGyDqliGwk)
 * [September 7, 2023](https://zoom.us/rec/share/dDKE1p4sPVCMERdDrfgZ64kYdGPTOhTC--6C3-9HsRCsywha4SvvCEOCdOepB0J_.V9usAGEBaYtbjpla)
 * [August 31, 2023](https://zoom.us/rec/share/lDRMoUEsSczSAhrU1A8UIkAHTRRQoXqnySf8sDKWHf7Rm-q62DN_TbByAvzgTvg8.sVyEJ0NkYrAYe7x8)
@@ -75,6 +78,7 @@ _Please find earlier recordings [here](https://www.opencompute.org/wiki/Networki
 * [May 4, 2023](https://zoom.us/rec/share/zpPr7XnFEYSATvfrCOeew4d7B2x1Bc52d9lbjvkUr0SCML4vdnF3aNkqnDcXMnu4.MIQBG0LOeTXCckkb)
 
 ## SONiC SmartSwitch Working Group
+* [September 14, 2023 (Evening)](https://zoom.us/rec/share/rwbM4t5XvGQhZjx9VoOsNSp-npgB_aachmlsjynP__ItS_kv-QPHoD-2Q924w_z_.6kDSXPZHFTcXvbYC)
 * [September 7, 2023 (Morning)](https://zoom.us/rec/share/97RvtclGwUoxihLj80OR88_3ED17RqfvVqRIxSU1HDL-3YGg5db3jYDl3FjNjuCE.MWhhpHxlhsOi-cwd)
 * [August 31, 2023 (Evening)](https://zoom.us/rec/share/fwWahpEtB94P3Iv7joSw_jhiXal7v1906FCieM9vVDSHhnfo0i8WSFr8p0kDtJ3p.SkLLWCi2-LVI97tS)
 * [August 31, 2023 (Morning)](https://zoom.us/rec/share/UsmQ9qiRdO5849fhh07tFojDRwq2qT-yGrK56u40ZukJMMGFSS6mOvFyFrIwH8wx.O-zs9Cc6Mkabx9br)
@@ -102,6 +106,7 @@ _Please find earlier recordings [here](https://www.opencompute.org/wiki/Networki
 * [February 8, 2023](https://zoom.us/rec/share/Fq9-Y8dYBhb-tW-9xEejqrsS2uf2vDKkonJxUKS3AxQivFifHeU3eGl4sfqYxopU.fphdORCQZx9iAZZh)
 
 ## SONiC Outreach Committee
+* [September 18, 2023](https://zoom.us/rec/share/gePxKbW50_vNW-cmyfWcBv8gsC_4_xkckRA98igFAu2W0MGQQjtGp55gPfzvrACU.keqmxsTKzFMpUk3U)
 * [September 5, 2023](https://zoom.us/rec/share/IWQG2S1bw5Xi9TNjglaSARy0CQMyUyPt0uHAoM5ta28e746N22Qbh6iF9eGn2yB4.mll4F18ixSqJkqUf)
 * [August 21, 2023](https://zoom.us/rec/share/YAf64qB9v8TxklgpnImMzDbITyFJjxfpBUDM1UiROoaFEBHun0p9WbV4PoMH5OTd.7Io3NYSVkaxVj0yA)
 * [August 7, 2023](https://zoom.us/rec/share/pUfyenvn6eJTEjNJSYKcOn9cIwHGSqaKXNno9d123KUVY81zs0Ae6BAuZFDRusUb.ecioGL4_M_FnwJrc)
