@@ -27,6 +27,7 @@
   * [OCP Summit 2016](files/talks/SAI-SONiC-OCP-Summit-Mar16-shared.pdf)
   * [OCP Summit 2017](https://www.youtube.com/watch?v=DvFTCpwnUQ4&feature=youtu.be)
 * [Community Meetings](https://github.com/Azure/SONiC/wiki/Community-Meetings)
+* [HLD Review Schedule](https://calendar.google.com/calendar/u/3/r/week?cid=c29uaWN0c2NsZWFkc0BnbWFpbC5jb20&pli=1)
 * Join Us
   * [Mailing list](https://lists.sonicfoundation.dev/g/sonic-dev)
  
