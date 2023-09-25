@@ -78,13 +78,13 @@ _Please find earlier recordings [here](https://www.opencompute.org/wiki/Networki
 * [May 4, 2023](https://zoom.us/rec/share/zpPr7XnFEYSATvfrCOeew4d7B2x1Bc52d9lbjvkUr0SCML4vdnF3aNkqnDcXMnu4.MIQBG0LOeTXCckkb)
 
 ## SONiC SmartSwitch Working Group
+* [September 21, 2023](https://zoom.us/rec/share/nUUYJFFZhbGh7ghh8XTiBw2vNDjI_WXBWpXorhdakHviK2C0dvjeSKngXLmQGPIL.hjRsbxQ1uEvxSzfp)
 * [September 14, 2023 (Evening)](https://zoom.us/rec/share/rwbM4t5XvGQhZjx9VoOsNSp-npgB_aachmlsjynP__ItS_kv-QPHoD-2Q924w_z_.6kDSXPZHFTcXvbYC)
 * [September 7, 2023 (Morning)](https://zoom.us/rec/share/3RnX8WxVLlr0xy1vHfq1ntd3JEw4O9yiXHkYzo5fa6x9x3gww6dAPABwUZ0-XrUS.-L3JOzv97DQ8e24G?startTime=1694102878000)
 * [August 31, 2023 (Evening)](https://zoom.us/rec/share/fwWahpEtB94P3Iv7joSw_jhiXal7v1906FCieM9vVDSHhnfo0i8WSFr8p0kDtJ3p.SkLLWCi2-LVI97tS)
 * [August 31, 2023 (Morning)](https://zoom.us/rec/share/UsmQ9qiRdO5849fhh07tFojDRwq2qT-yGrK56u40ZukJMMGFSS6mOvFyFrIwH8wx.O-zs9Cc6Mkabx9br)
-* [Aug 24, 2023](https://zoom.us/rec/share/FyVEPdW6MjUFo6zG_Xpu_qht0dVAFuUbfqTvpMTBisU_ThkBmlhsPEKG5KPQQ438.eap_KP0Hlui4aQez)
 * [Aug 31, 2023](https://zoom.us/rec/share/vtXFu2fyqZJUE06_ckmC6D9F7u6AARNh83Kk6WwATInpTNSqVVcjYUjyoo32XZfg.yyXVratmZm3QHpN_)
-* [Sept 7, 2023](https://zoom.us/rec/share/WsJX4DKzaBq9VhVsjnd4h1ao2iiJsPYiDE_cXpWqSwpqoxtvimqSPO4NuuTQOXIr.kXih_V8nReSAFV76)
+* [Aug 24, 2023](https://zoom.us/rec/share/FyVEPdW6MjUFo6zG_Xpu_qht0dVAFuUbfqTvpMTBisU_ThkBmlhsPEKG5KPQQ438.eap_KP0Hlui4aQez)
 
 ## SONiC Test Group
 * [September 6, 2023](https://zoom.us/rec/share/Wz5OvAmqchOBmoB-_G60brikqCUDRAQOwnz4gGZneDO6LDNExftzezdothEkI2oi.VlUePJy5ih-obz7L)
