@@ -17,7 +17,7 @@
  
 
 # Legal
-We welcome everyone to contribute to SONiC project. A Individual Contributor License Agreement(ICLA) is required before you making a contribution to the open source project. 
+We welcome everyone to contribute to SONiC project.  Individual Contributor License Agreement(ICLA) is required (Corporation CLA is not supported) before you make a contribution to the SONiC open source project. 
 
 Please follow the process and sign the ICLA [here](https://docs.linuxfoundation.org/lfx/easycla). You will get the sign link when you submit your first PR. Thanks for your support.
 
