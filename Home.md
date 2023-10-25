@@ -39,7 +39,7 @@ Report issues [**here**](https://github.com/sonic-net/sonic-buildimage/issues) a
 
 ### Subgroups/Working Groups
 * [Roster of Current Working Groups](https://github.com/sonic-net/SONiC/wiki/Roster-of-Working-Groups)
-* Process for Subgroup/Working Group Creation
+* [Process to Create a New Working Group or Special Interest Group](https://github.com/sonic-net/SONiC/wiki/Process-to-Create-a-New-Subgroup)
 * [Working Group and Weekly Meeting Recording Links](https://github.com/sonic-net/SONiC/wiki/Working-Group-and-Weekly-Meeting-Recordings-Links)
 
 ### Presentations
