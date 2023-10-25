@@ -43,6 +43,9 @@ Report issues [**here**](https://github.com/sonic-net/sonic-buildimage/issues) a
 * [Working Group and Weekly Meeting Recording Links](https://github.com/sonic-net/SONiC/wiki/Working-Group-and-Weekly-Meeting-Recordings-Links)
 * [Quarterly TSC Update Calendar](https://github.com/sonic-net/SONiC/wiki/Quarterly-Working-Group-Update-Schedule)
 
+### 2024 TSC Objectives
+* Objectives Breakdown
+
 ### Presentations
  * [Weekly Community Meetings](https://github.com/sonic-net/SONiC/wiki/Community-Meetings)
  * [OCP Summit 2021 SONiC Presentation (YouTube)](https://www.youtube.com/watch?v=t54Tqf13UFs)
