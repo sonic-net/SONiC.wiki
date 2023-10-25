@@ -41,7 +41,7 @@ Report issues [**here**](https://github.com/sonic-net/sonic-buildimage/issues) a
 * [Roster of Current Working Groups](https://github.com/sonic-net/SONiC/wiki/Roster-of-Working-Groups)
 * [Process to Create a New Working Group or Special Interest Group](https://github.com/sonic-net/SONiC/wiki/Process-to-Create-a-New-Subgroup)
 * [Working Group and Weekly Meeting Recording Links](https://github.com/sonic-net/SONiC/wiki/Working-Group-and-Weekly-Meeting-Recordings-Links)
-* Quarterly TSC Update Calendar
+* [Quarterly TSC Update Calendar](https://github.com/sonic-net/SONiC/wiki/Quarterly-Working-Group-Update-Schedule)
 
 ### Presentations
  * [Weekly Community Meetings](https://github.com/sonic-net/SONiC/wiki/Community-Meetings)
