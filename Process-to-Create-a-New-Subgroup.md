@@ -6,7 +6,7 @@
 
 ### Logistics
 * Open a GitHub Issue via the following steps:
-    * Access the Template Link
+    * Access the [Template](https://github.com/sonic-net/SONiC/issues/1503)
     * Click "Edit" on the Body of the Template to copy/paste with correct formatting
     * Open a new GitHub issue
     * Assign Lucy Hyde (@lucyhyde)
