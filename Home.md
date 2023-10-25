@@ -44,7 +44,7 @@ Report issues [**here**](https://github.com/sonic-net/sonic-buildimage/issues) a
 * [Quarterly TSC Update Calendar](https://github.com/sonic-net/SONiC/wiki/Quarterly-Working-Group-Update-Schedule)
 
 ### 2024 TSC Objectives
-* Objectives Breakdown
+* [Objectives Breakdown](https://github.com/sonic-net/SONiC/wiki/2024-Objectives-Breakdown)
 
 ### Presentations
  * [Weekly Community Meetings](https://github.com/sonic-net/SONiC/wiki/Community-Meetings)
