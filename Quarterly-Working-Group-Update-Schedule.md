@@ -1,5 +1,9 @@
 ## Please self-assign your working group by editing this calendar and adding in the necessary information
 
+Each working group will have 15-20 minutes; maximum of 3 working groups per quarterly meeting.
+
+Reporting for Working Groups:
+
 Year/Quarter | Date | Working Group | Presenter | Link to Slides
 -- | -- | -- | -- | -- 
 **2023/Q4** | December 7th, 2023 | _Empty_ | _Empty_ | _Empty_
