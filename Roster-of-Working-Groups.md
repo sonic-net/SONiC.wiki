@@ -1,5 +1,3 @@
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
 Subgroup Name | Scope | Status | Chair | Co-chair | Key attendees
 -- | -- | -- | -- | -- | --
 **Platform/OS** (Rename: Debian Working Group) | * Base Linux, Container optimization, Secure Boot * Pmon: Sensors/Fans/Leds (w/o optical modules) *  Platform drivers for peripherals. e.g. PDDF, S3IP, Platform API *  CPUs: Arm/Intel support, etc. | Active [(mailing list)](debian-working-group@lists.sonicfoundation.dev) | Pavan Naregundi (Marvell) | Saikrishna Arcot (MSFT) | Daniel Nelson(Google) danielnelson@google.com, Fuzail Khan (BRCM) fuzail.khan@broadcom.com, Prince George (MSFT) prince.george@microsoft.com, Kebo Liu (Nvidia) kebol@nvidia.com, wumu.zsl@alibaba-inc.com, guizhao.lh@alibaba-inc.com, madhupa@aviznetworks.com(AVIZ), Srideep_Devireddy@Dell.com, Dhanakumar_Subramani@Dell.com, Arun_Akula@Dell.com
