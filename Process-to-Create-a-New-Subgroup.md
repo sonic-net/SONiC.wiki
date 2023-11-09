@@ -6,10 +6,8 @@
 
 ### Logistics
 * Open a GitHub Issue via the following steps:
-    * Access the [Template](https://github.com/sonic-net/SONiC/issues/1503)
-    * Click "Edit" on the Body of the Template to copy/paste with correct formatting
-    * Open a new GitHub issue
-    * Assign Lucy Hyde (@lucyhyde)
+    * [Open a new GitHub issue](https://github.com/sonic-net/SONiC/issues/new/choose)
+    * Select Workgroup Request
 * Once complete, Lucy will close the issue and send notification
 * Update the [Roster of Working Groups](https://github.com/sonic-net/SONiC/wiki/Roster-of-Working-Groups)
 * Send a notification email to the TSC Mailing List (sonic-tsc@lists.sonicfoundation.dev) with first meeting information and new mailing list information
