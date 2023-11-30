@@ -7,7 +7,7 @@ Reporting for Working Groups:
 Year/Quarter | Date | Working Group | Presenter | Link to Slides
 -- | -- | -- | -- | -- 
 **2023/Q4** | December 7th, 2023 | Routing WG | Eddie Ruan | [https://lists.sonicfoundation.dev/g/sonic-wg-routing/wiki/33845](https://lists.sonicfoundation.dev/g/sonic-wg-routing/wiki/33845)
-**2023/Q4** | December 7th, 2023 | OTN WG | Chongjin Xie | 
+**2023/Q4** | December 7th, 2023 | OTN WG | Chongjin Xie, Weitang Zheng | 
 
 Year/Quarter | Date | Working Group | Presenter | Link to Slides
 -- | -- | -- | -- | -- 
