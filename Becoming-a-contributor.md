@@ -150,7 +150,7 @@ The above MD file format updation will be reflected in HLD PR page as shown belo
     - Attach debug file
 3. Submit
 4. Members shall join the Biweekly [Issue Triage meeting](https://teams.microsoft.com/dl/launcher/launcher.html?type=meetup-join&deeplinkId=e9f53774-5339-4d6b-aaee-f5c9b1f40f3e&directDl=true&msLaunch=true&enableMobilePage=true&url=%2F_%23%2Fl%2Fmeetup-join%2F19%253ameeting_YmRjMTRiYmMtMTRmOC00Njk4LWJhZmEtMTg4NDQ4NTVmY2Q4%2540thread.v2%2F0%3Fcontext%3D%257b%2522Tid%2522%253a%252272f988bf-86f1-41af-91ab-2d7cd011db47%2522%252c%2522Oid%2522%253a%2522ce6b8852-7e4e-4884-b18a-0afa1017d956%2522%257d%26anon%3Dtrue&suppressPrompt=true) and contribute towards raising and resolving the issues. 
-5. If one issue needs to be linked to one specific branch, please use label "issue for <branch name>", e.g. issue for 202305
+5. If one issue needs to be linked to one specific branch, please use label "Issue for <branch name>", e.g. Issue for 202305
 
 
 ## Design Spec
