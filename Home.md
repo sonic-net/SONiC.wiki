@@ -65,4 +65,4 @@ Report issues [**here**](https://github.com/sonic-net/sonic-buildimage/issues) a
 ### Join Us
 
 * Join the [mailing list](https://lists.sonicfoundation.dev/g/sonic-dev)
-* Join the [Slack discussion group](https://sonicswitch.slack.com)
+* Join the [Slack discussion group](https://sonicswitch.slack.com/join/shared_invite/zt-2dk07k69u-rqw22RvWuKJrLNpDaxOxbg#/shared-invite/email)
