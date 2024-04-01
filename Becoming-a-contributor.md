@@ -83,7 +83,7 @@ Repositories
 Members should pull a separate private branch from the master branch in an appropriate repository. There are various code repository available such as sonic-buildimage, sonic-utilities, sonic-swss, sonic-build-system etc. Members should ensure that the owned feature is updated in  the right repository to add the development code and its corresponding HLD document.
 
 ## Release Process 
-1. The community will follow the roadmap for release and would be updated periodically. 
+1. The community will follow the roadmap for release and would be updated periodically. The community currently schedules two releases annually: the May release (release date: end of May) and the November release (release date: end of Nov). Please monitor [https://lists.sonicfoundation.dev/g/sonic-dev](https://lists.sonicfoundation.dev/g/sonic-dev) mail list for the release plan info.
 2. The release tracking will be followed for all the ongoing feature on the release and its corresponding HLD discussion will be happening every week. 
 3. A member should ensure the active involvement in the discussion. 
 4. The release tracking sheet should be updated periodically to ensure the status of the ongoing release. 
