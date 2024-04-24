@@ -2,33 +2,66 @@ There will be periodic SONiC Roadmap planning sessions.  These will define the n
 
 Pull requests for features that are not in the roadmap may not be accepted into the project.  This is to help ensure the project can produce a stable, reliable release and make progress.  
 
-| Release      | Release Date | SAI version | Features Included                  |
-|--------------|--------------|-------------|------------------------------------|
+| Release    | Release Date | SAI version   | Features Included                  |
+|------------|--------------|---------------|------------------------------------|
+|SONiC.202311| 11/30/2023   |  SAI1.13.3    | [Progress Tracking](https://github.com/orgs/sonic-net/projects/14) |
+|		     |				|				| [[DASH] ACL tags HLD](https://github.com/sonic-net/SONiC/blob/master/doc/dash/dash-acl-tags/dash-acl-tags.md)  |
+|		  	 |				|				| AMD-Pensando ELBA SOC support |
+|			 |				|				| [Auto FEC](https://github.com/sonic-net/SONiC/blob/master/doc/port_auto_neg/auto-fec.md) | 
+|  			 |				|				| [Banner HLD](https://github.com/sonic-net/SONiC/blob/master/doc/banner/banner_hld.md) |
+|			 |				|				| FRR version 8.5.1 Upgrade | 
+|			 |				|				| Build improvements changes |
+|			 |				|				| [CMIS host management - Port signal integrity per speed](https://github.com/sonic-net/SONiC/blob/master/doc/port-si/Port_SI_Per_Speed.md) | 
+|			 |				|				| [CMIS Module Management Enhancement HLD](https://github.com/sonic-net/SONiC/blob/master/doc/cmis-module-enhancement/cmis-module-enhancement.md) | 
+|			 |				|				| [Container Hardening](https://github.com/sonic-net/SONiC/blob/master/doc/Container%20Hardening/SONiC_container_hardening_HLD.md) | 
+|			 |				|				| [Create CMIS-custom-SI-settings.md](https://github.com/sonic-net/SONiC/blob/master/doc/sfp-cmis/CMIS-custom-SI-settings.md) | 
+|			 |				|				| [Egress Sflow Enhancement](https://github.com/sonic-net/SONiC/blob/master/doc/sflow/sflow_hld.md) | 
+|			 |				|				| [Factory reset](https://github.com/sonic-net/SONiC/blob/master/doc/reset_factory/ResetFactoryHLD.md) | 
+|			 |				|				| [Fix containers deployments dependencies on boot/config_reload affecting user experience](https://github.com/sonic-net/SONiC/blob/master/doc/config_reload/config_reload_enhancement.md) | 
+|			 |				|				| [gNMI Master Arbitration](https://github.com/sonic-net/SONiC/blob/master/doc/mgmt/gnmi/master_arbitration.md) | 
+|	         |				|				| [High-level design for Wake-on-LAN feature in SONiC](https://github.com/sonic-net/SONiC/blob/master/doc/wol/Wake-on-LAN-HLD.md) | 
+|			 |				|				| Libvs Port Counter Support | 
+|			 |				|				| NAT Bookworm Upgrade | 
+|			 |				|				| [NTP: Additional NTP configuration knobs + NTP server provisioning](https://github.com/sonic-net/SONiC/blob/master/doc/ntp/ntp-design.md) | 
+|			 |				|				| PDDF System Fan Enhancement | 
+|			 |				|				| PDDF support for Ufispace platforms and GPIO extension | 
+|			 |				|				| Persistent DNS address across reboots | 
+|			 |				|				| RADIUS NSS Vulnerability | 
+|			 |				|				| [[SNMP]: SONiC SNMP Changes to support IPv6](https://github.com/sonic-net/SONiC/blob/master/doc/snmp/snmp-changes-to-support-ipv6.md) | 
+|			 |				|				| [SSH global config](https://github.com/sonic-net/SONiC/blob/master/doc/ssh_config/ssh_config.md) | 
+|			 |				|				| Sflow 800G Support | 
+|			 |				|				| TACACS NSS Vulnerability | 
+|			 |				|				| UMF: Additional Optimizations for Transformer Infrastructure | 
+|			 |				|				| UMF Infra Enhancement for SONIC-YANG | 
+|		     |				|				| [UMF Subscription Infra Phase 2](https://github.com/sonic-net/SONiC/blob/master/doc/mgmt/gnmi/gNMI_Subscription_for_YangData.md) | 
+|			 |				|				| Upgrade hsflowd and remove dropmon build flags |
+|			 |				|				| [Virtual SONiC Network Helper](https://github.com/ramakristipati/sonic-mgmt/blob/master/spytest/Doc/vsnet.md) | 			
 |SONiC.202305| 05/31/2023   |  SAI1.12.0    | [Progress Tracking](https://github.com/orgs/sonic-net/projects/8) |
 |			 |				|				|  ACL keys for matching BTH_opcode and AETH_syndrome |
 |			 |				|				| [Auto tech support w/orchagent abort case](https://github.com/vivekrnv/SONiC/blob/cabbac08f54246dd61a1f65dec320f9a08deb721/doc/auto_techsupport/auto_techsupport_and_coredump_mgmt.md) | 
 |			 |				|				| [Build Time Improvement Version Caching Support](https://github.com/sonic-net/SONiC/blob/master/doc/sonic-build-system/build-enhancements.md) | 
 |			 |				|				| Chassis - execute Line card cmds from Sup remotely |
-|			 |				|				| Collecting dump during SAI failure |
-|			 |				|				| Config Reload Enhancement |
+|			 |				|				| [Collecting dump during SAI failure](https://github.com/sonic-net/SONiC/blob/master/doc/SAI_failure_handling/dump_on_sai_failure.md) |
+|			 |				|				| [Config Reload Enhancement](https://github.com/sonic-net/SONiC/blob/master/doc/config_reload/config_reload_enhancement.md) |
 |			 |				|				| Docker migration to Bullseye |
 |			 |				|				| [FIB Suppress Announcements of Routes Not Installed in HW](https://github.com/sonic-net/SONiC/blob/3ae161c4efa4ccab8443d90de3adfd4e7bfc9701/doc/BGP/BGP-supress-fib-pending.md) | 
 |			 |				|				| MDIO IPC Client Library |
-|			 |				|				| PDDF FPGA Device Support |
-|			 |				|				| PDDF S3IP Compliant SysFS Path Support |
-|			 |				|				| PINS Generic SAI Extensions resource monitoring support |
-|			 |				|				| Port breakout feature with CMIS enabled |
+|			 |				|				| [PDDF FPGA Device Support](https://github.com/sonic-net/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
+|			 |				|				| [PDDF S3IP Compliant SysFS Path Support](https://github.com/sonic-net/SONiC/blob/master/doc/platform/brcm_pdk_pddf.md) |
+|			 |				|				| [PINS Generic SAI Extensions resource monitoring support](https://github.com/sonic-net/SONiC/blob/master/doc/crm/Generic_SAI_Extensions_CRM.md) |
+|			 |				|				| [Port breakout feature with CMIS enabled](https://github.com/sonic-net/SONiC/blob/master/doc/dynamic-port-breakout/sonic-dynamic-port-breakout-HLD.md) |
 |			 |				|				| [Preserve CoPP table during fastboot](https://github.com/sonic-net/SONiC/blob/master/doc/copp/Preserve_COPP_tables_to_improve_fast-reboot.md) | 
 |			 |				|				| [Reproducible SONiC web server population script](https://github.com/sonic-net/SONiC/blob/master/doc/sonic-build-system/web_file_server_population_script.md) | 
 |			 |				|				| REST Server DoS Attack Security Fix |
+|			 |				|				| [rsyslog enhancements](https://github.com/iavraham/SONiC/blob/master/doc/syslog/syslog-design.md) |
 |			 |				|				| [SONiC YANG RADIUS Server and RADIUS table](https://github.com/sonic-net/sonic-buildimage/blob/master/src/sonic-yang-models/doc/Configuration.md) | 
 |			 |				|				| SONiC YANG Support for IPv6 Link Local |
 |			 |				|				| [Standalone local clock setting](https://github.com/sonic-net/SONiC/blob/0ab39a3eaece239bbcfc23e73525c954a075096c/doc/Clock%20commands/clock_managment_hld.md) | 
-|			 |				|				| Static Route BFD HLD document |
-|			 |				|				| Switch Port Modes and VLAN CLI Enhancement |
-|			 |				|				| UMF Subscription Infra Phase 1 |
+|			 |				|				| [Static Route BFD HLD document](https://github.com/sonic-net/SONiC/blob/master/doc/static-route/SONiC_static_route_bfd_hld.md) |
+|			 |				|				| [Switch Port Modes and VLAN CLI Enhancement](https://github.com/sonic-net/SONiC/blob/master/doc/vlan/switchport-mode-support/Switchport%20Mode%20and%20VLAN%20CLI%20Enhancement.md) |
+|			 |				|				| [UMF Subscription Infra Phase 1](https://github.com/sonic-net/SONiC/blob/master/doc/mgmt/gnmi/gNMI_Subscription_for_YangData.md) |
 |			 |				|				| UMF Transformer Enhancements and Optimization |
-|			 |				|				| V4/V6 L3 ACL optimization |
+|			 |				|				| [V4/V6 L3 ACL optimization](https://github.com/sonic-net/SONiC/blob/master/doc/acl/Extend-L3V6ACLs.md) |
 |			 |				|				|				  |
 |SONiC.202211| 11/30/2022   |  SAI1.11.0    | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202211) |
 |			 |				|				| [Add syslog message rate limit configuration per container](https://github.com/sonic-net/SONiC/blob/master/doc/syslog/syslog-rate-limit-design.md) |
@@ -120,7 +153,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               |[Upgrade  SONiC init flow](https://github.com/Azure/SONiC/pull/871) |
 | 			 |              |               |VXLAN src port configuration |
 |			 |				|				|				  |
-|SONiC.202106| 06/30/2021   |    SAI1.8.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202106_Release_Notes.md) |  |
+|SONiC.202106| 06/30/2021   |    SAI1.8.1   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202106), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202106_Release_Notes.md) |  |
 | 			 |              |               |  Add FRR running configuration to tech support |
 | 			 |              |               | [Broadcom silicon common config](https://github.com/Azure/SONiC/pull/699) |
 | 			 |              |               | [Dynamic policy based hashing](https://github.com/Azure/SONiC/blob/6af2959ee5829f801409fc833389e78802d5258a/doc/pbh/pbh-design.md) | 
@@ -138,7 +171,7 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Enhanced xcrvd SFP error flow HLD](https://github.com/Azure/SONiC/pull/586) |
 | 			 |              |               | [Entity sensor MIB extension](https://github.com/Azure/SONiC/pull/766)  |
 |			 |				|				|				  |
-|SONiC.202012| 12/31/2020   |    SAI1.7.1  | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202012_Release_Notes.md) |
+|SONiC.202012| 12/31/2020   |    SAI1.7.1   | [Progress Tracking](https://github.com/Azure/SONiC/wiki/Release-Progress-Tracking-202012), [Release Note](https://github.com/Azure/SONiC/blob/master/doc/SONiC_202012_Release_Notes.md) |
 |            |              |               | [Consistent ECMP support (fine grain ECMP)](https://github.com/anish-n/SONiC/blob/e5cdb3d9337026a98d6be5d558126926a4e959e4/doc/ecmp/fine_grained_next_hop_hld.md) |
 |            |              |               | Console Support for SONiC (Hardware)|
 |            |              |               | Console Support for SONiC (SSH forwarding)|
@@ -297,7 +330,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [CMIS Diagnostics](https://github.com/Azure/SONiC/blob/d1633130fa192d99eaa9cc32d9eb6087f45e64e1/doc/sfp-cmis/cmis.md) |
 | 			 |              |				| Config Reload Enhancement: Introduce the Transaction Mechanism - Deferred from 202205 release | 
 |			 |				|				| ConfigDB 100% YANG model - Deferred from 202305 release | 
-| 			 |              |				| Container Hardening - Deferred from 202305 release | 
 | 			 |              |               | [CPU Queues](https://github.com/Azure/SONiC/pull/743) |
 | 			 |              |				| DASH Infra - Deferred from 202305 release | 
 |            |              |             	| DASH – SAI PTF extension for SmartNIC - Deferred from 202205 release |
@@ -313,7 +345,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| Dynamic Load Balancing (DLB) - Deferred from 202211 release | 
 |			 |				|				| ECMP and LAG hashing and IP fields - Deferred from 202211 release |
 | 			 |              |				| ECN and WRED statistics - Deferred from 202305 release | 
-| 			 |              |				| Egress sFlow - Deferred from 202305 release | 
 | 			 |              |               | Enabling IS-IS in the dataplane |
 |            |              |               | Extending Entphysicaltable MIB table |
 |            |              |               | Extend FW debug info in sysdump |
@@ -322,7 +353,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | [Everflow Support on VOQ Chassis](https://github.com/Azure/SONiC/blob/9c08b2f3f77230017c7035ceaf880746cb590d49/doc/voq/everflow.md) |
 | 			 |              |				| EVPN-MH Phase #1 - Deferred from 202205 release | 
 | 			 |              |               | [Fabric Port support for SONiC](https://github.com/Azure/SONiC/blob/2e1f699a3ba1dbf88abeecb192f6bb5e390b8b8a/doc/chassis/fabric.md) |
-| 			 |              |				| Factory reset - Deferred from 202305 release |
 |            |              |               | Flow-based Services (incl. packet DSCP remark) |
 |			 |				|				| Firmware upgrade infra - Deferred from 202211 release | 
 | 			 |              |				| Further extensions and uses of application extension framework | 
@@ -330,7 +360,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 | 			 |              |               | Generic counters (Flow counters) |
 | 			 |              |				| Generic Hash - ECMP and LAG hashing and IP fields - Deferred from 202305 release |
 | 			 |              |				| Global setting to allow IPv6 link-local neighbours to always be programmed | 
-| 			 |              |				| gNMI Master Arbitration - Deferred from 202305 release | 
 | 			 |              |				| gNMI: Save-On-Set - Deferred from 202305 release | 
 | 			 |              |				| HLD for changing teamd expiry timer - Deferred from 202305 release | 
 | 			 |              |				| IEEE 802.1s – Multiple Spanning Tree Support - Deferred from 202305 release |
@@ -356,7 +385,6 @@ Pull requests for features that are not in the roadmap may not be accepted into 
 |			 |				|				| MMU incremental config update - Deferred from 202211 release|
 |			 |				|				| Neighbor Enhancement - Nbrmgrd ARP refresh for router port - Deferred from 202211 release |  
 | 			 |              |				| Neigh refresh - Deferred from 202305 release |
-| 			 |              |				| NTP : Additional NTP configuration knobs + NTP server provisioning - Deferred from 202305 release | 
 | 			 |              |               | [NVGRE/GRE](https://github.com/Azure/SONiC/pull/869) | 
 |			 |				|				| Operator security profile - Deferred from 202305 release |
 | 			 |              |				| P4 Runtime State Cache - Deferred from 202305 release | 
