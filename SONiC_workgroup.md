@@ -194,9 +194,9 @@ This group will focus on enabling SONiC to support MPLS.
 
 ### SONiC Yang Subgroup
 
-Join the mailing list sonic-yang-subgroup@googlegroups.com <br>
-Workgroup [SONiC Yang Subgroup](https://groups.google.com/g/sonic-yang-subgroup) <br>
-***Current Status : Active***
+Join the mailing list umf-working-group+subscribe@lists.sonicfoundation.dev <br>
+Workgroup [SONiC Yang Subgroup](https://lists.sonicfoundation.dev/g/umf-working-group) <br>
+***Current Status : [Merged with UMF workgroup](https://lists.sonicfoundation.dev/g/umf-working-group)***
 
 ##### SONiC Yang Subgroup Charter
 To focus on implementing SONiC Yang
