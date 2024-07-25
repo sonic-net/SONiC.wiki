@@ -14,19 +14,19 @@
 
 ### Q: Is SONiC a Linux distribution?
 
-**A**: No. SONiC is Linux-based, but is not a distribution by itself. Today, SONiC runs on Debian Jessie. SONiC has also been ported to Ubuntu (as a snap). 
+**A**: No. SONiC is Linux-based, but is not a distribution by itself. Today, SONiC runs on Debian. SONiC has also been ported to Ubuntu (as a snap). 
 
 ----------
 
 ### Q: How can I get SONiC?
 
-**A**: If you clone the [sonic-buildimage repo](https://github.com/Azure/sonic-buildimage) and follow the instructions there, you should be able to produce the SONiC image yourself. Our Jenkins server also produces a regular build. So you can download the image there as well. The list of supported devices and ASICs are maintained [here](https://github.com/Azure/SONiC/wiki/Supported-Devices-and-Platforms). 
+**A**: If you clone the [sonic-buildimage repo](https://github.com/Azure/sonic-buildimage) and follow the instructions there, you should be able to produce the SONiC image yourself. Our build pipeline also produces a [regular build](https://sonic-build.azurewebsites.net/ui/sonic/pipelines?buildType=all). So you can download the image there as well. The list of supported devices and ASICs are maintained [here](https://sonic-net.github.io/SONiC/Supported-Devices-and-Platforms.html). 
 
 ----------
 
 ### Q: How can I get the SONiC source code?
 
-**A**: SONiC is fully open-sourced on GitHub, and distributed under Apache License. It is maintained as multiple repositories instead of a single big repo for manageability reasons. The list of SONiC source code repos is maintained [here](https://github.com/Azure/SONiC/blob/gh-pages/sourcecode.md). 
+**A**: SONiC is fully open-sourced on GitHub, and distributed under Apache License. It is maintained as multiple repositories instead of a single big repo for manageability reasons. The list of SONiC source code repos is maintained [here](https://github.com/sonic-net/SONiC/blob/master/sourcecode.md). 
 
 ----------
 
@@ -38,7 +38,7 @@
 
 ### Q: Does SONiC offer Linux options, and/or can it be customized?
 
-**A**: Today (March, 2017) SONiC requires Linux kernel 3.16.  We built and tested on Debian Linux, but theoretically any distribution could be supported.  It is fully open sourced and can be customized by users.  A contributor’s guide is posted to cover how to add documentation and code as well as report and fix bugs. 
+**A**: We built and tested on Debian Linux, but theoretically any distribution could be supported.  It is fully open sourced and can be customized by users.  [A contributor’s guide](https://github.com/sonic-net/SONiC/wiki/Becoming-a-contributor) is posted to cover how to add documentation and code as well as report and fix bugs. 
 
 ----------
 
@@ -48,7 +48,7 @@
 
 **A**: SONiC supports all the ASICs that are supported by SAI. Those ASICs are available via various switch hardware through both ODMs and OEMs. Currently, SONiC focuses on single ASIC devices. 
 
-   You can find a full list of supported devices and platforms [here](https://github.com/Azure/SONiC/wiki/Supported-Devices-and-Platforms). 
+   You can find a full list of supported devices and platforms [here](https://sonic-net.github.io/SONiC/Supported-Devices-and-Platforms.html). 
 
 ----------
 
@@ -60,7 +60,7 @@
 
 ### Q. How can I port SONiC to a new device?
 
-**A**. Please follow the [porting guide](https://github.com/Azure/SONiC/wiki/Porting-Guide). 
+**A**. Please follow the [porting guide](https://github.com/sonic-net/SONiC/wiki/Porting-Guide). 
 
 ----------
 
@@ -72,7 +72,7 @@
 
 ### Q. How many devices are running SONiC?
 
-**A**. The deployment is growing from one data center to cross regions.  We plan to rapidly expand SONiC deployment over the coming months. 
+**A**. SONiC has been deployed globally by top cloud service providers, enterprises, large telecom service providers, retailers, online service providers, campus etc large, medium and small organizations.
 
 ----------
 
@@ -95,7 +95,7 @@ Microsoft has no plans to sell SONiC to customers or provide any network enginee
 
 ### Q. How can I contribute to SONiC? 
 
-**A**. SONiC welcome collaboration with the community in many different capacities.  Please check the contributor's guide for details: https://github.com/Azure/SONiC/wiki
+**A**. SONiC welcome collaboration with the community in many different capacities.  Please check the contributor's guide for details: https://github.com/sonic-net/SONiC/wiki/Becoming-a-contributor
 
 ### Q. How can I rerun a build for my PR? 
 
