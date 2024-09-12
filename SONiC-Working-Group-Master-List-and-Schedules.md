@@ -1,5 +1,4 @@
-
-| Working Group  | Owner | Co-Owner |
+| Working Group  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
