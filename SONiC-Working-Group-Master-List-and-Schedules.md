@@ -5,4 +5,4 @@
 | SONiC Smartswitch | Guohan Lu | Riff Jiang, Murali Venkat, Napur Jian | Thursdays; alternating morning and evening | [Link](sonic-smartswitch@lists.sonicfoundation.dev) | *Insert Join Link Once Created* |
 | SONiC Chassis | Rita Hui | N/A| Every Wed 10am PST | *Insert Mailing List Once Created* | *Insert Join Link Once Created* |
 | SONiC Unified Managemnet Framework (UMF) | Shashank Neelam | Anand Kumar, Kwan Kim | 4th Wednesday of the month, 8:30 - 9:30am PST | *Insert Mailing List Once Created* | *Insert Join Link Once Created* |
-| SONiC Optical Transport Network (OTN) |
+| SONiC Optical Transport Network (OTN) | Chongjin XIE | Yawei Yin | Bi-weekly Tueday 7AM | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-otn) | *Insert Join Link Once Created* |
