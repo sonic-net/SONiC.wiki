@@ -6,3 +6,9 @@
 | SONiC Chassis | Rita Hui | N/A| Every Wed 10am PST | *Insert Mailing List Once Created* | *Insert Join Link Once Created* |
 | SONiC Unified Managemnet Framework (UMF) | Shashank Neelam | Anand Kumar, Kwan Kim | 4th Wednesday of the month, 8:30 - 9:30am PST | *Insert Mailing List Once Created* | *Insert Join Link Once Created* |
 | SONiC Optical Transport Network (OTN) | Chongjin XIE | Yawei Yin | Bi-weekly Tueday 7AM | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-otn) | *Insert Join Link Once Created* |
+|SONiC Routing WG | Eddie Ruan (Alibaba) | Patrice Brisette (Cisco) Syed Hasan Raza (Broadcom) Kumaresh Perumal (Microsoft) | Every Thursday 5:30PM PST | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-routing) | [Join/Registration Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/98666115990?password=e49403f0-0fe1-4dd3-a976-d7fb11f24c2d) |
+| SONiC Common Infrastructure | Arvindsrinivasan Lakshminarasimahn | Nazarii Gnydyn | every 2 weeks on Mondays at 8am PST | *Insert Mailing List Once Created* | *Insert Join Link Once Created* |
+| SONiC Pens WG | Madhu Paluru | Sutharsan S | Bi weekly Monday's 9-10 am PST | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-pens-lab) | [Join/Registration Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/93042804249?password=179075a6-61fe-448e-b4bc-638ea6b6a7ea) |
+| SONiC Virtual Data Plane WG (VDP) | Murali Venkat | Yue Gao, Bendrapu Balaiah | *Insert Time Once Available* | [Link](https://lists.sonicfoundation.dev/g/virtual-data-plane) | *Insert Join Link Once Created* |
+| SONiC Security | Yangzhao Zhang | No Co-Owner| *No Meeting Time Currently* | [Link](https://lists.sonicfoundation.dev/g/security) | *Insert Join Link Once Created* |
+| SONiC Dash WG | Kristina Moore | Gerald DeGrace | Weekly Wednesday 9AM PST | *Insert Mailing List Once Created* | *Insert Join Link Once Created* | 
