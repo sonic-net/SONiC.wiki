@@ -4,7 +4,7 @@ SONiC is an open source project for network routers and switches.
 
 ### SONiC Working Group Master List
 
-* [[Master List Link](https://github.com/sonic-net/SONiC/wiki/SONiC-Working-Group-Master-List-and-Schedules)]
+* [Master List Link](https://github.com/sonic-net/SONiC/wiki/SONiC-Working-Group-Master-List-and-Schedules)
 
 ### For Users
 
