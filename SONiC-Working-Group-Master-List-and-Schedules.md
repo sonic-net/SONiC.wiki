@@ -11,4 +11,4 @@
 | SONiC Pens WG | Madhu Paluru | Sutharsan S | Bi weekly Monday's 9-10 am PST | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-pens-lab) | [Join/Registration Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/93042804249?password=179075a6-61fe-448e-b4bc-638ea6b6a7ea) |
 | SONiC Virtual Data Plane WG (VDP) | Murali Venkat | Yue Gao, Bendrapu Balaiah | *Insert Time Once Available* | [Link](https://lists.sonicfoundation.dev/g/virtual-data-plane) | *Insert Join Link Once Created* |
 | SONiC Security | Yangzhao Zhang | No Co-Owner| *No Meeting Time Currently* | [Link](https://lists.sonicfoundation.dev/g/security) | *Insert Join Link Once Created* |
-| SONiC Dash WG | Kristina Moore | Gerald DeGrace | Weekly Wednesday 9AM PST | *Insert Mailing List Once Created* | *Insert Join Link Once Created* | 
+| SONiC Dash WG | Kristina Moore | Gerald DeGrace | Weekly Wednesday 9AM PST | [Link](https://lists.sonicfoundation.dev/g/SONiC-Dash) | *Insert Join Link Once Created* | 
