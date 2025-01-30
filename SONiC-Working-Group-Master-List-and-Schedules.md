@@ -7,7 +7,7 @@
 | SONiC Unified Managemnet Framework (UMF) | Shashank Neelam | Anand Kumar, Kwan Kim | 4th Wednesday of the month, 8:30 - 9:30am PST | [Link](https://lists.sonicfoundation.dev/g/umf-working-group) | [Join/Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/99383490951?password=d309e84f-887c-496d-b230-d5d928948b04) |
 | SONiC Optical Transport Network (OTN) | Chongjin XIE | Yawei Yin | Bi-weekly Tueday 7AM | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-otn) | [Join/Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/96333742157?password=0a05d426-b42f-46ba-a21c-4261a4cb8b7f) |
 |SONiC Routing WG | Eddie Ruan (Alibaba) | Patrice Brisette (Cisco) Syed Hasan Raza (Broadcom) Kumaresh Perumal (Microsoft) | Every Thursday 5:30PM PST | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-routing) | [Join/Registration Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/98666115990?password=e49403f0-0fe1-4dd3-a976-d7fb11f24c2d) |
-|SONiC Routing: PhoenixWing Testing | Eddie Ruan (Alibaba) | N/A | Every Wednesday at 9:00pm PST (12 occurances until 12/4/24 | N/A | [Join/Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/98666115990?password=e49403f0-0fe1-4dd3-a976-d7fb11f24c2d) 
+|SONiC Routing: PhoenixWing Testing | Eddie Ruan - eddie.ruan@alibaba-inc.com | N/A | Every Wednesday at 9:00pm PST (12 occurances until 12/4/24 | N/A | [Join/Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/98666115990?password=e49403f0-0fe1-4dd3-a976-d7fb11f24c2d) 
 | SONiC Common Infrastructure | Arvindsrinivasan Lakshminarasimahn | Nazarii Gnydyn | every 2 weeks on Mondays at 8am PST | [Link](https://lists.sonicfoundation.dev/g/sonic-common-infra) | *Insert Join Link Once Created* |
 | SONiC Pens WG | Madhu Paluru | Sutharsan S | Bi weekly Monday's 9-10 am PST | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-pens-lab) | [Join/Registration Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/93042804249?password=179075a6-61fe-448e-b4bc-638ea6b6a7ea) |
 | SONiC Virtual Data Plane WG (VDP) | Murali Venkat | Yue Gao, Bendrapu Balaiah | *Insert Time Once Available* | [Link](https://lists.sonicfoundation.dev/g/virtual-data-plane) | *Insert Join Link Once Created* |
@@ -15,4 +15,4 @@
 | SONiC Dash WG | Kristina Moore | Gerald DeGrace | Weekly Wednesday 9AM PST | [Link](https://lists.sonicfoundation.dev/g/SONiC-Dash) | *Insert Join Link Once Created* | 
 | SONiC-Documentation-Workgroup | Xin Liu | NA | Weekly Tuesday 9:30 PM PST | [Link](https://groups.google.com/g/sonic-documentation-workgroup) | *Insert Join Link Once Created* | 
 | SONiC AI Working Group | Yangzhao Zhang | NA | Every 2 weeks on Thursday from 1pm to 2pm EST | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-ai) | *Insert Join Link Once Created* | 
-| SONiC Scale Up WG | Eddie Ruan (Alibaba) | G
+| SONiC Scale Up WG | Eddie Ruan - eddie.ruan@alibaba-inc.com | Guohan Lu - gulv@microsoft.com | Weekly Tuesday 6pm PST | 
