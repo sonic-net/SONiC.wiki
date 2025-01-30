@@ -15,3 +15,4 @@
 | SONiC Dash WG | Kristina Moore | Gerald DeGrace | Weekly Wednesday 9AM PST | [Link](https://lists.sonicfoundation.dev/g/SONiC-Dash) | *Insert Join Link Once Created* | 
 | SONiC-Documentation-Workgroup | Xin Liu | NA | Weekly Tuesday 9:30 PM PST | [Link](https://groups.google.com/g/sonic-documentation-workgroup) | *Insert Join Link Once Created* | 
 | SONiC AI Working Group | Yangzhao Zhang | NA | Every 2 weeks on Thursday from 1pm to 2pm EST | [Link](https://lists.sonicfoundation.dev/g/sonic-wg-ai) | *Insert Join Link Once Created* | 
+| SONiC Scale Up WG | Eddie Ruan (Alibaba) | G
