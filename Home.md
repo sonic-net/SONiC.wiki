@@ -2,6 +2,10 @@
 
 SONiC is an open source project for network routers and switches. 
 
+### PCC SONiC Public Calendar
+
+* [Public Calendar Link](https://zoom-lfx.platform.linuxfoundation.org/meetings/sonic-foundation?view=week)
+
 ### SONiC Working Group Master List
 
 * [Master List Link](https://github.com/sonic-net/SONiC/wiki/SONiC-Working-Group-Master-List-and-Schedules)
