@@ -64,11 +64,12 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 ## Development Process
 
 ### Design
-1. Create the file as MD (markdown) format by using template https://github.com/sonic-net/SONiC/blob/master/doc/hld_template.md;
-2. Send as a pull request to https://github.com/sonic-net/SONiC/pulls;
-3. Go through community design review;
-4. Once approved, the doc will be merged to https://github.com/sonic-net/SONiC repo;
-5. The doc will be published on SONiC WiKi;
+1. Plan your feature early and put it to the community release plan
+2. Create the file as MD (markdown) format by using template https://github.com/sonic-net/SONiC/blob/master/doc/hld_template.md;
+3. Send as a pull request to https://github.com/sonic-net/SONiC/pulls;
+4. Go through community design review;
+5. Once approved, the doc will be merged to https://github.com/sonic-net/SONiC repo;
+6. The doc will be published on SONiC WiKi;
 
 ###  Code
 1. Code the feature and raise a pull request
