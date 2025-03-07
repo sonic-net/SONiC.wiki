@@ -1,6 +1,6 @@
 ## Steps
 ### Present to TSC
-* Coordinate with TSC Members and Lucy Hyde (lhyde@linuxfoundation.org) to present at an upcoming TSC meeting
+* Coordinate with TSC Members and Evan Harrison <eharrison@linuxfoundation.org> to present at an upcoming TSC meeting
 * Include the following information: Name, Description, Proposed Maintainers
 * Receive consensus from TSC vote
 
@@ -8,7 +8,7 @@
 * Open a GitHub Issue via the following steps:
     * [Open a new GitHub issue](https://github.com/sonic-net/SONiC/issues/new/choose)
     * Select Workgroup Request
-* Once complete, Lucy will close the issue and send notification
+* Once complete, Evan will close the issue and send notification
 * Update the [Roster of Working Groups](https://github.com/sonic-net/SONiC/wiki/Roster-of-Working-Groups)
 * Send a notification email to the TSC Mailing List (sonic-tsc@lists.sonicfoundation.dev) with first meeting information and new mailing list information
 
