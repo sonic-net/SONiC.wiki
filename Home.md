@@ -39,6 +39,7 @@ SONiC is an open source project for network routers and switches.
 * [Github Project Adoption Guideline](https://github.com/sonic-net/SONiC/blob/master/Github%20Project%20Adoption%20Guideline.md)
 * [SONiC Feature Quality Definition](https://github.com/sonic-net/SONiC/blob/master/doc/SONiC%20feature%20quality%20definition.md)
 * [SONiC Community and Workgroup meetings](https://sonic-net.github.io/SONiC/Calendar.html)
+* [SONiC Workgroup List](https://github.com/sonic-net/SONiC/wiki/SONiC-Working-Group-Master-List-and-Schedules)
 * [SONiC Community HLD Review Agenda](https://calendar.google.com/calendar/)
 * [SONiC Debian Upgrade Cadence](https://github.com/sonic-net/SONiC/blob/master/doc/debian_upgrade/SONiC_Debian_Upgrade_Cadence.md)
 * [Special-Characters-and-Escaping](https://github.com/sonic-net/SONiC/wiki/Special-Characters-and-Escaping)
