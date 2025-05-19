@@ -19,7 +19,7 @@
   * [[Developing Guide]]
   * [SONiC on Chassis](https://github.com/sonic-net/SONiC/wiki/SONiC-Chassis-Subgroup)
   * [[SAI]]
-  * [[Design Spec]](https://github.com/sonic-net/SONiC/wiki/Design-Specs)
+  * [Design Spec](https://github.com/sonic-net/SONiC/wiki/Design-Specs)
 
 * [[Sonic Roadmap Planning]]
 * [Report Issues](https://github.com/sonic-net/SONiC/issues)
