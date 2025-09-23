@@ -92,7 +92,7 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
       </tr>
       <tr>
         <td>11:20</td>
-        <td colspan="4" align="center">TSC Panel (each member to provide a name for the panel)</td>
+        <td colspan="4" align="center">TSC Panel & Q/A</td>
       </tr>
       <tr>
         <td>12:00</td>
