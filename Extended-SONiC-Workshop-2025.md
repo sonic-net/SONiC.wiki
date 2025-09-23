@@ -1,4 +1,10 @@
-On October 17, 2025, we invite you to Google's MP3 Building in Sunnyvale, CA, for a full day dedicated to innovation and collaboration. [Pre-registration is required.](https://community.linuxfoundation.org/e/mrv9nh/)
+On **October 17, 2025**, we invite you to Google's MP3 Building in Sunnyvale, CA, for a full day dedicated to innovation and collaboration. [Pre-registration is required.](https://community.linuxfoundation.org/e/mrv9nh/)
+
+**Morning Program**: Kickstart your day with their insightful submitted talks from industry leaders and SONiC experts that will inspire and educate you. The program includes several tracks covering Developer Experience, Virtual Data Plane (VDP), Telemetry, Platform, and Routing.
+
+**Afternoon Breakout Sessions**: Engage in stimulating in-person working group sessions designed to foster collaboration and innovation among peers. Many working groups are planning to host a meeting.
+
+This workshop is perfectly timed with the OCP Global Summit earlier in the week, ensuring a robust mix of attendees from across the globe. It’s a prime chance to expand your network and dive deep into SONiC’s future.  
 
 ### Agenda
 
