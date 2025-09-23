@@ -92,7 +92,7 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
       </tr>
       <tr>
         <td>11:20</td>
-        <td colspan="4" align="center">TSC Panel & Q/A</td>
+        <td colspan="4" align="center">Panel: SONiC TSC</td>
       </tr>
       <tr>
         <td>12:00</td>
