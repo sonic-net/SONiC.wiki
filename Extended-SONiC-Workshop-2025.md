@@ -1,6 +1,5 @@
 On October 17, 2025, we invite you to Google's MP3 Building in Sunnyvale, CA, for a full day dedicated to innovation and collaboration.  
-
-[Pre-registration required](https://community.linuxfoundation.org/e/mrv9nh/)
+[Pre-registration is required.](https://community.linuxfoundation.org/e/mrv9nh/)
 
 ### Agenda
 
