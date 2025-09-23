@@ -23,6 +23,7 @@ Here is possible scenario:
    docker exec -it syncd bash
    supervisorctl stop supervisor-proc-exit-listener
    supervisorctl stop syncd
+   pkill syncd
    redis-cli flushall
    /usr/bin/syncd
    ```
