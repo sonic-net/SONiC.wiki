@@ -10,9 +10,9 @@ The SONiC Community Lab operates as a dedicated testbed to facilitate community-
 
 ## 2. User Eligibility and Definition
 
-Access to the lab's infrastructure is categorized into **Human Users** and **Automated Systems**.
+Access to the lab's infrastructure is categorized into human users and automated systems.
 
-### 2.1. Human User Definition
+### 2.1. SONiC Community Lab User
 
 A SONiC Community Lab User is defined as any member of the community who has been granted access to one or more specific testbeds by the Point of Contact (PoC) from the company or vendor that provided the hardware.
 
@@ -37,7 +37,7 @@ Remote connectivity is the primary means of interaction. Users are strictly proh
 
 | Access Type | Primary Use Case | VPN Protocol / Scope | Authorization Requirement |
 | ----------- | ---------------- | -------------------- | ------------------------- |
-| Human User | Individual debugging and manual testing | OpenVPN. Limited to a subset of equipment (vendor-specific isolation) as authorized by the hardware provider's PoC.| Access list managed by the Hardware Provider's PoC. Credentials provided by UNH-IOL. |
+| SONiC Community Lab User | Individual debugging and manual testing | OpenVPN. Limited to a subset of equipment (vendor-specific isolation) as authorized by the hardware provider's PoC.| Access list managed by the Hardware Provider's PoC. Credentials provided by UNH-IOL. |
 | Automated System | Continuous Integration (CI/CD) and test orchestration. Not for human use. | IPSec Tunnels (or similar Site-to-Site VPN). Provides full access to all equipment needed for test automation. | New connections require an explicit vote from the SONiC TSC. |
 
 Examples of Automated Systems:
@@ -64,4 +64,4 @@ The Community Testbed Group and UNH-IOL staff manage the daily operation and mai
 
 ### 4.2. Lab Contact
 
-For all initial support requests related to access, connectivity, or hardware availability, and to submit updates to the Human User access list, please contact: `nfv-lab@iol.unh.edu`
+For all initial support requests related to access, connectivity, or hardware availability, and to submit updates to the SONiC Community Lab User access list, please contact: `nfv-lab@iol.unh.edu`
