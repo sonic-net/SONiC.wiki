@@ -43,7 +43,7 @@ SONiC is an open source project for network routers and switches.
 * [SONiC Community HLD Review Agenda](https://calendar.google.com/calendar/)
 * [SONiC Debian Upgrade Cadence](https://github.com/sonic-net/SONiC/blob/master/doc/debian_upgrade/SONiC_Debian_Upgrade_Cadence.md)
 * [Special-Characters-and-Escaping](https://github.com/sonic-net/SONiC/wiki/Special-Characters-and-Escaping)
-* [[SONiC Hardware Testing Lab at UNH-IOL]]
+* [[SONiC Hardware Testing Lab @ UNH]]
 
 ### Report Issues
 
