@@ -1,5 +1,3 @@
-# SONiC Community Lab Access Policy
-
 This policy defines the requirements and procedures for remote and physical access to the SONiC Community Hardware Testing Lab, hosted and maintained by the University of New Hampshire Interoperability Lab (**UNH-IOL**) on behalf of the Linux Foundation SONiC Project.
 
 ## 1. Goal and Scope
