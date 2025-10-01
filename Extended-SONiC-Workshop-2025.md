@@ -25,7 +25,7 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
       </tr>
       <tr>
         <td>8:20</td>
-        <td colspan="4" align="center">Welcome Note: Engin Akin (Google)</td>
+        <td colspan="4" align="center">Welcome Note: Mythil Raman (Google)</td>
       </tr>
       <tr>
         <td>
