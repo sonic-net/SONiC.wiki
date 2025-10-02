@@ -35,7 +35,7 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
       </tr>
       <tr>
         <td>8:30</td>
-        <td>SONiC Master Branch Stability - Challenges and Potential Solutions</td>
+        <td>SONiC Mainline Branch Stability - Challenges and Potential Solutions</td>
         <td>Kartik Chandran (Arista), Bhagat Janarthanan (Google)</td>
         <td>Enhancing Network Scalability, Flexibility and Reliability: Decoupling RIB and FIB in SONiC</td>
         <td>Patrice Brissette (Cisco), Eddie Ruan (Alibaba)</td>
