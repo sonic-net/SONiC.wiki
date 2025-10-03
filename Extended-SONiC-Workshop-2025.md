@@ -20,11 +20,12 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
     <tbody>
       <tr>
         <td>8:00</td>
-        <td colspan="2" align="center"><b>Registration & Light Breakfast</b></td>
+        <td colspan="2" align="center"><b>Registration & Light Breakfast</b><br />
+            <i>Note: The building does not open until 8am.</i></td>
       </tr>
       <tr>
         <td>8:20</td>
-        <td colspan="2" align="center">Welcome: Mythil Raman (Sr. Director, Google)</td>
+        <td colspan="2" align="center"><b>Welcome</b>: Mythil Raman (Sr. Director, Google)</td>
       </tr>
       <tr>
         <td>
