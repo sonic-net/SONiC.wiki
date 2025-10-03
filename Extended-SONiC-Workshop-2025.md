@@ -171,4 +171,4 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
     </tbody>
   </table>
 
-Workshop concludes at 3pm.
+The Extended SONiC Workshop ends at 3pm.
