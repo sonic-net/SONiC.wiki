@@ -8,97 +8,96 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
 
 ### Agenda
 
+#### Morning Talks
   <table>
     <thead>
       <tr>
-        <th>Start Time</th>
-        <th>Session Title</th>
-        <th>Speaker(s)</th>
-        <th>Session Title</th>
-        <th>Speaker(s)</th>
+        <th>Start</th>
+        <th>Session</th>
+        <th>Session</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td>8:00</td>
-        <td colspan="4" align="center"><b>Registration</b></td>
+        <td colspan="2" align="center"><b>Registration & Light Breakfast</b></td>
       </tr>
       <tr>
         <td>8:20</td>
-        <td colspan="4" align="center">Welcome Note: Mythil Raman (Sr. Director, Google)</td>
+        <td colspan="2" align="center">Welcome: Mythil Raman (Sr. Director, Google)</td>
       </tr>
       <tr>
         <td>
         </td>
-        <td colspan="2" align="center"><b>Room 1</b></td>
-        <td colspan="2" align="center"><b>Room 2</b></td>
+        <td align="center"><b>Room 1</b></td>
+        <td align="center"><b>Room 2</b></td>
       </tr>
       <tr>
         <td>8:30</td>
-        <td>SONiC Mainline Branch Stability - Challenges and Potential Solutions</td>
-        <td>Kartik Chandran (Arista), Bhagat Janarthanan (Google)</td>
-        <td>Enhancing Network Scalability, Flexibility and Reliability: Decoupling RIB and FIB in SONiC</td>
-        <td>Patrice Brissette (Cisco), Eddie Ruan (Alibaba)</td>
+        <td><b>SONiC Mainline Branch Stability - Challenges and Potential Solutions</b><br />
+            Kartik Chandran (Arista), Bhagat Janarthanan (Google)</td>
+        <td><b>Enhancing Network Scalability, Flexibility and Reliability: Decoupling RIB and FIB in SONiC</b><br />
+            Patrice Brissette (Cisco), Eddie Ruan (Alibaba)</td>
       </tr>
       <tr>
         <td>8:50</td>
-        <td>Using BTRFS and its features for a compact and resilient SONiC image</td>
-        <td>Saikrishna Arcot (Microsoft), Vaibhav Hemant Dixit (Microsoft)</td>
-        <td>Leveraging SONiC for real-time adaptive routing in AI-centric Leaf-Spine Fabrics</td>
-        <td>Jeff Chen (Marvell), Jithender Reddy (Marvell)</td>
+        <td><b>Using BTRFS and its features for a compact and resilient SONiC image</b><br />
+            Saikrishna Arcot (Microsoft), Vaibhav Hemant Dixit (Microsoft)</td>
+        <td><b>Leveraging SONiC for real-time adaptive routing in AI-centric Leaf-Spine Fabrics</b><br />
+            Jeff Chen (Marvell), Jithender Reddy (Marvell)</td>
       </tr>
       <tr>
         <td>9:10</td>
-        <td>Modernizing SONiC Builds to improve performance and reliability</td>
-        <td>Brian O'Connor (Google)</td>
-        <td>Live patching service via LibCare on white box devices</td>
-        <td>Kang Jiang (Alibaba)</td>
+        <td><b>Modernizing SONiC Builds to improve performance and reliability</b><br />
+            Brian O'Connor (Google)</td>
+        <td><b>Live patching service via LibCare on white box devices</b><br />
+            Kang Jiang (Alibaba)</td>
       </tr>
       <tr>
         <td>9:30</td>
-        <td colspan="4" align="center"><b>Break</b></td>
+        <td colspan="2" align="center"><b>Break</b></td>
       </tr>
       <tr>
         <td>9:45</td>
-        <td>SONiC-on-Bare Metal: How Lightweight Can SONiC Be While Still Remaining SONiC?</td>
-        <td>Leonid Khedyk (PLVision), Taras Chornyi (PLVision)</td>
-        <td>SONiC gNOI: Advancing Standardized- API-Driven Operations for Open Networking</td>
-        <td>Neha Das (Google), Dawei Huang (Microsoft)</td>
+        <td><b>SONiC-on-Bare Metal: How Lightweight Can SONiC Be While Still Remaining SONiC?</b><br />
+            Leonid Khedyk (PLVision), Taras Chornyi (PLVision)</td>
+        <td><b>SONiC gNOI: Advancing Standardized- API-Driven Operations for Open Networking</b><br />
+            Neha Das (Google), Dawei Huang (Microsoft)</td>
       </tr>
       <tr>
         <td>10:05</td>
-        <td>Aktive: KNE multi-node virtual testbeds</td>
-        <td>Sonika Jindal (Google), Marcus Hines (Google)</td>
-        <td>Network impact for Distributed Inferencing</td>
-        <td>Udhaya chandran Shanmugam (Dell)</td>
+        <td><b>Aktive: KNE multi-node virtual testbeds</b><br />
+            Sonika Jindal (Google), Marcus Hines (Google)</td>
+        <td><b>Network impact for Distributed Inferencing</b><br />
+            Udhaya chandran Shanmugam (Dell)</td>
       </tr>
       <tr>
         <td>10:25</td>
-        <td>High-fidelity simulation of deployed DCI routers based on Cisco NGDP</td>
-        <td>Shenglin Zhu (Alibaba), Feng Xue (Cisco)</td>
-        <td>HFT: High frequency telemetry for SONiC</td>
-        <td>Ze Gan (Microsoft), Janet Cui (Microsoft)</td>
+        <td><b>High-fidelity simulation of deployed DCI routers based on Cisco NGDP</b><br />
+            Shenglin Zhu (Alibaba), Feng Xue (Cisco)</td>
+        <td><b>HFT: High frequency telemetry for SONiC</b><br />
+            Ze Gan (Microsoft), Janet Cui (Microsoft)</td>
       </tr>
       <tr>
         <td>10:45</td>
-        <td>In-Service SONiC Upgrade</td>
-        <td>Manas Kumar Mandal (Cisco), Jihong LI (Cisco)</td>
-        <td>Standardizing Network Observability: Mirror-on-Drop with Dropmon</td>
-        <td>Ravindranath C Kanakarajan (Marvell), Madhu Paluru (Aviz Networks)</td>
+        <td><b>In-Service SONiC Upgrade</b><br />
+            Manas Kumar Mandal (Cisco), Jihong LI (Cisco)</td>
+        <td><b>Standardizing Network Observability: Mirror-on-Drop with Dropmon</b><br />
+            Ravindranath C Kanakarajan (Marvell), Madhu Paluru (Aviz Networks)</td>
       </tr>
       <tr>
         <td>11:05</td>
-        <td colspan="4" align="center"><b>Break</b></td>
+        <td colspan="2" align="center"><b>Break</b></td>
       </tr>
       <tr>
         <td>11:20</td>
-        <td colspan="4" align="center">Panel: SONiC TSC</td>
+        <td colspan="2" align="center">Panel: SONiC TSC</td>
       </tr>
       <tr>
         <td>12:00</td>
-        <td colspan="4" align="center"><b>Lunch</b></td>
+        <td colspan="2" align="center"><b>Lunch</b></td>
       </tr>
-      <tr>
+      <!-- tr>
         <td>
         </td>
         <td align="center"><b>Room 2</b></td>
@@ -135,6 +134,41 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
       <tr>
         <td>15:00</td>
         <td colspan="4" align="center">Private TSC Meeting (Invite Only / 90 min)</td>
+      </tr -->
+    </tbody>
+  </table>
+
+#### Afternoon Working Group Meetings
+  <table>
+    <thead>
+      <tr>
+        <th>Room</th>
+        <th>1pm Session</th>
+        <th>2pm Session</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Room 2</td>
+        <td><b>Test</b><br \>Kartik Chandran (Arista)</td>
+        <td><b>Virtual Data Plane (VDP)</b><br \>Murali Venkat (Cisco), Max Xiao (Arista)</td>
+      </tr>
+      <tr>
+        <td>Room 3</td>
+        <td><b>Layer-1</b><br \>Bobby McGonigle (Nexthop AI)</td>
+        <td><b>SmartSwitch</b><br \>Riff Jiang (Microsoft)</td>
+      </tr>
+      <tr>
+        <td>Room 4</td>
+        <td><b>Routing</b><br \>Patrice Brissette (Cisco), Eddie Ruan (Alibaba)</td>
+        <td><b>Unified Management Framework (UMF)</b><br \>Shashank Neelam (Google)</td>
+      </tr>
+      <tr>
+        <td>Room 5</td>
+        <td><b>Platform OS</b><br \>Saikrishna Arcot (Microsoft), Lotus Fenn (Nexthop AI)</td>
+        <td><b>Chassis</b><br \>Eswaran Baskaran (Nexthop AI)</td>
       </tr>
     </tbody>
   </table>
+
+Workshop concludes at 3pm.
