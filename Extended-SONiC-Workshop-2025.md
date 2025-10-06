@@ -92,50 +92,12 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
       </tr>
       <tr>
         <td>11:20</td>
-        <td colspan="2" align="center">Panel: SONiC TSC</td>
+        <td colspan="2" align="center"><b>Panel</b>: SONiC TSC</td>
       </tr>
       <tr>
         <td>12:00</td>
         <td colspan="2" align="center"><b>Lunch</b></td>
       </tr>
-      <!-- tr>
-        <td>
-        </td>
-        <td align="center"><b>Room 2</b></td>
-        <td align="center"><b>Room 3</b></td>
-        <td align="center"><b>Room 4</b></td>
-        <td align="center"><b>Room 5</b></td>
-      </tr>
-      <tr>
-        <td>13:00</td>
-        <td>WG 1: TBD</td>
-        <td>WG 2: TBD</td>
-        <td>WG 3: TBD</td>
-        <td>WG 4: TBD</td>
-      </tr>
-      <tr>
-        <td>13:50</td>
-        <td colspan="4" align="center"><b>Break</b></td>
-      </tr>
-      <tr>
-        <td>14:00</td>
-        <td>WG 5: TBD</td>
-        <td>WG 6: TBD</td>
-        <td>WG 7: TBD</td>
-        <td>WG 8: TBD</td>
-      </tr>
-      <tr>
-        <td>14:50</td>
-        <td colspan="4" align="center"><b>Break</b></td>
-      </tr>
-      <tr>
-        <td>15:00</td>
-        <td colspan="4" align="center"><i>End of Workshop</i></td>
-      </tr>
-      <tr>
-        <td>15:00</td>
-        <td colspan="4" align="center">Private TSC Meeting (Invite Only / 90 min)</td>
-      </tr -->
     </tbody>
   </table>
 
