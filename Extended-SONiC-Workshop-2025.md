@@ -95,6 +95,10 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
         <td colspan="2" align="center"><b>Panel</b>: SONiC TSC</td>
       </tr>
       <tr>
+        <td>11:55</td>
+        <td colspan="2" align="center"><b>Closing Remarks</b>: Ming Tan, Engineering Director</td>
+      </tr>
+      <tr>
         <td>12:00</td>
         <td colspan="2" align="center"><b>Lunch</b></td>
       </tr>
