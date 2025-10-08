@@ -56,47 +56,43 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
       </tr>
       <tr>
         <td>9:30</td>
-        <td colspan="2" align="center"><b>Break</b></td>
-      </tr>
-      <tr>
-        <td>9:45</td>
         <td><b>SONiC-on-Bare Metal: How Lightweight Can SONiC Be While Still Remaining SONiC?</b><br />
             Leonid Khedyk (PLVision), Taras Chornyi (PLVision)</td>
         <td><b>SONiC gNOI: Advancing Standardized- API-Driven Operations for Open Networking</b><br />
             Neha Das (Google), Dawei Huang (Microsoft)</td>
       </tr>
       <tr>
-        <td>10:05</td>
+        <td>9:50</td>
+        <td colspan="2" align="center"><b>Break</b></td>
+      </tr>
+      <tr>
+        <td>10:10</td>
         <td><b>Aktive: KNE multi-node virtual testbeds</b><br />
             Sonika Jindal (Google), Marcus Hines (Google)</td>
         <td><b>Network impact for Distributed Inferencing</b><br />
             Udhaya chandran Shanmugam (Dell)</td>
       </tr>
       <tr>
-        <td>10:25</td>
+        <td>10:30</td>
         <td><b>High-fidelity simulation of deployed DCI routers based on Cisco NGDP</b><br />
             Shenglin Zhu (Alibaba), Feng Xue (Cisco)</td>
         <td><b>HFT: High frequency telemetry for SONiC</b><br />
             Ze Gan (Microsoft), Janet Cui (Microsoft)</td>
       </tr>
       <tr>
-        <td>10:45</td>
+        <td>10:50</td>
         <td><b>In-Service SONiC Upgrade</b><br />
             Manas Kumar Mandal (Cisco), Jihong LI (Cisco)</td>
         <td><b>Standardizing Network Observability: Mirror-on-Drop with Dropmon</b><br />
             Ravindranath C Kanakarajan (Marvell), Madhu Paluru (Aviz Networks)</td>
       </tr>
       <tr>
-        <td>11:05</td>
-        <td colspan="2" align="center"><b>Break</b></td>
-      </tr>
-      <tr>
-        <td>11:20</td>
+        <td>11:10</td>
         <td colspan="2" align="center"><b>Panel</b>: SONiC TSC</td>
       </tr>
       <tr>
         <td>11:55</td>
-        <td colspan="2" align="center"><b>Closing Remarks</b>: Ming Tan, Engineering Director</td>
+        <td colspan="2" align="center"><b>Closing Remarks</b>: Ming Tan (Director, Google)</td>
       </tr>
       <tr>
         <td>12:00</td>
