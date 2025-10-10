@@ -1,3 +1,5 @@
+Please view all the current information about the SONiC Working Groups in the table below. Please note, some groups are inactive, please see the far right column to check if the WG you are interested in is still active. WG activity is audited every six (6) months. Last audit date 10/10/25
+
 | Working Group     | Owner | Co-owner | Meeting Time | Mailing List | Join/Registration Link | Active |
 | ----------------- | ------------- | ----- | ---- | ---- | ---- | ----- |
 | SONiC Platform OS | Pavan Naregundi - pnaregundi@marvell.com | Saikrishna Arcot - sarcot@microsoft.com | Alternating Weeks: Wednesday/Tuesday W:8:30am PST T:7:30pm PST | [Link](https://lists.sonicfoundation.dev/g/platform-os-working-group) | [Tuesday](https://zoom-lfx.platform.linuxfoundation.org/meeting/94510630987?password=149c42d8-d115-47ee-8c16-1d6d027232fa) / [Wednesday](https://zoom-lfx.platform.linuxfoundation.org/meeting/94447437274?password=f6bbfd5b-70e8-4216-9dbe-750ec07ff853) |
