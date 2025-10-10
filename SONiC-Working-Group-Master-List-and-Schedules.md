@@ -1,4 +1,4 @@
-Please view all the current information about the SONiC Working Groups in the table below. Please note, some groups are inactive, please see the far right column to check if the WG you are interested in is still active. WG activity is audited every six (6) months. Last audit date 10/10/25
+**Please view all the current information about the SONiC Working Groups in the table below. Please note, some groups are inactive, please see the far right column to check if the WG you are interested in is still active. WG activity is audited every six (6) months. Last audit date 10/10/25 by Evan Harrison**
 
 | Working Group     | Owner | Co-owner | Meeting Time | Mailing List | Join/Registration Link | Active |
 | ----------------- | ------------- | ----- | ---- | ---- | ---- | ----- |
