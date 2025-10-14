@@ -44,6 +44,6 @@ The Extended SONiC Workshop ends at 3:30pm.
 | ---- | ------------------ | ---------------
 | Room 1 | **Test**<br />Kartik Chandran (Arista) | **Virtual Data Plane (VDP) & SmartSwitch**<br /> Murali Venkat (Cisco), Max Xiao (Arista), Riff Jiang (Microsoft)
 | Room 2 | **Layer-1**<br /> Bobby McGonigle (Nexthop AI) | **Routing**<br />Patrice Brissette (Cisco), Eddie Ruan (Alibaba)
-| Room 3 | **Unified Management Framework (UMF)**<br /> Shashank Neelam (Google) |
-| Room 4 | **Platform OS**<br />Saikrishna Arcot (Microsoft), Lotus Fenn (Nexthop AI) | **Chassis**<br />Eswaran Baskaran (Nexthop AI)
+| Room 3 | **Platform OS**<br />Saikrishna Arcot (Microsoft), Lotus Fenn (Nexthop AI) | **Chassis**<br />Eswaran Baskaran (Nexthop AI)
+| Room 4 | **Unified Management Framework (UMF)**<br /> Shashank Neelam (Google) |
 
