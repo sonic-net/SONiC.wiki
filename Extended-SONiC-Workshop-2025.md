@@ -6,132 +6,44 @@ On **October 17, 2025**, we invite you to Google's MP3 Building in Sunnyvale, CA
 
 This workshop is perfectly timed with the OCP Global Summit earlier in the week, ensuring a robust mix of attendees from across the globe. It’s a prime chance to expand your network and dive deep into SONiC’s future.  
 
+***Update 10/14/2025:*** Please note that we made significant revisions to the preliminary agenda to accommodate a larger than expected number of attendees.
+
 ### Agenda
 
-#### Morning Talks
-  <table>
-    <thead>
-      <tr>
-        <th>Start</th>
-        <th>Session</th>
-        <th>Session</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>8:00</td>
-        <td colspan="2" align="center"><b>Registration & Light Breakfast</b><br />
-            <i>Note: The building does not open until 8am.</i></td>
-      </tr>
-      <tr>
-        <td>8:20</td>
-        <td colspan="2" align="center"><b>Welcome</b>: Mythil Raman (Sr. Director, Google)</td>
-      </tr>
-      <tr>
-        <td>
-        </td>
-        <td align="center"><b>Room 1</b></td>
-        <td align="center"><b>Room 2</b></td>
-      </tr>
-      <tr>
-        <td>8:30</td>
-        <td><b>SONiC Mainline Branch Stability - Challenges and Potential Solutions</b><br />
-            Kartik Chandran (Arista), Bhagat Janarthanan (Google)</td>
-        <td><b>Enhancing Network Scalability, Flexibility and Reliability: Decoupling RIB and FIB in SONiC</b><br />
-            Patrice Brissette (Cisco), Eddie Ruan (Alibaba)</td>
-      </tr>
-      <tr>
-        <td>8:50</td>
-        <td><b>Using BTRFS and its features for a compact and resilient SONiC image</b><br />
-            Saikrishna Arcot (Microsoft), Vaibhav Hemant Dixit (Microsoft)</td>
-        <td><b>Leveraging SONiC for real-time adaptive routing in AI-centric Leaf-Spine Fabrics</b><br />
-            Jeff Chen (Marvell), Jithender Reddy (Marvell)</td>
-      </tr>
-      <tr>
-        <td>9:10</td>
-        <td><b>Modernizing SONiC Builds to improve performance and reliability</b><br />
-            Brian O'Connor (Google)</td>
-        <td><b>Live patching service via LibCare on white box devices</b><br />
-            Kang Jiang (Alibaba)</td>
-      </tr>
-      <tr>
-        <td>9:30</td>
-        <td><b>SONiC-on-Bare Metal: How Lightweight Can SONiC Be While Still Remaining SONiC?</b><br />
-            Leonid Khedyk (PLVision), Taras Chornyi (PLVision)</td>
-        <td><b>SONiC gNOI: Advancing Standardized- API-Driven Operations for Open Networking</b><br />
-            Neha Das (Google), Dawei Huang (Microsoft)</td>
-      </tr>
-      <tr>
-        <td>9:50</td>
-        <td colspan="2" align="center"><b>Break</b></td>
-      </tr>
-      <tr>
-        <td>10:10</td>
-        <td><b>Aktive: KNE multi-node virtual testbeds</b><br />
-            Sonika Jindal (Google), Marcus Hines (Google)</td>
-        <td><b>Network impact for Distributed Inferencing</b><br />
-            Udhaya chandran Shanmugam (Dell)</td>
-      </tr>
-      <tr>
-        <td>10:30</td>
-        <td><b>High-fidelity simulation of deployed DCI routers based on Cisco NGDP</b><br />
-            Shenglin Zhu (Alibaba), Feng Xue (Cisco)</td>
-        <td><b>HFT: High frequency telemetry for SONiC</b><br />
-            Ze Gan (Microsoft), Janet Cui (Microsoft)</td>
-      </tr>
-      <tr>
-        <td>10:50</td>
-        <td><b>In-Service SONiC Upgrade</b><br />
-            Manas Kumar Mandal (Cisco), Jihong LI (Cisco)</td>
-        <td><b>Standardizing Network Observability: Mirror-on-Drop with Dropmon</b><br />
-            Ravindranath C Kanakarajan (Marvell), Madhu Paluru (Aviz Networks)</td>
-      </tr>
-      <tr>
-        <td>11:10</td>
-        <td colspan="2" align="center"><b>Panel</b>: SONiC TSC</td>
-      </tr>
-      <tr>
-        <td>11:55</td>
-        <td colspan="2" align="center"><b>Closing Remarks</b>: Ming Tan (Director, Google)</td>
-      </tr>
-      <tr>
-        <td>12:00</td>
-        <td colspan="2" align="center"><b>Lunch</b></td>
-      </tr>
-    </tbody>
-  </table>
+#### Talks
 
-#### Afternoon Working Group Meetings
-  <table>
-    <thead>
-      <tr>
-        <th>Room</th>
-        <th>1pm Session</th>
-        <th>2pm Session</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Room 2</td>
-        <td><b>Test</b><br \>Kartik Chandran (Arista)</td>
-        <td><b>Virtual Data Plane (VDP)</b><br \>Murali Venkat (Cisco), Max Xiao (Arista)</td>
-      </tr>
-      <tr>
-        <td>Room 3</td>
-        <td><b>Layer-1</b><br \>Bobby McGonigle (Nexthop AI)</td>
-        <td><b>SmartSwitch</b><br \>Riff Jiang (Microsoft)</td>
-      </tr>
-      <tr>
-        <td>Room 4</td>
-        <td><b>Routing</b><br \>Patrice Brissette (Cisco), Eddie Ruan (Alibaba)</td>
-        <td><b>Unified Management Framework (UMF)</b><br \>Shashank Neelam (Google)</td>
-      </tr>
-      <tr>
-        <td>Room 5</td>
-        <td><b>Platform OS</b><br \>Saikrishna Arcot (Microsoft), Lotus Fenn (Nexthop AI)</td>
-        <td><b>Chassis</b><br \>Eswaran Baskaran (Nexthop AI)</td>
-      </tr>
-    </tbody>
-  </table>
+| Start | Session |
+| ----- | ------- |
+| 8:00am  | ***Registration & Light Breakfast***<br />*Note: The building does not open until 8am.*
+| 8:30am  | **Welcome**<br /> Mythil Raman (Sr. Director, Google)
+| 8:40am  | <b>SONiC Mainline Branch Stability - Challenges and Potential Solutions</b><br /> Kartik Chandran (Arista), Bhagat Janarthanan (Google)
+| 9:00am  | <b>Modernizing SONiC Builds to improve performance and reliability</b><br /> Brian O'Connor (Google)
+| 9:20am  | <b>Leveraging SONiC for real-time adaptive routing in AI-centric Leaf-Spine Fabrics</b><br /> Jeff Chen (Marvell), Jithender Reddy (Marvell)
+| 9:40am  | **Enhancing Network Scalability, Flexibility and Reliability: Decoupling RIB and FIB in SONiC**<br /> Patrice Brissette (Cisco), Eddie Ruan (Alibaba)
+| 10:00am | ***Break***
+| 10:20am | **High-fidelity simulation of deployed DCI routers based on Cisco NGDP**<br />Shenglin Zhu (Alibaba), Feng Xue (Cisco)
+| 10:40am | **Aktive: KNE multi-node virtual testbeds**<br /> Sonika Jindal (Google), Marcus Hines (Google)
+| 11:00am | **SONiC gNOI: Advancing Standardized- API-Driven Operations for Open Networking**<br />Neha Das (Google), Dawei Huang (Microsoft)
+| 11:20am | **HFT: High frequency telemetry for SONiC**<br /> Ze Gan (Microsoft), Janet Cui (Microsoft)
+| 11:40am | **Standardizing Network Observability: Mirror-on-Drop with Dropmon**<br /> Ravindranath C Kanakarajan (Marvell), Madhu Paluru (Aviz Networks)
+| 12:00am | ***Lunch***
+| 12:50am | **SONiC-on-Bare Metal: How Lightweight Can SONiC Be While Still Remaining SONiC?**<br /> Leonid Khedyk (PLVision), Taras Chornyi (PLVision)
+| 1:10pm | **Using BTRFS and its features for a compact and resilient SONiC image**<br /> Saikrishna Arcot (Microsoft), Vaibhav Hemant Dixit (Microsoft)
+| 1:30pm | **In-Service SONiC Upgrade**<br /> Manas Kumar Mandal (Cisco), Jihong LI (Cisco)
+| 1:50pm | **Live patching service via LibCare on white box devices**<br /> Kang Jiang (Alibaba)
+| 2:10pm | **Closing**<br /> Ming Tag (Director, Google)
+| 2:20pm | ***Break***
+| 2:30pm | ***Working Group Meetings: Session 1***
+| 3:00pm | ***Working Group Meetings: Session 2***
 
-The Extended SONiC Workshop ends at 3pm.
+
+#### Working Group Meetings Details
+
+| Room | Session 1 - 2:30pm | Session 2 - 3pm
+| ---- | ------------------ | ---------------
+| Room 1 | **Test**<br />Kartik Chandran (Arista) | **Virtual Data Plane (VDP) & SmartSwitch**<br /> Murali Venkat (Cisco), Max Xiao (Arista), Riff Jiang (Microsoft)
+| Room 2 | **Layer-1**<br /> Bobby McGonigle (Nexthop AI) | **Routing**<br />Patrice Brissette (Cisco), Eddie Ruan (Alibaba)
+| Room 3 | **Unified Management Framework (UMF)**<br /> Shashank Neelam (Google) |
+| Room 4 | **Platform OS**<br />Saikrishna Arcot (Microsoft), Lotus Fenn (Nexthop AI) | **Chassis**<br />Eswaran Baskaran (Nexthop AI)
+
+The Extended SONiC Workshop ends at 3:30pm.
