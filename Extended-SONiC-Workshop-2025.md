@@ -36,6 +36,7 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
 | 2:30pm | ***Working Group Meetings: Session 1***
 | 3:00pm | ***Working Group Meetings: Session 2***
 
+The Extended SONiC Workshop ends at 3:30pm.
 
 #### Working Group Meetings Details
 
@@ -46,4 +47,3 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
 | Room 3 | **Unified Management Framework (UMF)**<br /> Shashank Neelam (Google) |
 | Room 4 | **Platform OS**<br />Saikrishna Arcot (Microsoft), Lotus Fenn (Nexthop AI) | **Chassis**<br />Eswaran Baskaran (Nexthop AI)
 
-The Extended SONiC Workshop ends at 3:30pm.
