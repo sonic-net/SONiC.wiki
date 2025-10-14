@@ -12,7 +12,7 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
 
 #### Talks
 
-| Start | Session |
+| Start | Talk Title and Speakers |
 | ----- | ------- |
 | 8:00am  | ***Registration & Light Breakfast***<br />*Note: The building does not open until 8am.*
 | 8:30am  | **Welcome**<br /> Mythil Raman (Sr. Director, Google)
