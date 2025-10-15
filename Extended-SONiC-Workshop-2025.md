@@ -26,8 +26,8 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
 | 11:00am | **SONiC gNOI: Advancing Standardized- API-Driven Operations for Open Networking**<br />Neha Das (Google), Dawei Huang (Microsoft)
 | 11:20am | **HFT: High frequency telemetry for SONiC**<br /> Ze Gan (Microsoft), Janet Cui (Microsoft)
 | 11:40am | **Standardizing Network Observability: Mirror-on-Drop with Dropmon**<br /> Ravindranath C Kanakarajan (Marvell), Madhu Paluru (Aviz Networks)
-| 12:00am | ***Lunch***
-| 12:50am | **SONiC-on-Bare Metal: How Lightweight Can SONiC Be While Still Remaining SONiC?**<br /> Leonid Khedyk (PLVision), Taras Chornyi (PLVision)
+| 12:00pm | ***Lunch***
+| 12:50pm | **SONiC-on-Bare Metal: How Lightweight Can SONiC Be While Still Remaining SONiC?**<br /> Leonid Khedyk (PLVision), Taras Chornyi (PLVision)
 | 1:10pm | **Using BTRFS and its features for a compact and resilient SONiC image**<br /> Saikrishna Arcot (Microsoft), Vaibhav Hemant Dixit (Microsoft)
 | 1:30pm | **In-Service SONiC Upgrade**<br /> Manas Kumar Mandal (Cisco), Jihong LI (Cisco)
 | 1:50pm | **Live patching service via LibCare on white box devices**<br /> Kang Jiang (Alibaba)
