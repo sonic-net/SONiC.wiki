@@ -31,7 +31,7 @@ This workshop is perfectly timed with the OCP Global Summit earlier in the week,
 | 1:10pm | **Using BTRFS and its features for a compact and resilient SONiC image**<br /> Saikrishna Arcot (Microsoft), Vaibhav Hemant Dixit (Microsoft)
 | 1:30pm | **In-Service SONiC Upgrade**<br /> Manas Kumar Mandal (Cisco), Jihong LI (Cisco)
 | 1:50pm | **Live patching service via LibCare on white box devices**<br /> Kang Jiang (Alibaba)
-| 2:10pm | **Closing**<br /> Ming Tag (Director, Google)
+| 2:10pm | **Closing**<br /> Ming Tan (Director, Google)
 | 2:20pm | ***Break***
 | 2:30pm | ***Working Group Meetings: Session 1***
 | 3:00pm | ***Working Group Meetings: Session 2***
