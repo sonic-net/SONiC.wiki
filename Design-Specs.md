@@ -12,7 +12,7 @@
 * [L3 RIF counter support](https://github.com/Azure/SONiC/blob/master/doc/rif-counters/RIF_counters.md)
 * OSFP Transceiver monitoring
 * [Port Mirroring](https://github.com/Azure/SONiC/blob/e8c86d1b3a03d6320727ff148966081869461e4a/doc/SONiC_Port_Mirroring_HLD.md)
-* [PSU and FAN LED management](https://github.com/Azure/SONiC/blob/master/thermal-control-design.md)
+* [PSU and FAN LED management](https://github.com/sonic-net/SONiC/blob/master/doc/thermal-control/thermal-control-design.md)
 * [Sensor transceiver monitoring](https://github.com/Azure/SONiC/blob/cd1761bce13a9f50c4b3599506ce9ebeac61a886/doc/transceiver-monitor-hld.md)
 * [sFlow](https://github.com/Azure/SONiC/blob/master/doc/sflow/sflow_hld.md)
 * Sflow 800G Support
