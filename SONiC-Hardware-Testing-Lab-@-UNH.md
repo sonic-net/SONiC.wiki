@@ -28,15 +28,34 @@ The following DUTs are operating within the lab:
 * Assigned Automated Test Engine:
 * Connected Topology: Topology-1 (no dedicated traffic generator)
 * DUT:
-  * SONiC Management Address: [dell-s5232f-dut.sonic.iol.unh.edu](http://dell-s5232f-dut.sonic.iol.unh.edu/)
-  * BMC Management Address: [dell-s5232f-dut-bmc.sonic.iol.unh.edu](http://dell-s5232f-dut-bmc.sonic.iol.unh.edu/)
+  * SONiC Management Address: dell-s5232f-dut.sonic.iol.unh.edu
+  * BMC Management Address: dell-s5232f-dut-bmc.sonic.iol.unh.edu
   * Service Ports:
     * Ethernet128 (10G Port 33): Not Connected
     * Ethernet129 (10G Port 34): Not Connected
 * Fanout Switch:
   * Switch Type:  Dell S5232F-ON
-  * SONiC Management Address: [dell-s5232f-fanout.sonic.iol.unh.edu](http://dell-s5232f-fanout.sonic.iol.unh.edu/)
-  * BMC Management Address: [dell-s5232f-fanout-bmc.sonic.iol.unh.edu](http://dell-s5232f-fanout-bmc.sonic.iol.unh.edu/)
+  * SONiC Management Address: dell-s5232f-fanout.sonic.iol.unh.edu
+  * BMC Management Address: dell-s5232f-fanout-bmc.sonic.iol.unh.edu
+  * Service Ports:
+    * Ethernet128 (10G Port 33): Connected to UNH testbed server ens1f3np3
+    * Ethernet129 (10G Port 34): Not Connected
+
+### Arista 7050CX3-32S-C32 32-port 100G Switch
+
+* Assigned Automated Test Engine:
+* Connected Topology: Topology-1 (no dedicated traffic generator)
+* DUT:
+  * Switch Type: Arista 7050CX3-32S-C32 
+  * SONiC Management Address: arista-7050cx3-dut.sonic.iol.unh.edu
+  * BMC Management Address: N/A
   * Service Ports:
     * Ethernet128 (10G Port 33): Not Connected
+    * Ethernet129 (10G Port 34): Not Connected
+* Fanout:
+  * Switch Type: Arista 7050CX3-32S-C32 
+  * SONiC Management Address: arista-7050cx3-fanout.sonic.iol.unh.edu
+  * BMC Management Address: N/A
+  * Service Ports:
+    * Ethernet128 (10G Port 33): Connected to UNH testbed server ens1f3np2
     * Ethernet129 (10G Port 34): Not Connected
