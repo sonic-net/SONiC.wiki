@@ -2,6 +2,15 @@
 
 SONiC is an open source project for network routers and switches. 
 
+### 2026 SONiC Mentorship Program
+
+*Active programs are listed below*
+[Enable ISIS functionality on Sonic](https://mentorship.lfx.linuxfoundation.org/project/cf8ae106-0ff8-4bf9-a5fc-21058b7ad15f)
+[Formal Methods for Comprehensive Testing of BGP Link-State (BGP-LS)](https://mentorship.lfx.linuxfoundation.org/project/d4c3f013-0e28-4f49-94ad-9c491a456a91)
+[Formal Methods for Refactoring: Ensuring Behavioral Equivalence in SONiC’s RIB/FIB Architecture](https://mentorship.lfx.linuxfoundation.org/project/9e4231e4-0581-4a8e-ad53-95dde3118d8b)
+[Mirror Serial Console Traffic in SONiC](https://mentorship.lfx.linuxfoundation.org/project/126a81c8-2974-40cf-9ea8-2a12f173b923)
+[SONiC Test Runtime Optimization](https://mentorship.lfx.linuxfoundation.org/project/c7e7d9d0-1e04-40e9-a9b6-5424bdae672e)
+
 ### PCC SONiC Public Calendar
 
 * [Public Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/sonic-foundation?view=week)
