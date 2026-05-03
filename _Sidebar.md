@@ -9,6 +9,8 @@
   * [[Troubleshooting Guide]]
   * [[SONiC Roadmap Planning]]
   * [SONiC on virtual machine for Windows](https://github.com/sonic-net/SONiC/wiki/SONiC-on-virtual-machine-for-Windows)
+  * [SONiC Community Images](https://sonic-build.azurewebsites.net/ui/sonic/pipelines)
+ 
 
 * For Developers
   * [[Becoming a Contributor]]
