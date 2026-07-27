@@ -64,7 +64,7 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 ## Development Process
 
 ### Design
-1. Plan your feature early and put it to the community release plan, check https://github.com/sonic-net/SONiC/blob/master/Github%20Project%20Adoption%20Guideline.md
+1. Plan your feature early and put it to the community release plan, community uses [Github project to track the release plan] (https://github.com/sonic-net/SONiC/blob/master/Github%20Project%20Adoption%20Guideline.md)
 2. Create the file as MD (markdown) format by using template https://github.com/sonic-net/SONiC/blob/master/doc/hld_template.md;
 3. Send as a pull request to https://github.com/sonic-net/SONiC/pulls;
 4. Go through community design review;
