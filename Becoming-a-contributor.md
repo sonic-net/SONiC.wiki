@@ -64,7 +64,7 @@ Members are welcome to capture the SONiC deployment scenarios as well as the use
 ## Development Process
 
 ### Design
-1. Plan your feature early and put it to the community release plan, community uses [Github project to track the release plan] (https://github.com/sonic-net/SONiC/blob/master/Github%20Project%20Adoption%20Guideline.md)
+1. Plan your feature early and put it to the community release plan, community uses [Github project to track the release plan](https://github.com/sonic-net/SONiC/blob/master/Github%20Project%20Adoption%20Guideline.md)
 2. Create the file as MD (markdown) format by using template https://github.com/sonic-net/SONiC/blob/master/doc/hld_template.md;
 3. Send as a pull request to https://github.com/sonic-net/SONiC/pulls;
 4. Go through community design review;
@@ -85,9 +85,9 @@ Members should pull a separate private branch from the master branch in an appro
 
 ## Release Process 
 1. The community will follow the roadmap for release and would be updated periodically. The community currently schedules two releases annually: the May release (release date: end of May) and the November release (release date: end of Nov). Please monitor [https://lists.sonicfoundation.dev/g/sonic-dev](https://lists.sonicfoundation.dev/g/sonic-dev) mail list for the release plan info.
-2. The release tracking will be followed for all the ongoing feature on the release and its corresponding HLD discussion will be happening every week. 
+2. The release tracking will be followed for all the ongoing feature on the release and its corresponding HLD discussion will be happening every week. [Github project is used to track the release](https://github.com/sonic-net/SONiC/blob/master/Github%20Project%20Adoption%20Guideline.md) 
 3. A member should ensure the active involvement in the discussion. 
-4. The release tracking sheet should be updated periodically to ensure the status of the ongoing release. 
+4. The release tracking project will be updated periodically to ensure the status of the ongoing release. 
 5. Release notes will be issued upon successful release for the completed features.
 6. Any feature that is not completed before the branching will be considered for next release.
 7. For further details about the SONiC release train click [here](https://github.com/sonic-net/SONiC/blob/c0a9d59eb2774c22fabd2e1263bcb27f169d9a66/doc/release_train.md)
