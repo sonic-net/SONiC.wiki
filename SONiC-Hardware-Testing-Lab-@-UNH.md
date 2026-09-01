@@ -63,16 +63,16 @@ The following DUTs are operating within the lab:
   * Connections:
     * ens1f0np0 connected to Ethernet128 on the fanout switch
 
-### NextHop.ai NH-4010 64-Port 800G Switch
+### NextHop AI NH-4010 64-Port 800G Switch
 
 * Connected Topology: Topology-1 
 * DUT:
-  * Switch Type: NextHop.ai NH-4010
+  * Switch Type: NextHop AI NH-4010
   * SONiC Management Address: nexthop-nh4010-dut.sonic.iol.unh.edu
   * BMC Management Address: N/A
   * Service Ports: Not connected
 * Fanout:
-  * Switch Type: NextHop.ai NH-4010
+  * Switch Type: NextHop AI NH-4010
   * SONiC Management Address: nexthop-nh4010-fanout.sonic.iol.unh.edu
   * BMC Management Address: N/A
   * Service Ports: 
