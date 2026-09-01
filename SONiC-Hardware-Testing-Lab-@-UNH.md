@@ -25,8 +25,7 @@ The following DUTs are operating within the lab:
 
 ### Dell S5232F-ON 32-port 100G Switch
 
-* Assigned Automated Test Engine:
-* Connected Topology: Topology-1 (no dedicated traffic generator)
+* Connected Topology: Topology-1
 * DUT:
   * SONiC Management Address: dell-s5232f-dut.sonic.iol.unh.edu
   * BMC Management Address: dell-s5232f-dut-bmc.sonic.iol.unh.edu
@@ -40,11 +39,12 @@ The following DUTs are operating within the lab:
   * Service Ports:
     * Ethernet128 (10G Port 33): Connected to UNH testbed server ens1f3np3
     * Ethernet129 (10G Port 34): Not Connected
+* Test Server
+  * Connection: 
 
 ### Arista 7050CX3-32S-C32 32-port 100G Switch
 
-* Assigned Automated Test Engine:
-* Connected Topology: Topology-1 (no dedicated traffic generator)
+* Connected Topology: Topology-1 
 * DUT:
   * Switch Type: Arista 7050CX3-32S-C32 
   * SONiC Management Address: arista-7050cx3-dut.sonic.iol.unh.edu
@@ -57,5 +57,26 @@ The following DUTs are operating within the lab:
   * SONiC Management Address: arista-7050cx3-fanout.sonic.iol.unh.edu
   * BMC Management Address: N/A
   * Service Ports:
-    * Ethernet128 (10G Port 33): Connected to UNH testbed server ens1f3np2
+    * Ethernet128 (10G Port 33): Connected to UNH testbed server ens1f0np0
     * Ethernet129 (10G Port 34): Not Connected
+* Test Server: arista-tester.sonic.iol.unh.edu
+  * Connections:
+    * ens1f0np0 connected to Ethernet128 on the fanout switch
+
+### NextHop.ai NH-4010 64-Port 800G Switch
+
+* Connected Topology: Topology-1 
+* DUT:
+  * Switch Type: NextHop.ai NH-4010
+  * SONiC Management Address: nexthop-nh4010-dut.sonic.iol.unh.edu
+  * BMC Management Address: N/A
+  * Service Ports: Not connected
+* Fanout:
+  * Switch Type: NextHop.ai NH-4010
+  * SONiC Management Address: nexthop-nh4010-fanout.sonic.iol.unh.edu
+  * BMC Management Address: N/A
+  * Service Ports: 
+    * Ethernet512 (10G/25G Port 65): Connected to UNH testbed server 
+* Test Server: nexthop-tester.sonic.iol.unh.edu 
+  * Connections:
+    * ens1f0np0 connected to fanout switch port Ethernet512
