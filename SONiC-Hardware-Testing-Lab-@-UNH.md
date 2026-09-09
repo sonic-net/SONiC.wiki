@@ -8,6 +8,7 @@ Access to the lab (physical or remote), in the form of: 1) Providing switch hard
 
 * [[SONiC Community Lab Access Policy]]
 * [[SONiC Community Lab Acceptable Usage Policy]]
+* [[Contributing Hardware to the SONiC Community Lab @ UNH]]
 
 To request access to the laboratory, please contact [nfv-lab@iol.unh.edu](mailto:nfv-lab@iol.unh.edu).  Please include your full name, company, and a description of the access requested and purpose. The UNH-IOL will confirm all access requests with the appropriate points of contact or SONiC TSC. Further specific configuration details will be provided at the time access is granted / approved.
 
