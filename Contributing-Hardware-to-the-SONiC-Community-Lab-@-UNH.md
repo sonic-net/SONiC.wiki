@@ -1,5 +1,3 @@
-# Contributing Hardware to the SONiC Community Lab @ UNH
-
 This guide helps a hardware vendor contribute one or more devices to the SONiC Community Hardware Testing Lab at the University of New Hampshire InterOperability Laboratory (UNH-IOL).
 
 It is based on Nexthop AI's experience contributing two switches. Confirm the current requirements with the SONiC TSC and UNH-IOL before committing equipment or shipping.
